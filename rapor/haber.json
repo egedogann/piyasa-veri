@@ -1,6 +1,6 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 28 Kas 2026 ~00:40–01:00 TR (27 Kas 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). VERİ NOTU: Yahoo 5 dk serisinde 26 Kas 04:55 UTC – 27 Kas 14:30 UTC arası (bugünün gece seansı) bar YOK; bugünün yalnız RTH barları (09:30–13:00 ET) var. Gece high/low ve 'kesin' aralık bandı hesaplanamadı.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 30 Kas 2026 ~15:30–15:50 TR (07:30–07:50 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Fiyat anlık görüntüleri farklı saatlerde alındı (04:30–07:43 ET), aralık olarak verildi.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,135 +8,164 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100 (yarım gün RTH 09:30–13:00 ET): gerçekleşen aralık 607.5 puan (26,154 – 26,762, FTM tahmini; NDX nakit 26,167–26,757 ≈590). NY baskısı bandı: %80 469–1,259 → İÇİNDE; %50 581–973 → İÇİNDE (alt kenara yakın). Uyarı: o bant eski 26 Kas verisi, medyan gece varsayımı ve TAM gün varsayımıyla üretilmişti ('kesin' değildi); 3.5 saatlik seansla karşılaştırma zayıf.",
-  "KARNE XAU (RTH 09:30–13:00 ET, GC + ofset): gerçekleşen 37.5 $ (3,639 – 3,677). NY bandı: %80 38–105 → ALTINDA (bandın dışında, dar); %50 47–80 → dışında. Önceki gün (FTM 26 Kas, eksik veri) high 3,631 ve 25 Kas high 3,614 aşıldı — RTH tamamen 26 Kas aralığının üstünde. US100: 26 Kas (eksik) high 26,379 ve 25 Kas high 26,287 yukarı kırıldı; low'lar kırılmadı. Gece high/low: — (bar yok).",
-  "Kapanış (yarım gün): NDX 26,726 (+%2.6, repo D1), Nasdaq Bileşik +%2.31, S&P 500 +%1.60, Dow +%1.18; haftalık Nasdaq Bileşik +%6.7, S&P +%5.6 (TradingKey). SOX +%4.7; Micron +%7.6, SanDisk +%16, Anthropic +%11, NVDA +%0.8. GC 3,668.5, gümüş 43.7, VIX 23.8, 10Y %4.94, DXY 104.0, WTI 83.1, Brent 90.8 (repo D1, Yahoo).",
-  "Yarın Cumartesi — piyasa kapalı. Yeni FTM günü/haftası Paz 18:00 ET = Pzt 02:00 TR açılır. Pzt 30 Kas: teyitli ABD tier-1 veri yok (ay sonu). Sal 1 Ara JOLTS 18:00 TR (+ ISM imalat, saat teyit edilmedi) — VERİ GÜNÜ; Huang'ın Kongre kapalı oturumları 1 Ara. Per 3 Ara Huang Senato Bankacılık açık oturumu (saat yok). Cum 4 Ara NFP 16:30 TR, beklenti +90 bin (önceki +165 bin) — VERİ GÜNÜ.",
-  "FOMC kararı Çar 9 Ara 22:00 TR; Aralık artışı 'geniş ölçüde bekleniyor' (Reuters/MarketScreener) — bu taramada güncel olasılık rakamı okunamadı, son okunan ≈%99 (27 Kas sabah, Mitrade)."
+  "Bugün (Pzt 30 Kas) VERİ GÜNÜ DEĞİL: tier-1 ABD verisi yok. RTH içi: Chicago PMI 17:45 TR (bkl. 54.2, önc. 55.3), Dallas Fed 18:30 TR, Lagarde 17:30 ve 19:30 TR; bugün için Fed konuşmacısı bulunamadı. Kapanış sonrası Rubrik. Haftanın veri günleri: Sal 1 Ara (ISM imalat + JOLTS 18:00 TR) ve Cum 4 Ara (NFP 16:30 TR); Per 3 Ara ISM hizmet 18:00 TR + Huang Senato oturumu.",
+  "Gece: NQ %0.8–1.0 artıda, US100 ≈26,972 (gece H 27,120 / L 26,737; Cuma yarım gün RTH kapanışı ≈26,736). Altın 15 ayın dibinden toparlanıyor: XAU ≈3,676 (gece H 3,728 / L 3,663, 3,700 üstü görüldü). 10Y ≈%4.94, DXY ≈104.3, VIX ≈23.6, WTI ≈83–84. Asya güçlü (Kospi +%4, Nikkei +%1.6–2.0).",
+  "Fed: 9 Ara kararında 25 bp artış Polymarket'te %94.5 (29 Kas, Univest aktarımı); CME FedWatch yüzdesi bu taramada okunamadı. Bu hafta Huang Kongre'de (1 Ara kapalı, 3 Ara açık); bilançolar: MRVL/MDB Sal, CRM/SNOW Çar kapanış sonrası.",
+  "VERİ UYARISI: Script 27 Kas yarım gününü (43 RTH barı) 'önceki gün' saymıyor; sayfadaki 'önceki gün' seviyeleri ve gap (US100 +931 puan / +%3.6) 25 Kas'a göre. Cuma kapanışına göre gerçek gap ≈ US100 +236 puan, XAU ≈0. Ayrıca bant 'kesin' değil, 'ön tahmin': 07:45 ET'de gece seansı 09:30'a kadar sürdüğü için script tanımı gereği kesinleşmiyor. XAU ofseti 14 gün eski (yaklaşık).",
+  "Beklenen RTH aralığı (%80): US100 484–1,301 puan (medyan 770; vol rejimi 'aşırı', ATR14 738) — Cuma kapanışı gap'i ve şimdiye kadarki gece aralığıyla düzeltilmiş hesap 418–1,123 (medyan 664). XAU 33–91 $ (medyan 53; ATR14 63.4, rejim 'yüksek') — düzeltilmiş 31–86 (medyan 50). 0.25 ATR stop: US100 ≈185 puan = 0.01 lotta ≈36.9 $ → 25 $'a SIĞMIYOR; XAU ≈15.8 $ + 0.07 komisyon ≈15.9 $ → 0.01 lotla SIĞIYOR."
  ],
  "takvim_bugun": [
   {
-   "tr": "17:30",
-   "et": "09:30",
-   "olay": "NYSE/Nasdaq açılış (yarım gün)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Gerçekleşti. ABD ekonomik veri yayını yoktu (StockTitan)",
-   "kaynak": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
-  },
-  {
-   "tr": "21:00",
-   "et": "13:00",
-   "olay": "NYSE/Nasdaq erken kapanış",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Gerçekleşti; NDX +%2.6",
-   "kaynak": "StockTitan · TradingKey",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
-  },
-  {
-   "tr": "22:00",
-   "et": "14:00",
-   "olay": "ABD tahvil piyasası erken kapanış",
+   "tr": "15:30",
+   "et": "08:30",
+   "olay": "Kanada GSYH (Eylül/Ç3)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "",
-   "kaynak": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+   "not": "ABD dışı",
+   "kaynak": "IC Markets",
+   "url": "https://ic.com/blog/stock-futures-rise-as-tech-stocks-rebound-30-november-2026-ic"
   },
   {
-   "tr": "Pzt 02:00",
-   "et": "Paz 18:00",
-   "olay": "Yeni haftanın açılışı (vadeli/CFD)",
+   "tr": "17:30",
+   "et": "09:30",
+   "olay": "NYSE/Nasdaq açılış · Lagarde konuşması (ECB)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Hafta sonu boşluğu riski; FTM CFD açılış saati teyit edilmedi",
-   "kaynak": "—",
-   "url": ""
+   "not": "Lagarde ayrıca 19:30 TR (11:30 ET); XTB CET saatinden çevrildi",
+   "kaynak": "XTB",
+   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-what-to-expect-this-week-30-11-2026"
+  },
+  {
+   "tr": "17:45",
+   "et": "09:45",
+   "olay": "Chicago PMI (Kasım)",
+   "beklenti": "54.2",
+   "onceki": "55.3",
+   "onem": "orta",
+   "not": "RTH'nin 15. dakikası",
+   "kaynak": "XTB · Raspberry Trades",
+   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-what-to-expect-this-week-30-11-2026"
+  },
+  {
+   "tr": "18:30",
+   "et": "10:30",
+   "olay": "Dallas Fed imalat endeksi (Kasım)",
+   "beklenti": "10.2",
+   "onceki": "13.4",
+   "onem": "düşük",
+   "not": "Beklenti yalnız Raspberry Trades'te",
+   "kaynak": "Raspberry Trades · Investrade",
+   "url": "https://raspberrytrades.com/stock-market-today"
+  },
+  {
+   "tr": "19:30",
+   "et": "11:30",
+   "olay": "3 ve 6 aylık bono ihalesi",
+   "beklenti": "—",
+   "onceki": "%4.180 / %4.340",
+   "onem": "düşük",
+   "not": "",
+   "kaynak": "Raspberry Trades",
+   "url": "https://raspberrytrades.com/stock-market-today"
+  },
+  {
+   "tr": "00:00 (Sal)",
+   "et": "16:00",
+   "olay": "Rubrik (RBRK) bilançosu, kapanış sonrası",
+   "beklenti": "EPS −0.38",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "Kapanış sonrası: MOB, NNE de var; saat yaklaşık",
+   "kaynak": "Raspberry Trades · Investrade",
+   "url": "https://investrade.com/weekly-event-calendar-11-30-2026-12-04-2026/"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Pzt 30",
    "etiket": "Normal",
-   "olaylar": "Ay sonu · teyitli ABD tier-1 veri yok · OPEC+ tarihi teyit edilemedi"
+   "olaylar": "Chicago PMI 17:45 TR · Dallas Fed 18:30 TR · Lagarde 17:30 ve 19:30 TR · ay sonu"
   },
   {
    "gun": "Sal 1 Ara",
    "etiket": "Veri günü",
-   "olaylar": "JOLTS (Ekim) 18:00 TR · ISM imalat (saat teyit edilmedi) · Huang Kongre kapalı oturumları"
+   "olaylar": "ISM imalat + JOLTS 18:00 TR (ISM bkl. 55.0–55.2, önc. 55.5; JOLTS bkl. 7.5 mn) · Huang Kongre kapalı oturumu · kapanış sonrası MRVL, MDB, OKTA, CRDO"
   },
   {
    "gun": "Çar 2 Ara",
    "etiket": "Olay riski",
-   "olaylar": "ADP istihdam (saat kaynakta yok) · NVDA hukuk müşaviri Kongre'de"
+   "olaylar": "ADP 16:15 TR (bkl. +80 bin, önc. +86 bin) · kapanış sonrası CRM, SNOW"
   },
   {
    "gun": "Per 3 Ara",
    "etiket": "Olay riski",
-   "olaylar": "Huang Senato Bankacılık açık oturumu (çip ihracat kontrolleri; saat yok) · Tesla hissedar toplantısı"
+   "olaylar": "Challenger 13:30 TR · işsizlik başvuruları 16:30 TR · ISM hizmet 18:00 TR (bkl. 54.5–54.6, önc. 54.5) · Huang Senato açık oturumu (saat yok) · kapanış sonrası DOCU, ULTA, VEEV"
   },
   {
    "gun": "Cum 4 Ara",
    "etiket": "Veri günü",
-   "olaylar": "Kasım NFP 16:30 TR — beklenti +90 bin (Reuters), önceki +165 bin; işsizlik bkl. %4.1"
+   "olaylar": "Kasım NFP 16:30 TR — bkl. +90 bin (XTB/Univest; IC +85 bin), önc. +165 bin; işsizlik bkl. %4.1 · UMich 18:00 TR"
   }
  ],
- "takvim_notu": "NFP beklentisi kaynaklara göre farklı (90 bin Reuters/MarketScreener; önceki baskıda 101 bin U.S. Bank). ISM imalat/hizmet ve ADP saatleri bu taramada teyit edilmedi. Salesforce/Marvell bilanço tarihleri kaynakta yok. Pzt takvimi için ayrıntılı kaynak okunamadı.",
+ "takvim_notu": "ISM imalat beklentisi: XTB 55.2, Univest 55.0. ISM hizmet: XTB 54.5, Univest 54.6. NFP beklentisi: XTB/Univest +90 bin, IC Markets +85 bin. XTB saatleri CET'ten ET'ye çevrildi. Bilanço tarihleri Investrade otomatik listesinden (27 Kas); şirket IR'den teyit edilmedi. Bugün için Fed konuşmacısı bulunamadı (CNBC ve TalkMarkets sayfaları okunamadı).",
  "basliklar": [
   {
-   "baslik": "Yarım günde güçlü kapanış, yılın en iyi haftalarından biri",
-   "ozet": "Nasdaq Bileşik %2.3, S&P %1.6 yükseldi; haftalık bazda Dow 2022'den, S&P Nisan 2025'ten beri en iyi haftasını yaptı.",
+   "baslik": "Vadeliler geçen haftanın rallisini sürdürüyor",
+   "ozet": "NQ sabah saatlerinde %0.8–1.0 artıda (≈26,985–27,034), S&P vadelisi %0.35–0.5 artıda; VIX 23.6 civarında yüksek kalıyor.",
    "etki": "US100",
-   "kaynak": "TradingKey",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
+   "kaynak": "Yahoo Finance · Raspberry Trades · SquawkNews",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
   },
   {
-   "baslik": "Bellek ve çip hisseleri öncü",
-   "ozet": "SOX %4.7 yükseldi, 30 üyenin tamamı artıda; SanDisk, Micron, Seagate ve SK Hynix %7–16 arası kazandı.",
-   "etki": "US100",
-   "kaynak": "TradingKey · StockTitan",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
-  },
-  {
-   "baslik": "Nvidia Güneydoğu Asya sevkiyatlarını durdurdu iddiası; Huang Kongre'ye çıkıyor",
-   "ozet": "Yeni ihracat kurallarının ardından Malezya, Singapur, Tayland ve Endonezya'ya AI sunucu sevkiyatının durdurulduğu bildirildi. Huang 1 Ara'da kapalı, 3 Ara'da Senato'da açık oturumda ifade verecek.",
-   "etki": "US100",
-   "kaynak": "TradingKey",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
-  },
-  {
-   "baslik": "Anthropic halka arz fiyatının üzerine döndü",
-   "ozet": "Hisse yaklaşık %11 artışla 91.88 $'dan kapandı; arz fiyatı 83 $.",
-   "etki": "US100",
-   "kaynak": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
-  },
-  {
-   "baslik": "Sistematik fonların satışı sürebilir",
-   "ozet": "Goldman, sistematik fonların geçen hafta ≈70 mlr $ küresel hisse sattığını ve gelecek hafta ≈100 mlr $ daha satabileceğini tahmin ediyor; temel senaryoda Aralık başı sınırlı alım.",
-   "etki": "Bağlam",
-   "kaynak": "TradingKey (Goldman)",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
-  },
-  {
-   "baslik": "Gelecek hafta istihdam verisi ve Fed artış beklentisi",
-   "ozet": "Reuters'a göre piyasa 9 Ara'da artışı geniş ölçüde bekliyor; Cuma NFP'nin bu beklentiyi test etmesi bekleniyor.",
-   "etki": "İkisi",
-   "kaynak": "MarketScreener (Reuters)",
-   "url": "https://www.marketscreener.com/news/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-ce7851d9dc8af621"
-  },
-  {
-   "baslik": "Altın ve gümüşte toparlanma",
-   "ozet": "GC Şubat 3,668.5'ten kapandı (25 Kas 3,535.8); gümüş vadelisi 43.7 ile iki günde ≈%9 yukarıda (repo D1, Yahoo).",
+   "baslik": "Altın 15 ayın dibinden toparlanıyor",
+   "ozet": "Altın erken işlemde %1.4'e kadar yükselip 3,700'e yaklaştı; spot ≈3,694 (IC), GC ≈3,678. Son 20 seansta ≈%5.7 düşmüştü.",
    "etki": "XAU",
-   "kaynak": "Repo D1 (Yahoo GC=F, SI=F)",
-   "url": ""
+   "kaynak": "Yahoo (Bloomberg) · IC Markets · Raspberry Trades",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  },
+  {
+   "baslik": "Tahvil faizi ve dolar yukarıda",
+   "ozet": "10 yıllık faiz ≈%4.94 (≈+9 bp), DXY ≈104.3 (+%0.3). Piyasa 9 Aralık'ta 25 bp artışı fiyatlıyor.",
+   "etki": "İkisi",
+   "kaynak": "Yahoo · Raspberry Trades",
+   "url": "https://raspberrytrades.com/stock-market-today"
+  },
+  {
+   "baslik": "Huang bu hafta Kongre'de",
+   "ozet": "Nvidia CEO'su, Çin bağlantıları ve ulusal güvenlik soruları üzerine Kongre'de sorgulanacak; kapalı oturum 1 Ara, Senato açık oturumu 3 Ara. Nvidia geçen hafta ≈%20 yükselmişti.",
+   "etki": "US100",
+   "kaynak": "Yahoo · XTB · IC Markets",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  },
+  {
+   "baslik": "Petrol Orta Doğu arz endişesiyle artıda",
+   "ozet": "WTI ≈83.4–84.0, Brent ≈91.8. Son 20 seansta petrol ≈%20 gerilemişti.",
+   "etki": "Bağlam",
+   "kaynak": "IC Markets · SquawkNews",
+   "url": "https://ic.com/blog/stock-futures-rise-as-tech-stocks-rebound-30-november-2026-ic"
+  },
+  {
+   "baslik": "Asya güçlü, Çin imalatı daralmada",
+   "ozet": "Kospi %4'ün üzerinde, Nikkei ≈%1.6–2.0 yükseldi; Çin fabrika aktivitesi ikinci ay daraldı.",
+   "etki": "Bağlam",
+   "kaynak": "IC Markets · Yahoo",
+   "url": "https://ic.com/blog/stock-futures-rise-as-tech-stocks-rebound-30-november-2026-ic"
+  },
+  {
+   "baslik": "Mega-cap haber akışı",
+   "ozet": "Microsoft'un Substack'i alma konusunda ön görüşme yaptığı, Tesla–SpaceX birleşme görüşmeleri olduğu bildirildi; Anthropic hissesi açılış öncesi ≈%5.5 artıda.",
+   "etki": "US100",
+   "kaynak": "SquawkNews · IC Markets",
+   "url": "https://squawknews.com/news/993394-nasdaq-100-futures-rise-0-96-as-tech-stocks-extend-gains"
+  },
+  {
+   "baslik": "Bu hafta yarı iletken/yazılım bilançoları",
+   "ozet": "Marvell ve MongoDB Salı, Salesforce ve Snowflake Çarşamba, kapanış sonrası açıklıyor.",
+   "etki": "US100",
+   "kaynak": "Investrade · XTB",
+   "url": "https://investrade.com/weekly-event-calendar-11-30-2026-12-04-2026/"
   }
  ],
  "pozisyon": [
@@ -182,12 +211,12 @@
   },
   {
    "ad": "Fed fiyatlaması (9 Aralık kararı)",
-   "deger": "Aralık 25 bp artış ≈%99",
-   "degisim": "26 Kas ~%97",
-   "tarih": "27 Kas",
-   "kaynak": "Mitrade (%99.4, FinanceFeeds aktarımı) · PiQ",
-   "url": "https://financefeeds.com/gold-price-today-3650-friday-rebound-from-15-month-low-silver-up-6-percent-bull-3742-bear-3567/"
+   "deger": "25 bp artış %94.5 (Polymarket) · değişmeme %3.8",
+   "degisim": "27 Kas ≈%99 (CME aktarımı, farklı kaynak)",
+   "tarih": "29 Kas",
+   "kaynak": "Univest (Polymarket)",
+   "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer okunamadı. Fed fiyatlaması 27 Kas sabah ikincil aktarım; güncel olasılık okunamadı."
+ "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer okunamadı. Yeni COT bugün 23:30 TR (15:30 ET, tatil kayması)'de (Raspberry Trades takvimi). Fed fiyatlaması bu kez Polymarket üzerinden; CME FedWatch yüzdesi okunamadı."
 }
