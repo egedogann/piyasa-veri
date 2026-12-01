@@ -1,6 +1,6 @@
 {
- "baski": "NY öncesi baskı",
- "derleme_notu": "NY öncesi tarama 1 Ara 2026 ~15:45–16:15 TR (07:45–08:15 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). Aralık bandı ön tahmin: model gece seansını 09:30 ET'de tamam sayıyor.",
+ "baski": "Gün sonu baskısı",
+ "derleme_notu": "Gün sonu taraması 2 Ara 2026 ~00:40–01:00 TR (1 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:42 UTC'de tazelendi (son M5 barı 16:30 ET). Karne, aynı günün NY baskısındaki aralık bandıyla (o baskıda bant 'ön tahmin'di) karşılaştırır.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,207 +8,141 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "BUGÜN VERİ GÜNÜ: 18:00 TR'de ISM imalat (bkl. 55.0, Yahoo 54.9; önc. 55.5; fiyat endeksi bkl. 71.0, önc. 75.2) + JOLTS (bkl. 7.33–7.46 mn arası, kaynaklar çelişiyor; önc. 7.52 mn) + inşaat harcamaları. Aynı saatte Bowman Meclis ifadesi (banka denetimi) ve Huang'ın milletvekilleriyle kapalı oturumu. Öncesinde 17:30 TR Hammack, 17:45 TR S&P Global imalat PMI finali (bkl. 54.5). (Model bayrağı 0: ISM/JOLTS major listesinde değil.)",
-  "Gece: NQ vadeli ≈+%1 (US100 ≈27,311, önceki RTH kapanışına göre +276 puan); gece aralığı 385 puan (H 27,377 / L 26,992). Altın ≈3,691 (+%1.2), gece aralığı 91 $ (H 3,701 / L 3,610) — şimdiden ATR'nin 1.44 katı. 10Y ≈%4.92–4.98 (kaynaklar farklı), petrol ≈83.9 (+%1.8), VIX ≈20.6.",
-  "Jeopolitik: Hürmüz Boğazı'nda İran kaynaklı gemi saldırısı haberleri ve Husilerin Suudi enerji tesislerine saldırısı (Reuters aktarımı); petrol yükseliyor. Fed 9 Ara'da 25 bp artış: CME ≈%95 (Reuters), para piyasaları %92 (TipRanks).",
-  "Kapanış sonrası (00:00 TR civarı): MRVL, OKTA, MDB, NTAP bilançoları. Euro bölgesi öncü HICP 13:00 TR'de açıklandı (bkl. %3.8, önc. %4.0) — gerçekleşen değer bu taramada bulunamadı (—).",
-  "Beklenen RTH aralığı (%80, ön tahmin — gece 09:30 ET'de kapanıyor): US100 374–1,004 puan (medyan 594; ATR14 732, vol 'aşırı'); 0.25 ATR stop ≈183 puan → 0.01 lotta risk 36.6 $, 25 $'a SIĞMIYOR. XAU 34–95 $ (medyan 55; geniş gece senaryosu 39–108, gece şimdiden geniş tarafta; ATR14 63.3, vol 'yüksek'); 0.25 ATR stop ≈15.8 $ → 0.01 lotta 15.9 $, 25 $'a SIĞIYOR."
+  "KARNE US100: gerçekleşen RTH aralığı 473 puan (H 27,568 / L 27,096). NY bandı (ön tahmin) %50: 463–776 → İÇİNDE (alt sınıra yakın); %80: 374–1,004 → İÇİNDE; medyan 594'ün altında. Önceki gün high 27,193 ve gece high 27,377 yukarı KIRILDI; önceki gün low 26,736 ve gece low 26,992 kırılmadı. RTH kapanış ≈27,527 (günün üst ucunda). NDX nakit +%1.69, 27,524 (Newsquawk).",
+  "KARNE XAU: gerçekleşen RTH aralığı 58.9 $ (H 3,676 / L 3,617). NY bandı (ön tahmin) %50: 42.7–72.3 → İÇİNDE; %80: 34.5–94.9 → İÇİNDE; medyana (54.7) yakın. Önceki gün low 3,631 aşağı KIRILDI; önceki gün high 3,728, gece high 3,701 ve gece low 3,610 kırılmadı. Gece kazancı RTH'de geri verildi (kapanış ≈3,631). Not: altın ofseti 15 günlük, fiyatlar yaklaşık.",
+  "Bugünün verisi: ISM imalat 55.4 (bkl. 55.0, önc. 55.5); fiyatlar 70.2 (bkl. ≈71, önc. 75.2), istihdam 54.2, yeni siparişler 56.9. JOLTS 7.74 mn (bkl. 7.44–7.46, önc. 7.53 rev.). Sonrasında 10Y +9.8 bp %5.056, 2Y %4.837; DXY yılın zirvesi 104.75; WTI 86.41 (+4.01), Brent 94.79. İnşaat harcamaları ve S&P PMI finali bulunamadı (—).",
+  "Fed 9 Ara: 25 bp artış tamamen fiyatlı, 50 bp olasılığı ≈%11 (Newsquawk; FedWatch Ara +27.8 bp). Fed sessizlik döneminde; bu hafta Fed konuşması yok. Kapanış sonrası Marvell: düz. HBS 1.11 (bkl. 1.10), gelir 3.16 mlr $ (bkl. 3.15); hisse tepkisi, OKTA/MDB/NTAP sonuçları bu taramada bulunamadı (—).",
+  "YARIN (Çar 2 Ara): 16:15 TR ADP (bkl. +75–80 bin, kaynaklar farklı; önc. +86 bin) · 18:30 TR EIA ham petrol stokları (olağan saat; kaynakta teyit yok) · ECB konuşmacıları (Lagarde, Lane vb., saat —) · 00:00 TR (Per) CRM, SNOW bilançoları. Perşembe Huang Senato açık oturumu, Cuma 16:30 TR NFP."
  ],
  "takvim_bugun": [
   {
-   "tr": "13:00",
-   "et": "05:00",
-   "olay": "Euro bölgesi öncü HICP (Kasım)",
-   "beklenti": "%3.8 (çekirdek %2.6)",
-   "onceki": "%4.0",
+   "tr": "16:15",
+   "et": "08:15",
+   "olay": "ADP özel sektör istihdamı (Kasım)",
+   "beklenti": "+80 bin",
+   "onceki": "+86 bin",
    "onem": "orta",
-   "not": "Gerçekleşen bulunamadı (—); önceki baskıda bkl. %3.9 idi",
-   "kaynak": "XTB",
-   "url": "https://www.xtb.com/en/market-analysis/morning-briefing-stocks-ride-a-wave-of-gains-a-green-december-on-wall-street-01-12-2026"
+   "not": "Kaynaklar çelişiyor: DB +75 bin, GS konsensüs +80 bin, FactSet ≈+77.5 bin, Rio Times +80 bin",
+   "kaynak": "ZeroHedge (DB/GS) · HeyGoTrade · Rio Times",
+   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
   },
   {
-   "tr": "17:30",
-   "et": "09:30",
-   "olay": "Fed Hammack konuşması",
+   "tr": "18:30",
+   "et": "10:30",
+   "olay": "EIA ham petrol stokları",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Fed sessizlik döneminde; konu belirtilmemiş",
-   "kaynak": "XTB",
-   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-us-manufacturing-ism-and-jolts-data-in-focus"
-  },
-  {
-   "tr": "17:45",
-   "et": "09:45",
-   "olay": "S&P Global imalat PMI (Kasım final)",
-   "beklenti": "54.5",
-   "onceki": "54.5",
    "onem": "düşük",
-   "not": "",
-   "kaynak": "Yahoo · XTB · Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4677330-tuesdays-economic-calendar"
+   "not": "Bu taramadaki kaynaklarda yok; EIA'nın olağan Çarşamba saati. Petrol Hürmüz haberleriyle hareketli",
+   "kaynak": "Newsquawk (bağlam)",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   },
   {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "ISM imalat PMI (Kasım)",
-   "beklenti": "55.0",
-   "onceki": "55.5",
-   "onem": "yüksek",
-   "not": "Yahoo bkl. 54.9. Fiyat endeksi bkl. 71.0 (önc. 75.2); istihdam bkl. 52.2–52.3 (önc. 52.4)",
-   "kaynak": "XTB · TipRanks · ADMISI",
-   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-us-manufacturing-ism-and-jolts-data-in-focus"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "JOLTS iş ilanları (Ekim)",
-   "beklenti": "7.43 mn",
-   "onceki": "7.52 mn",
-   "onem": "yüksek",
-   "not": "Kaynaklar çelişiyor: XTB 7.431, ADMISI 7.435, SA 7.425, TipRanks 7.46, Yahoo 7.331 mn",
-   "kaynak": "XTB · ADMISI · Seeking Alpha · TipRanks · Yahoo",
-   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-us-manufacturing-ism-and-jolts-data-in-focus"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "İnşaat harcamaları (Ekim)",
-   "beklenti": "+%0.7",
-   "onceki": "−%1.9",
-   "onem": "düşük",
-   "not": "SA bkl. +%0.8",
-   "kaynak": "XTB · TipRanks",
-   "url": "https://www.tipranks.com/news/wall-street-awaits-key-factory-data-and-jolts-job-openings-as-december-trading-begins-heres-what-to-expect"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "Bowman — Meclis Finansal Hizmetler Komitesi (banka denetimi)",
+   "tr": "—",
+   "et": "—",
+   "olay": "ABD 17 haftalık bono ihalesi (75 mlr $) · 10–20Y tahvil geri alımı (≤6 mlr $)",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Sessizlik dönemi; para politikası yorumu beklenmez",
-   "kaynak": "TipRanks",
-   "url": "https://www.tipranks.com/news/wall-street-awaits-key-factory-data-and-jolts-job-openings-as-december-trading-begins-heres-what-to-expect"
+   "onem": "düşük",
+   "not": "Saat kaynakta yok",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   },
   {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "Huang — milletvekilleriyle kapalı oturum (Nvidia/Çin)",
+   "tr": "—",
+   "et": "—",
+   "olay": "ECB konuşmacıları (Lagarde, Kocher, Stournaras, Lane, Moulin, Vujcic) · Euro bölgesi işsizlik (Ekim)",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Komite adı kaynaklarda farklı; açık oturum Perşembe",
-   "kaynak": "XTB · Reuters (AOL)",
-   "url": "https://www.aol.com/articles/wall-st-futures-gain-ai-102253000.html"
-  },
-  {
-   "tr": "22:00",
-   "et": "14:00",
-   "olay": "Toplam araç satışları",
-   "beklenti": "15.7 mn",
-   "onceki": "15.5 mn",
    "onem": "düşük",
-   "not": "Yahoo 15.8 / 15.54 mn",
-   "kaynak": "TipRanks",
-   "url": "https://www.tipranks.com/news/wall-street-awaits-key-factory-data-and-jolts-job-openings-as-december-trading-begins-heres-what-to-expect"
+   "not": "Saatler kaynakta yok",
+   "kaynak": "ZeroHedge (DB)",
+   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
   },
   {
-   "tr": "00:00 (Çar)",
+   "tr": "00:00 (Per)",
    "et": "16:00",
-   "olay": "Bilanço: MRVL, OKTA, MDB, NTAP (kapanış sonrası)",
-   "beklenti": "—",
+   "olay": "Bilanço: Salesforce (CRM), Snowflake (SNOW) — kapanış sonrası",
+   "beklenti": "CRM HBS 3.43 $ / gelir ≈11.46 mlr $ · SNOW HBS 0.60 $ / ≈1.65 mlr $",
    "onceki": "—",
    "onem": "orta",
-   "not": "CRDO bu taramadaki kaynaklarda yok",
-   "kaynak": "Yahoo · TipRanks",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
-  },
-  {
-   "tr": "00:30 (Çar)",
-   "et": "16:30",
-   "olay": "API ham petrol stokları",
-   "beklenti": "—",
-   "onceki": "+126 bin varil",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "TipRanks",
-   "url": "https://www.tipranks.com/news/wall-street-awaits-key-factory-data-and-jolts-job-openings-as-december-trading-begins-heres-what-to-expect"
+   "not": "Zacks konsensüsü (HeyGoTrade aktarımı)",
+   "kaynak": "HeyGoTrade",
+   "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
   }
  ],
  "takvim_hafta": [
   {
-   "gun": "Sal 1 Ara",
-   "etiket": "Veri günü",
-   "olaylar": "Hammack 17:30 · S&P PMI 17:45 · ISM imalat + JOLTS + Bowman + Huang kapalı oturum 18:00 TR · kapanış sonrası MRVL, OKTA, MDB, NTAP"
-  },
-  {
    "gun": "Çar 2 Ara",
    "etiket": "Olay riski",
-   "olaylar": "ADP 16:15 TR (bkl. +80 bin, önc. +86 bin) · kapanış sonrası CRM, SNOW"
+   "olaylar": "ADP 16:15 TR (bkl. +75–80 bin, önc. +86 bin) · EIA 18:30 TR · kapanış sonrası CRM, SNOW"
   },
   {
    "gun": "Per 3 Ara",
-   "etiket": "Olay riski",
-   "olaylar": "İşsizlik başvuruları 16:30 TR · ISM hizmet 18:00 TR (bkl. 54.6, önc. 54.5) · Huang Senato Bankacılık Komitesi açık oturumu (saat —)"
+   "etiket": "Veri günü",
+   "olaylar": "İşsizlik başvuruları 16:30 TR (bkl. 190 bin, önc. 189 bin) · S&P hizmet PMI finali 17:45 · ISM hizmet 18:00 TR (bkl. 54.6, DB 55.1; önc. 54.5) · fabrika siparişleri 18:00 · Huang Senato Bankacılık açık oturumu (saat —)"
   },
   {
    "gun": "Cum 4 Ara",
    "etiket": "Veri günü",
-   "olaylar": "Kasım NFP 16:30 TR — bkl. +90 bin, önc. +165 bin; işsizlik bkl. %4.1 (önc. %4.1)"
+   "olaylar": "Kasım NFP 16:30 TR — bkl. +80–90 bin (kaynaklar farklı), önc. +165 bin; işsizlik bkl. %4.1 · UMich öncü 18:00 TR (bkl. 52–53, önc. 51.5)"
+  },
+  {
+   "gun": "Sal 8 – Çar 9 Ara",
+   "etiket": "Olay riski",
+   "olaylar": "FOMC; karar 9 Ara 22:00 TR (25 bp artış fiyatlı)"
   }
  ],
- "takvim_notu": "JOLTS beklentisi kaynaklar arasında 7.33–7.46 mn; ISM 54.9 (Yahoo) / 55.0 (diğerleri). Altın sabah XTB'de ≈3,630, Yahoo'da 3,691 — farklı anlar; sayfadaki fiyat GC vadeli + ofset. Euro bölgesi HICP gerçekleşeni ve Caixin PMI bulunamadı (resmi Çin imalat PMI 51.6, bkl. 51.4 — XTB). FOMC 8–9 Ara; karar 9 Ara 22:00 TR.",
+ "takvim_notu": "ISM hizmet Perşembe 18:00 TR: ISM major listesinde değil ama Ege'nin 'veri günü' tanımına göre Perşembe 'Veri günü' işaretlendi. ADP/NFP konsensüsleri kaynaklar arasında farklı (satır notlarında). EIA saati kaynakta teyit edilmedi. 10Y kapanışı kaynaklar arasında %5.028 (FXEmpire, gün içi) / %5.056 (Newsquawk, kapanış).",
  "basliklar": [
   {
-   "baslik": "Vadeliler Aralık'a artıda başlıyor",
-   "ozet": "Nasdaq vadelileri ≈%0.7–1, S&P ≈%0.5 yukarıda; Broadcom ve AMD öncü işlemde yükseliyor. Nasdaq Ekim rekorunun %11'den fazla altında ve iki aydır düşüşte.",
+   "baslik": "Teknoloji toparlanması üçüncü güne uzadı",
+   "ozet": "NDX %1.69 artışla 27,524'ten kapattı; S&P %0.81, Dow %0.22 yükseldi. Sanayi ve teknoloji öndeydi, sağlık ve temel tüketim geriledi.",
    "etki": "US100",
-   "kaynak": "Yahoo · TipRanks · Reuters (AOL)",
-   "url": "https://www.aol.com/articles/wall-st-futures-gain-ai-102253000.html"
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   },
   {
-   "baslik": "Huang bugün kapalı oturumda",
-   "ozet": "Nvidia CEO'su, şirketin Çin bağlantılarıyla ilgili iddialar nedeniyle milletvekilleriyle görüşüyor; Perşembe açık oturum var. Nvidia öncü işlemde hafif artıda.",
-   "etki": "US100",
-   "kaynak": "XTB · Reuters (AOL)",
-   "url": "https://www.xtb.com/en/market-analysis/morning-briefing-stocks-ride-a-wave-of-gains-a-green-december-on-wall-street-01-12-2026"
-  },
-  {
-   "baslik": "Hürmüz ve Kızıldeniz kaynaklı enerji riski",
-   "ozet": "İran'ın Hürmüz'de gemilere saldırıları ve Husilerin Suudi enerji tesislerini hedef alması haberleri öne çıkıyor; ham petrol ≈%1.8 artıda.",
+   "baslik": "Güçlü ISM ve JOLTS getirileri ve doları yukarı itti",
+   "ozet": "İmalat ve iş ilanları beklentiyi aştı, fiyat bileşeni geriledi. 10Y %5'in üstüne çıktı, dolar endeksi yılın zirvesini gördü.",
    "etki": "İkisi",
-   "kaynak": "Yahoo (Reuters aktarımı)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+   "kaynak": "Newsquawk · FatTail",
+   "url": "https://fattail.ai/ism-manufacturing-nov-jolts-oct-dec-9-hike/"
   },
   {
-   "baslik": "Fed artışı neredeyse tamamen fiyatlı",
-   "ozet": "9 Aralık için 25 bp artış olasılığı CME'de ≈%95, düşük olasılıkla 50 bp de konuşuluyor; ECB için de ≈%96 artış fiyatlı.",
-   "etki": "İkisi",
-   "kaynak": "Reuters (AOL) · ADMISI",
-   "url": "https://www.aol.com/articles/wall-st-futures-gain-ai-102253000.html"
-  },
-  {
-   "baslik": "Altın gece toparlandı",
-   "ozet": "Altın gece ≈3,610'dan 3,700'e kadar çıktı; dün sabahki benzer yükseliş gün içinde geri verilmişti.",
+   "baslik": "Altın gece kazancını geri verdi",
+   "ozet": "Gece 3,700'e kadar çıkan altın, veri sonrası güçlenen dolar ve getirilerle RTH'de önceki gün dibinin altına indi.",
    "etki": "XAU",
-   "kaynak": "Yahoo · repo verisi (GC)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+   "kaynak": "FXEmpire · repo verisi (GC)",
+   "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
   },
   {
-   "baslik": "AI tarafında finansman soru işaretleri",
-   "ozet": "FT'ye göre OpenAI 20 milyar $'lık turunu kapatmakta zorlanıyor; Kasım'da XLK ≈%10 geriledi.",
-   "etki": "US100",
-   "kaynak": "Reuters (AOL) · Yahoo",
-   "url": "https://www.aol.com/articles/wall-st-futures-gain-ai-102253000.html"
+   "baslik": "Hürmüz'de tanker olayları, petrol sert yükseldi",
+   "ozet": "Devrim Muhafızları Hürmüz'de tankerlerin mayına çarptığını öne sürdü; Husiler Suudi gaz tesisini hedef aldığını açıkladı. WTI 4 $'dan fazla yükseldi; Katar ABD-İran görüşmelerini canlandırmaya çalışıyor.",
+   "etki": "İkisi",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   },
   {
-   "baslik": "Akşam bilançoları: Marvell, Okta, MongoDB",
-   "ozet": "Çip ve yazılım tarafına kapanış sonrası ışık tutacak; sonuçlar gece vadelilerine yansır.",
+   "baslik": "Trump'ın Nvidia'da devlet payı düşündüğü haberi",
+   "ozet": "ABD hükümetinin Nvidia'da hisse alabileceği haberleri NVDA'yı destekledi. Huang bugün Meclis'te kapalı oturumdaydı, Perşembe Senato'da açık oturum var.",
    "etki": "US100",
-   "kaynak": "Yahoo · TipRanks",
-   "url": "https://www.tipranks.com/news/wall-street-awaits-key-factory-data-and-jolts-job-openings-as-december-trading-begins-heres-what-to-expect"
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+  },
+  {
+   "baslik": "Marvell beklentiye yakın geldi",
+   "ozet": "Q3 düzeltilmiş HBS ve gelir beklentiyi kıl payı aştı; gece vadelilerine etkisi bu taramada görülemedi.",
+   "etki": "US100",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+  },
+  {
+   "baslik": "Yarın akşam Salesforce ve Snowflake",
+   "ozet": "Yazılım tarafının iki büyük bilançosu Çarşamba kapanış sonrası; sonuçlar Perşembe sabahı vadelilere yansır.",
+   "etki": "US100",
+   "kaynak": "HeyGoTrade",
+   "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
   }
  ],
  "pozisyon": [
@@ -254,12 +188,12 @@
   },
   {
    "ad": "Fed fiyatlaması (9 Aralık kararı)",
-   "deger": "25 bp artış ≈%95 (CME FedWatch)",
-   "degisim": "para piyasaları %92 (TipRanks); 27 Kas CME %98.9",
-   "tarih": "1 Ara",
-   "kaynak": "Reuters (AOL) · TipRanks",
-   "url": "https://www.aol.com/articles/wall-st-futures-gain-ai-102253000.html"
+   "deger": "25 bp artış tam fiyatlı; 50 bp ≈%11",
+   "degisim": "FedWatch Ara +27.8 bp (önc. 26.0), Mart +62.4 bp",
+   "tarih": "1 Ara (kapanış)",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer okunamadı. Fed fiyatlaması 1 Ara (Reuters/TipRanks)."
+ "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer okunamadı. Fed fiyatlaması 1 Ara kapanışı (Newsquawk)."
 }
