@@ -1,6 +1,6 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 2 Ara 2026 ~00:40–01:00 TR (1 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:42 UTC'de tazelendi (son M5 barı 16:30 ET). Karne, aynı günün NY baskısındaki aralık bandıyla (o baskıda bant 'ön tahmin'di) karşılaştırır.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 2 Ara 2026 ~15:45–16:00 TR (07:45–08:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). ADP (16:15 TR) bu tarama sırasında henüz açıklanmamıştı.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,23 +8,23 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 473 puan (H 27,568 / L 27,096). NY bandı (ön tahmin) %50: 463–776 → İÇİNDE (alt sınıra yakın); %80: 374–1,004 → İÇİNDE; medyan 594'ün altında. Önceki gün high 27,193 ve gece high 27,377 yukarı KIRILDI; önceki gün low 26,736 ve gece low 26,992 kırılmadı. RTH kapanış ≈27,527 (günün üst ucunda). NDX nakit +%1.69, 27,524 (Newsquawk).",
-  "KARNE XAU: gerçekleşen RTH aralığı 58.9 $ (H 3,676 / L 3,617). NY bandı (ön tahmin) %50: 42.7–72.3 → İÇİNDE; %80: 34.5–94.9 → İÇİNDE; medyana (54.7) yakın. Önceki gün low 3,631 aşağı KIRILDI; önceki gün high 3,728, gece high 3,701 ve gece low 3,610 kırılmadı. Gece kazancı RTH'de geri verildi (kapanış ≈3,631). Not: altın ofseti 15 günlük, fiyatlar yaklaşık.",
-  "Bugünün verisi: ISM imalat 55.4 (bkl. 55.0, önc. 55.5); fiyatlar 70.2 (bkl. ≈71, önc. 75.2), istihdam 54.2, yeni siparişler 56.9. JOLTS 7.74 mn (bkl. 7.44–7.46, önc. 7.53 rev.). Sonrasında 10Y +9.8 bp %5.056, 2Y %4.837; DXY yılın zirvesi 104.75; WTI 86.41 (+4.01), Brent 94.79. İnşaat harcamaları ve S&P PMI finali bulunamadı (—).",
-  "Fed 9 Ara: 25 bp artış tamamen fiyatlı, 50 bp olasılığı ≈%11 (Newsquawk; FedWatch Ara +27.8 bp). Fed sessizlik döneminde; bu hafta Fed konuşması yok. Kapanış sonrası Marvell: düz. HBS 1.11 (bkl. 1.10), gelir 3.16 mlr $ (bkl. 3.15); hisse tepkisi, OKTA/MDB/NTAP sonuçları bu taramada bulunamadı (—).",
-  "YARIN (Çar 2 Ara): 16:15 TR ADP (bkl. +75–80 bin, kaynaklar farklı; önc. +86 bin) · 18:30 TR EIA ham petrol stokları (olağan saat; kaynakta teyit yok) · ECB konuşmacıları (Lagarde, Lane vb., saat —) · 00:00 TR (Per) CRM, SNOW bilançoları. Perşembe Huang Senato açık oturumu, Cuma 16:30 TR NFP."
+  "Bugün (Çar 2 Ara) VERİ GÜNÜ DEĞİL: majör veri (CPI/NFP/FOMC/PCE/PPI/perakende/GDP) yok. Olaylar: 16:15 TR ADP Kasım (bkl. +75 bin Dow Jones, +80 bin GS; önc. +86 bin) · 18:30 TR EIA ham petrol stokları (olağan saat; kaynakta teyit yok) · 00:00/00:05 TR (Per) Salesforce ve Snowflake bilançoları. Etiket: Olay riski.",
+  "Gece: Nasdaq vadelileri teknoloji baskısıyla −%0.6 ile −%1.1 arası (saat farkına göre), Dow vadelileri +%0.3. Neden: Huang'ın Kongre oturumunda Çin'e çip sızması iddiaları ve DoJ celbi haberi (NVDA önpiyasada −%2.4), Marvell'in güçlü rehberine rağmen satış. Berkshire, Warren Buffett'ın 96 yaşında vefat ettiğini duyurdu (Newsquawk ve TipRanks, Berkshire'a atfen).",
+  "Altın gece toparlandı (spot +%0.7, Newsquawk; 3,600 üstü). Hürmüz'de tankerlerin mayına çarptığı bildirildi (sayı kaynaklar arasında 2–3), Trump İran'la anlaşma aramadıklarını söyledi; Brent ≈96 $, WTI ≈87.6 $ (+%1.2–1.6). 10Y %5.05, DXY 104.74 (yıl zirvesine yakın), USD/JPY 161.4 — Japonya müdahaleye hazır olduğunu yineledi.",
+  "UYARI (XAU seviyeleri): Newsquawk spot aralıkları ile GC vadeli arasındaki fark bu iki gündür ≈25–27 $ (spot daha düşük); rapordaki XAU ofseti −3.5 $ (16 Kas ölçümü). GC=F kontrat değişimi olmuş olabilir; sayfadaki XAU mutlak seviyeleri (fiyat, önceki gün/gece H-L) FTM fiyatından ≈20–25 $ yukarıda olabilir. Aralık/ATR/lot hesapları farktan etkilenmez. FTM'de ofseti yeniden ölç.",
+  "Beklenen RTH aralığı (%80, ön tahmin — RTH başlamadığı için gece aralığı model tanımında henüz 'tamam' değil): US100 319–856 puan (medyan 507; ATR14 708, vol rejimi 'aşırı'), XAU 34–92 $ (medyan 53; ATR14 64, 'yüksek'). 0.25 ATR stop: US100 ≈177 puan → 0.01 lotta 35.4 $, 25 $'a SIĞMIYOR; XAU ≈16.0 $ → 0.01 lotta 16.1 $, 25 $'a sığıyor."
  ],
  "takvim_bugun": [
   {
    "tr": "16:15",
    "et": "08:15",
    "olay": "ADP özel sektör istihdamı (Kasım)",
-   "beklenti": "+80 bin",
+   "beklenti": "+75 bin",
    "onceki": "+86 bin",
    "onem": "orta",
-   "not": "Kaynaklar çelişiyor: DB +75 bin, GS konsensüs +80 bin, FactSet ≈+77.5 bin, Rio Times +80 bin",
-   "kaynak": "ZeroHedge (DB/GS) · HeyGoTrade · Rio Times",
-   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+   "not": "Dow Jones konsensüsü +75 bin (TipRanks/FXEmpire); GS +80 bin (ZeroHedge)",
+   "kaynak": "FXEmpire · TipRanks",
+   "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-e-mini-futures-slip-as-traders-await-adp-jobs-report-1649094"
   },
   {
    "tr": "18:30",
@@ -33,49 +33,49 @@
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "Bu taramadaki kaynaklarda yok; EIA'nın olağan Çarşamba saati. Petrol Hürmüz haberleriyle hareketli",
-   "kaynak": "Newsquawk (bağlam)",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
-  },
-  {
-   "tr": "—",
-   "et": "—",
-   "olay": "ABD 17 haftalık bono ihalesi (75 mlr $) · 10–20Y tahvil geri alımı (≤6 mlr $)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "düşük",
-   "not": "Saat kaynakta yok",
+   "not": "EIA olağan saati; kaynakta teyit yok. Dünkü özel (API) veri: ham −1.2 mn varil (bkl. −0.4 mn)",
    "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
   },
   {
    "tr": "—",
    "et": "—",
-   "olay": "ECB konuşmacıları (Lagarde, Kocher, Stournaras, Lane, Moulin, Vujcic) · Euro bölgesi işsizlik (Ekim)",
+   "olay": "ECB Lane, Schnabel, Vujcic · BoE Mann konuşmaları · Polonya MB kararı",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
    "not": "Saatler kaynakta yok",
-   "kaynak": "ZeroHedge (DB)",
-   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
   },
   {
    "tr": "00:00 (Per)",
    "et": "16:00",
-   "olay": "Bilanço: Salesforce (CRM), Snowflake (SNOW) — kapanış sonrası",
-   "beklenti": "CRM HBS 3.43 $ / gelir ≈11.46 mlr $ · SNOW HBS 0.60 $ / ≈1.65 mlr $",
+   "olay": "Bilanço: Salesforce (CRM)",
+   "beklenti": "HBS 3.45 $ / gelir 11.46 mlr $",
    "onceki": "—",
    "onem": "orta",
-   "not": "Zacks konsensüsü (HeyGoTrade aktarımı)",
-   "kaynak": "HeyGoTrade",
-   "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
+   "not": "Kapanış sonrası",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---2nd-december-2026-crm-snow"
+  },
+  {
+   "tr": "00:05 (Per)",
+   "et": "16:05",
+   "olay": "Bilanço: Snowflake (SNOW)",
+   "beklenti": "HBS 0.60 $ / gelir 1.65 mlr $",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "Kapanış sonrası",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---2nd-december-2026-crm-snow"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Çar 2 Ara",
    "etiket": "Olay riski",
-   "olaylar": "ADP 16:15 TR (bkl. +75–80 bin, önc. +86 bin) · EIA 18:30 TR · kapanış sonrası CRM, SNOW"
+   "olaylar": "ADP 16:15 TR (bkl. +75 bin, önc. +86 bin) · EIA 18:30 TR · kapanış sonrası CRM, SNOW"
   },
   {
    "gun": "Per 3 Ara",
@@ -93,56 +93,56 @@
    "olaylar": "FOMC; karar 9 Ara 22:00 TR (25 bp artış fiyatlı)"
   }
  ],
- "takvim_notu": "ISM hizmet Perşembe 18:00 TR: ISM major listesinde değil ama Ege'nin 'veri günü' tanımına göre Perşembe 'Veri günü' işaretlendi. ADP/NFP konsensüsleri kaynaklar arasında farklı (satır notlarında). EIA saati kaynakta teyit edilmedi. 10Y kapanışı kaynaklar arasında %5.028 (FXEmpire, gün içi) / %5.056 (Newsquawk, kapanış).",
+ "takvim_notu": "ADP konsensüsü kaynaklar arasında farklı (+75 bin Dow Jones / +80 bin GS). EIA saati kaynakta teyit edilmedi. Tanker sayısı Newsquawk'ta 2, TipRanks'te 3. Perşembe ISM hizmet: Newsquawk metni bunu 'gelecek haftanın girdisi' diye anıyor, takvim kaynakları Perşembe veriyor — Perşembe 'Veri günü' korunuyor. ISM major listesinde değil ama Ege'nin veri günü tanımına göre işaretlendi.",
  "basliklar": [
   {
-   "baslik": "Teknoloji toparlanması üçüncü güne uzadı",
-   "ozet": "NDX %1.69 artışla 27,524'ten kapattı; S&P %0.81, Dow %0.22 yükseldi. Sanayi ve teknoloji öndeydi, sağlık ve temel tüketim geriledi.",
+   "baslik": "Huang oturumu sonrası Nvidia baskı altında",
+   "ozet": "Milletvekilleri Huang'ın bazı çiplerin Çin'e ulaştığını kabul ettiğini öne sürdü; Reuters kaynakları DoJ'nin Nvidia'ya celp gönderdiğini aktardı. NVDA önpiyasada yaklaşık %2.4 geriledi.",
    "etki": "US100",
-   "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+   "kaynak": "Newsquawk · FXEmpire",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
   },
   {
-   "baslik": "Güçlü ISM ve JOLTS getirileri ve doları yukarı itti",
-   "ozet": "İmalat ve iş ilanları beklentiyi aştı, fiyat bileşeni geriledi. 10Y %5'in üstüne çıktı, dolar endeksi yılın zirvesini gördü.",
+   "baslik": "Marvell rehberi beklentinin üstünde, hisse yine de zayıf",
+   "ozet": "Q4 gelir rehberi 3.9 mlr $ (bkl. 3.75 mlr $). Yarı iletken tarafı gece Nvidia haberleriyle birlikte satış gördü.",
+   "etki": "US100",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
+  },
+  {
+   "baslik": "Warren Buffett vefat etti",
+   "ozet": "Newsquawk ve TipRanks, Berkshire Hathaway'in Buffett'ın Omaha'da 96 yaşında vefatını duyurduğunu bildirdi. Berkshire açıklaması bu taramada doğrudan okunmadı.",
+   "etki": "Bağlam",
+   "kaynak": "TipRanks · Newsquawk",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-2-wall-street-weighs-warren-buffetts-passing-and-rising-oil-prices"
+  },
+  {
+   "baslik": "Hürmüz'de mayın olayları, petrol yükselişte",
+   "ozet": "İran Devrim Muhafızları tankerlerin mayına çarptığını açıkladı; Trump İran'la anlaşma aramadıklarını, liderlik değişiminin sorun olmayacağını söyledi. Brent 96 $ civarına çıktı.",
    "etki": "İkisi",
-   "kaynak": "Newsquawk · FatTail",
-   "url": "https://fattail.ai/ism-manufacturing-nov-jolts-oct-dec-9-hike/"
+   "kaynak": "Newsquawk · TipRanks",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
   },
   {
-   "baslik": "Altın gece kazancını geri verdi",
-   "ozet": "Gece 3,700'e kadar çıkan altın, veri sonrası güçlenen dolar ve getirilerle RTH'de önceki gün dibinin altına indi.",
-   "etki": "XAU",
-   "kaynak": "FXEmpire · repo verisi (GC)",
-   "url": "https://www.fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
-  },
-  {
-   "baslik": "Hürmüz'de tanker olayları, petrol sert yükseldi",
-   "ozet": "Devrim Muhafızları Hürmüz'de tankerlerin mayına çarptığını öne sürdü; Husiler Suudi gaz tesisini hedef aldığını açıkladı. WTI 4 $'dan fazla yükseldi; Katar ABD-İran görüşmelerini canlandırmaya çalışıyor.",
+   "baslik": "Getiriler ve dolar yüksekte, yen müdahale bölgesine yakın",
+   "ozet": "ABD 10Y %5'in üstünde, DXY yıl zirvesine yakın. USD/JPY 161'in üstünde; Japonya Maliye Bakanı gerekirse harekete geçeceklerini söyledi (Temmuz müdahalesi 163.99'daydı).",
    "etki": "İkisi",
    "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
   },
   {
-   "baslik": "Trump'ın Nvidia'da devlet payı düşündüğü haberi",
-   "ozet": "ABD hükümetinin Nvidia'da hisse alabileceği haberleri NVDA'yı destekledi. Huang bugün Meclis'te kapalı oturumdaydı, Perşembe Senato'da açık oturum var.",
+   "baslik": "Trump'tan tarife mesajı; Kanada G20'de anlaşma arıyor",
+   "ozet": "Trump tarifelerin ABD'ye para getirdiğini yazdı. Kanada G20'yi olası tarife anlaşması için fırsat olarak görüyor.",
+   "etki": "Bağlam",
+   "kaynak": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---2nd-december-2026"
+  },
+  {
+   "baslik": "Bu akşam Salesforce ve Snowflake",
+   "ozet": "İki yazılım bilançosu kapanış sonrası; tepki Perşembe sabahı vadelilere yansır, Perşembe zaten veri günü.",
    "etki": "US100",
    "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
-  },
-  {
-   "baslik": "Marvell beklentiye yakın geldi",
-   "ozet": "Q3 düzeltilmiş HBS ve gelir beklentiyi kıl payı aştı; gece vadelilerine etkisi bu taramada görülemedi.",
-   "etki": "US100",
-   "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
-  },
-  {
-   "baslik": "Yarın akşam Salesforce ve Snowflake",
-   "ozet": "Yazılım tarafının iki büyük bilançosu Çarşamba kapanış sonrası; sonuçlar Perşembe sabahı vadelilere yansır.",
-   "etki": "US100",
-   "kaynak": "HeyGoTrade",
-   "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---2nd-december-2026-crm-snow"
   }
  ],
  "pozisyon": [
@@ -195,5 +195,5 @@
    "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer okunamadı. Fed fiyatlaması 1 Ara kapanışı (Newsquawk)."
+ "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer bulunamadı. Fed fiyatlaması 1 Ara kapanışı (Newsquawk); bu sabahki kaynaklarda güncel olasılık yok."
 }
