@@ -1,6 +1,6 @@
 {
- "baski": "NY öncesi baskı",
- "derleme_notu": "NY öncesi tarama 3 Ara 2026 ~15:45–16:15 TR (07:45–08:15 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). Fiyatlar repodaki NQ=F/GC=F + ofset; haber sitelerindeki ara değerler farklı saatlere ait olabilir.",
+ "baski": "Gün sonu baskısı",
+ "derleme_notu": "Gün sonu taraması 4 Ara 2026 ~00:40–01:10 TR (3 Ara 16:40 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:03 UTC'de tazelendi (son M5 barı 15:50 ET). Endeks kapanışları kaynaklarda resmî değil (gün içi); fiyatlar repodaki NQ=F/GC=F + ofset.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,162 +8,140 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "BUGÜN VERİ GÜNÜ (Ege'nin tanımıyla): 16:30 TR işsizlik başvuruları (bkl. 190 bin, önc. 189 bin) · 17:45 TR S&P hizmet PMI final (bkl. 54.8) · 18:00 TR ISM hizmet (bkl. 54.6–54.7, önc. 54.5) ve fabrika siparişleri (bkl. %0.4) · 18:00 TR Jensen Huang Senato Bankacılık Komitesi açık oturumu (saat önceki taramadan; bu taramada teyit edilemedi). Modelin 'major' bayrağı 0 (CPI/NFP/FOMC/PCE/PPI/perakende/GDP yok). Fed sessizlik döneminde; konuşmacı bulunamadı.",
-  "Gece: US100 ≈27,039 (önceki RTH kapanışına göre −%1.2); gece H 27,569 / L 26,986 (583 puan ≈0.85 ATR — medyan gece aralığının üstünde). CRM mesai öncesi ≈−%10.6 (zayıf Ç4 rehberi), NVDA ≈−%2, SNOW ≈+%8.7; VIX ≈20–21.",
-  "XAU ≈3,770 (+%2.3); gece H 3,780 / L 3,659 (120 $ ≈1.9 ATR — geniş gece senaryosu seviyesinde). Aynı anda Bitcoin ≈−%11 (≈52.7–53.7 bin $), gümüş ≈+%4. Kaynaklar altın yükselişine net bir katalizör yazmıyor. 10Y ≈%5.08, DXY ≈105.0, Brent ≈91–93 $ (−%2–3).",
-  "Yarın (Cum 4 Ara) VERİ GÜNÜ: 16:30 TR Kasım NFP (bkl. ≈+90 bin, önc. +165 bin). FOMC kararı 9 Ara 22:00 TR, 25 bp artış fiyatlı.",
-  "BEKLENEN RTH ARALIĞI (%80, ön tahmin — bant RTH açılışında kesinleşir; gece aralıkları medyanı aştığı için geniş senaryo daha ilgili): US100 ana 315–845 puan (medyan 500), geniş gece senaryosu 346–929 · XAU ana 33–92 $ (medyan 53), geniş 38–104. 0.25 ATR stop: US100 172 puan → 0.01 lotta 34.4 $ → 25 $'a SIĞMIYOR · XAU 15.8 $ → 0.01 lotta 15.9 $ → sığıyor."
+  "KARNE US100: gerçekleşen RTH aralığı 497.5 puan (H 27,751 / L 27,254; açılış 27,259 → kapanış ≈27,564). NY baskısı bandı %50 [390–653] ve %80 [315–845] içinde; gece tamamlandıktan sonraki kesin bant (%50 392–656, %80 316–849) içinde. RTH'de önceki gün high (27,513) ve gece high (27,569) kırıldı; önceki gün low (27,194) ve gece low (26,971) kırılmadı (önceki gün low'u gece kırılmıştı). Gece aralığı 599 puan (≈0.87 ATR).",
+  "KARNE XAU: gerçekleşen RTH aralığı 35.5 $ (H 3,794 / L 3,759) — NY baskısı bandının %80'i [33–92] içinde ama %50 bandının [41–70] altında; gece sonrası kesin bandın %80 alt ucunun (39.0) da altında kaldı → BANT DIŞI (dar). Gece aralığı 140.7 $ (≈2.2 ATR) genişti; RTH gece high'ını (3,800) ve low'unu (3,659) kırmadı. Önceki gün high (3,703) gece kırılmıştı, RTH tamamen onun üstünde işledi.",
+  "Gün: ISM hizmet 55.8 (bkl. 54.6–54.7, önc. 54.5) ve işsizlik başvuruları 181 bin (bkl. 188–190 bin) beklentiden güçlü geldi (TMGM · Helious başlıkları). Huang Senato oturumu ≈13:40 ET'de bitti; NVDA gün içinde −%3'ten ≈−%1.5'e toparladı. Bitcoin ≈−%12–13 (iki yılın dibi, NSA'nın kuantum sonrası şifreleme uyarısı gündemde), WTI ≈−%3.",
+  "YARIN (Cum 4 Ara) VERİ GÜNÜ: 16:30 TR Kasım NFP (bkl. ≈90 bin, önc. +165 bin; işsizlik bkl. %4.1; saatlik ücret aylık bkl. +%0.3) · 18:00 TR UMich öncü (bkl. 53.1, önc. 51.5; tek kaynak). Fed sessizlik döneminde, konuşmacı yok.",
+  "Önümüzdeki hafta: FOMC kararı Çar 9 Ara 22:00 TR (CME: 25 bp artış ≈%92, 50 bp ≈%8 — TradingKey, 3 Ara) · Kasım CPI Per 10 Ara 16:30 TR."
  ],
  "takvim_bugun": [
   {
-   "tr": "15:30",
-   "et": "07:30",
-   "olay": "Challenger işten çıkarmalar (Kasım)",
-   "beklenti": "—",
-   "onceki": "yıllık −%71.3",
-   "onem": "düşük",
-   "not": "Saat kaynaklar arasında çelişkili (FXNX 05:30 ET); gerçekleşen değer bu taramada bulunamadı",
-   "kaynak": "Yahoo · FXNX",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "Tarım dışı istihdam (NFP, Kasım)",
+   "beklenti": "≈90 bin",
+   "onceki": "+165 bin",
+   "onem": "yüksek",
+   "not": "Yahoo/Investing 92 bin; tahmin aralığı 75–100 bin (Natixis–Barclays). Ağustos–Eylül revizyonları kaynaklarda çelişkili",
+   "kaynak": "Admirals · TradingKey · Yahoo",
+   "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
   },
   {
    "tr": "16:30",
    "et": "08:30",
-   "olay": "Haftalık işsizlik başvuruları",
-   "beklenti": "190 bin",
-   "onceki": "189 bin",
+   "olay": "İşsizlik oranı (Kasım)",
+   "beklenti": "%4.1",
+   "onceki": "%4.1",
+   "onem": "yüksek",
+   "not": "Natixis %4.2 bekliyor",
+   "kaynak": "Yahoo · Admirals · TradingKey",
+   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "Ortalama saatlik kazanç (aylık / yıllık)",
+   "beklenti": "+%0.3 / —",
+   "onceki": "+%0.4 / +%3.1",
    "onem": "orta",
-   "not": "Gün sonu taramasında Investing.com bkl. 188 bin",
-   "kaynak": "FXNX",
-   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
-  },
-  {
-   "tr": "17:45",
-   "et": "09:45",
-   "olay": "S&P Global hizmet PMI (Kasım, final)",
-   "beklenti": "54.8",
-   "onceki": "54.7",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "FXNX",
-   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
+   "not": "Yıllık için konsensüs bulunamadı",
+   "kaynak": "Yahoo · Admirals",
+   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
   },
   {
    "tr": "18:00",
    "et": "10:00",
-   "olay": "ISM hizmet PMI (Kasım)",
-   "beklenti": "54.6–54.7",
-   "onceki": "54.5",
-   "onem": "yüksek",
-   "not": "FXNX 54.6, Yahoo 54.7; önceki ödenen fiyatlar 73",
-   "kaynak": "FXNX · Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "Fabrika siparişleri (Ekim)",
-   "beklenti": "%0.4",
-   "onceki": "%1.8",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "FXNX",
-   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "Jensen Huang — Senato Bankacılık Komitesi açık oturumu (ihracat kontrolleri)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "yüksek",
-   "not": "Saat önceki taramadan (Admirals); bugünkü kaynaklarda saat yok. NVDA ve yarı iletkenler için olay riski",
-   "kaynak": "Senato Bankacılık Komitesi · Admirals",
-   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-  },
-  {
-   "tr": "18:30",
-   "et": "10:30",
-   "olay": "EIA doğalgaz stokları",
-   "beklenti": "—",
-   "onceki": "−24 bcf",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "FXNX",
-   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
-  },
-  {
-   "tr": "—",
-   "et": "açılış öncesi",
-   "olay": "Bilançolar: Kroger, Dollar General, Ulta, DocuSign, Veeva, RBC, TD, Brown-Forman",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "düşük",
-   "not": "Rakam yok; liste kaynakta",
-   "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "olay": "Michigan tüketici güveni (Aralık, öncü)",
+   "beklenti": "53.1",
+   "onceki": "51.5",
+   "onem": "orta",
+   "not": "Tek kaynak; enflasyon beklentisi önceki 1Y %3.7, 5Y %3.3",
+   "kaynak": "Yahoo (Investing.com)",
+   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
   }
  ],
  "takvim_hafta": [
   {
-   "gun": "Per 3 Ara",
-   "etiket": "Veri günü",
-   "olaylar": "İşsizlik başvuruları 16:30 TR · S&P hizmet PMI 17:45 · ISM hizmet + fabrika siparişleri 18:00 TR · Huang Senato oturumu 18:00 TR"
-  },
-  {
    "gun": "Cum 4 Ara",
    "etiket": "Veri günü",
-   "olaylar": "Kasım NFP 16:30 TR — bkl. ≈+90 bin, önc. +165 bin · UMich öncü 18:00 TR (bkl. 53.1)"
+   "olaylar": "NFP + işsizlik + ücretler 16:30 TR · UMich öncü 18:00 TR"
   },
   {
-   "gun": "Sal 8 – Çar 9 Ara",
+   "gun": "Pzt 7 Ara",
+   "etiket": "Normal",
+   "olaylar": "Kaynaklarda veri yok"
+  },
+  {
+   "gun": "Sal 8 Ara",
    "etiket": "Olay riski",
-   "olaylar": "FOMC; karar 9 Ara 22:00 TR (25 bp artış fiyatlı)"
+   "olaylar": "Verimlilik/birim maliyet (Ç3 revize) 16:30 TR · FOMC toplantısı başlıyor"
+  },
+  {
+   "gun": "Çar 9 Ara",
+   "etiket": "Veri günü",
+   "olaylar": "FOMC kararı 22:00 TR, basın toplantısı 22:30 TR"
+  },
+  {
+   "gun": "Per 10 Ara",
+   "etiket": "Veri günü",
+   "olaylar": "Kasım CPI 16:30 TR"
+  },
+  {
+   "gun": "Cum 11 Ara",
+   "etiket": "Olay riski",
+   "olaylar": "ABD federal bütçe finansman son günü (Admirals)"
   }
  ],
- "takvim_notu": "ISM hizmet beklentisi 54.6 (FXNX, 1 Ara önizleme) / 54.7 (Yahoo). İşsizlik başvurusu bkl. 188–190 bin. Challenger saati çelişkili ve gerçekleşen bulunamadı. Huang oturum saati bugünkü kaynaklarda yok. Dow vadeli yönü TradingKey'de (+%0.7) diğerleriyle (−%0.6/−0.7) çelişiyor.",
+ "takvim_notu": "NFP beklentisi 90 bin (Admirals, TradingKey) / 92 bin (Yahoo, 30 Kas). UMich yalnız tek kaynakta. Bugünün ISM ve başvuru rakamları arama sonuç başlıklarından (TMGM, Helious, Fattail); sayfa içi teyit yapılamadı. Endeks kapanışları kaynaklarda yok (gün içi değerler).",
  "basliklar": [
   {
-   "baslik": "Salesforce zayıf rehberle mesai öncesi ≈%10 düşüşte",
-   "ozet": "Ç3 beklentiyi aştı ama Ç4 gelir ve kâr rehberi konsensüsün altında kaldı; hisse açılış öncesi yaklaşık %10.6 geride.",
-   "etki": "US100",
-   "kaynak": "TradingKey · Yahoo",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey"
-  },
-  {
-   "baslik": "Huang bugün Senato'da; Nvidia baskı altında",
-   "ozet": "Çin'e çip sızdırılması iddiaları ve ihracat kontrolleri üzerine açık oturum. Hazırlanmış metninde çiplerin Çin'e saptırıldığına inanmadığını söylediği aktarılıyor; Temsilciler Meclisi tarafındaki bir okuma bunun tersini ileri sürüyor.",
-   "etki": "US100",
-   "kaynak": "Yahoo · Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
-  },
-  {
-   "baslik": "Altın 3,770 civarında, Bitcoin %11 çöktü",
-   "ozet": "Altın vadeli %2.4 yukarıda, gümüş %4 yukarıda; aynı saatlerde Bitcoin 53 bin $ altına indi, MSTR açılış öncesi ≈%15 düşüşte. Kaynaklar altındaki hareket için tek bir katalizör vermiyor.",
-   "etki": "İkisi",
-   "kaynak": "Yahoo · TradingKey",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey"
-  },
-  {
-   "baslik": "Vadeliler gerilemede, VIX 20 üstünde",
-   "ozet": "Nasdaq 100 vadeli üç günlük yükseliş serisinin ardından ≈%0.5–0.6, S&P vadeli ≈%0.7 geride; VIX yaklaşık %5–11 yükselişle 19–20 bandında.",
+   "baslik": "Huang Senato'da: kaçakçılığı kabul etti, 'daha dikkatli olmalıydım' dedi",
+   "ozet": "Nvidia CEO'su çiplerinin bulunduğu bilgisayarların kaçırıldığını medya aracılığıyla öğrendiğini söyledi; ayrılık döneminde Trump ve Vance ile görüştüğünü doğruladı. NVDA gün içinde −%3'ten ≈−%1.5'e toparladı, AMD ≈+%6.",
    "etki": "US100",
    "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
   },
   {
-   "baslik": "Getiriler %5 üstünde, Fed artışı fiyatlı",
-   "ozet": "10Y ≈%5.08, DXY ≈105. Piyasalar 9 Ara toplantısında 25 bp artışı fiyatlıyor; Fed sessizlik döneminde.",
+   "baslik": "ISM hizmet 55.8, başvurular 181 bin",
+   "ozet": "Hizmet endeksi beklentinin üstünde geldi, haftalık başvurular düştü. NFP öncesi işgücü piyasasının sıkı kaldığı görüntüsü sürüyor.",
    "etki": "İkisi",
-   "kaynak": "Yahoo · ATFX",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261203-daily-market-highlight"
+   "kaynak": "TMGM · Helious",
+   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/us-ism-services-pmi-rose-to-558-in-november-202612031505"
   },
   {
-   "baslik": "Hürmüz'de yeni saldırılar, petrol yine de geride",
-   "ozet": "İran'ın Hürmüz Boğazı'ndaki saldırılarını sürdürdüğü bildiriliyor; buna karşın WTI ≈85.5 $ ile %1.5–2 geride, Brent 91–93 $ (kaynaklar farklı saatlerde).",
+   "baslik": "Bitcoin iki yılın dibinde, kuantum-şifreleme kaygısı",
+   "ozet": "NSA'nın kuantum sonrası şifrelemeye geçişi hızlandırma tavsiyesi sonrası BTC %13'e kadar düştü, 51 bin $ altını gördü; Strategy ≈−%15, Coinbase ≈−%8, siber güvenlik hisseleri yükseldi.",
    "etki": "Bağlam",
-   "kaynak": "Yahoo · TradingKey",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "kaynak": "Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  },
+  {
+   "baslik": "Altın %2.5 yukarıda, 3,770 üzerinde",
+   "ozet": "Altın vadeli gün boyu yükseldi, gümüş de güçlü. Kaynaklar belirgin tek bir katalizör yazmıyor.",
+   "etki": "XAU",
+   "kaynak": "Yahoo · Benzinga",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/63844045/gold-gains-over-2-ism-services-pmi-rises-in-november"
+  },
+  {
+   "baslik": "Tesla–SpaceX birleşme görüşmeleri haberi",
+   "ozet": "CNBC'ye göre iki şirket arasında görüşmeler var ve Noel'den önce sonuç çıkabilir.",
+   "etki": "US100",
+   "kaynak": "Yahoo (CNBC)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  },
+  {
+   "baslik": "Petrol Hürmüz saldırılarına rağmen düştü",
+   "ozet": "İran'ın Hürmüz'deki saldırılarını sürdürdüğü bildirilirken WTI ≈84–85 $ ile ≈%3 geride, Brent ≈90 $.",
+   "etki": "Bağlam",
+   "kaynak": "Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  },
+  {
+   "baslik": "Yarın NFP, sonraki hafta FOMC ve CPI",
+   "ozet": "Kasım istihdamında yavaşlama bekleniyor; Fed'in 9 Ara'da 25 bp artırması ≈%92 fiyatlı, Ocak artışı ≈%72.",
+   "etki": "İkisi",
+   "kaynak": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
   }
  ],
  "pozisyon": [
@@ -209,12 +187,12 @@
   },
   {
    "ad": "Fed fiyatlaması (9 Aralık kararı)",
-   "deger": "25 bp artış tam fiyatlı; 50 bp ≈%11",
-   "degisim": "FedWatch Ara +27.8 bp (önc. 26.0), Mart +62.4 bp",
-   "tarih": "1 Ara (kapanış)",
-   "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
+   "deger": "25 bp artış ≈%91.8; 50 bp ≈%8.2",
+   "degisim": "Ocak artışı ≈%71.5, Mart ≈%53.5",
+   "tarih": "3 Ara",
+   "kaynak": "TradingKey (CME FedWatch)",
+   "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer bulunamadı. Fed fiyatlaması 1 Ara kapanışı (Newsquawk); bugünkü kaynaklar 25 bp artışın fiyatlı olduğunu teyit ediyor, olasılık vermiyor."
+ "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer bulunamadı. Fed fiyatlaması TradingKey'in 3 Ara CME FedWatch aktarımı (grafik teyit edilemedi)."
 }
