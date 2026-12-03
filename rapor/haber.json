@@ -1,6 +1,6 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 3 Ara 2026 ~00:40–01:00 TR (2 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:41 UTC'de tazelendi (son M5 barı 16:30 ET). Endeks resmi kapanışları web kaynaklarında okunamadı; NDX kapanışı repodaki Yahoo ^NDX verisinden.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 3 Ara 2026 ~15:45–16:15 TR (07:45–08:15 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). Fiyatlar repodaki NQ=F/GC=F + ofset; haber sitelerindeki ara değerler farklı saatlere ait olabilir.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,145 +8,112 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: Gerçekleşen RTH aralığı 314 puan (H 27,513 / L 27,199). NY baskısındaki bant (ön tahmin) %50: 395–662, %80: 319–856 → İKİ BANDIN DA DIŞINDA (alt sınırın ≈5 puan altında; beklenenden dar gün). Önceki gün H/L (27,568 / 26,992) kırılmadı; RTH gece high'ını (27,504) ≈9 puan aştı, gece low'u (27,194) RTH'de kırılmadı. NDX kapanışı 27,368 (−%0.57).",
-  "KARNE XAU: Gerçekleşen RTH aralığı 33.7 $ (H 3,692 / L 3,658). Bant %50: 41.6–70.4 → dışında (dar); %80: 33.6–92.5 → içinde (alt sınırda). Önceki gün high (3,701) ve low (3,610) ikisi de GECE seansında kırıldı (gün H 3,703 / L 3,591, ikisi de gece); RTH, gece H/L'ını kırmadı ama önceki RTH high'ını (3,676) aştı.",
-  "Gün: ADP Kasım +76 bin (bkl. +80 bin; Ekim +86 binden +67 bine revize). Altın gün boyu yükseldi (spot ≈3,680–3,690, +%1.5 civarı, Kitco/Yahoo ara değerler). NVDA ≈−%3 (Çin ihracat soruşturması), 10Y ≈%5.07, DXY ≈104.8. Kapanış sonrası: Salesforce beklenti üstü sonuç ama zayıf Ç4 rehberi → ≈−%9–10; Snowflake güçlü rehber → ≈+%8.5. US100 kapanıştan sonra ≈27,324'te.",
-  "YARIN (Per 3 Ara) VERİ GÜNÜ: 13:30 TR Challenger · 16:30 TR işsizlik başvuruları (bkl. 188 bin, önc. 189 bin) · 17:45 TR S&P hizmet PMI (bkl./önc. 54.7) · 18:00 TR ISM hizmet (bkl./önc. 54.5) ve fabrika siparişleri (bkl. %0.4, önc. %1.8) · 18:00 TR Jensen Huang Senato Bankacılık Komitesi açık oturumu · 18:30 TR doğalgaz stokları.",
-  "Cuma 4 Ara VERİ GÜNÜ: 16:30 TR Kasım NFP (bkl. +92 bin, önc. +165 bin; işsizlik bkl. %4.1) · 18:00 TR UMich öncü (bkl. 53.1, önc. 51.5). FOMC kararı 9 Ara 22:00 TR."
+  "BUGÜN VERİ GÜNÜ (Ege'nin tanımıyla): 16:30 TR işsizlik başvuruları (bkl. 190 bin, önc. 189 bin) · 17:45 TR S&P hizmet PMI final (bkl. 54.8) · 18:00 TR ISM hizmet (bkl. 54.6–54.7, önc. 54.5) ve fabrika siparişleri (bkl. %0.4) · 18:00 TR Jensen Huang Senato Bankacılık Komitesi açık oturumu (saat önceki taramadan; bu taramada teyit edilemedi). Modelin 'major' bayrağı 0 (CPI/NFP/FOMC/PCE/PPI/perakende/GDP yok). Fed sessizlik döneminde; konuşmacı bulunamadı.",
+  "Gece: US100 ≈27,039 (önceki RTH kapanışına göre −%1.2); gece H 27,569 / L 26,986 (583 puan ≈0.85 ATR — medyan gece aralığının üstünde). CRM mesai öncesi ≈−%10.6 (zayıf Ç4 rehberi), NVDA ≈−%2, SNOW ≈+%8.7; VIX ≈20–21.",
+  "XAU ≈3,770 (+%2.3); gece H 3,780 / L 3,659 (120 $ ≈1.9 ATR — geniş gece senaryosu seviyesinde). Aynı anda Bitcoin ≈−%11 (≈52.7–53.7 bin $), gümüş ≈+%4. Kaynaklar altın yükselişine net bir katalizör yazmıyor. 10Y ≈%5.08, DXY ≈105.0, Brent ≈91–93 $ (−%2–3).",
+  "Yarın (Cum 4 Ara) VERİ GÜNÜ: 16:30 TR Kasım NFP (bkl. ≈+90 bin, önc. +165 bin). FOMC kararı 9 Ara 22:00 TR, 25 bp artış fiyatlı.",
+  "BEKLENEN RTH ARALIĞI (%80, ön tahmin — bant RTH açılışında kesinleşir; gece aralıkları medyanı aştığı için geniş senaryo daha ilgili): US100 ana 315–845 puan (medyan 500), geniş gece senaryosu 346–929 · XAU ana 33–92 $ (medyan 53), geniş 38–104. 0.25 ATR stop: US100 172 puan → 0.01 lotta 34.4 $ → 25 $'a SIĞMIYOR · XAU 15.8 $ → 0.01 lotta 15.9 $ → sığıyor."
  ],
  "takvim_bugun": [
   {
-   "tr": "16:15",
-   "et": "08:15",
-   "olay": "ADP özel sektör istihdamı (Kasım) — GERÇEKLEŞEN +76 bin",
-   "beklenti": "+80 bin",
-   "onceki": "+67 bin (revize; ilk +86 bin)",
-   "onem": "orta",
-   "not": "Dow Jones konsensüsü sabah +75 bin idi",
-   "kaynak": "Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november"
-  },
-  {
-   "tr": "18:30",
-   "et": "10:30",
-   "olay": "EIA ham petrol stokları",
+   "tr": "15:30",
+   "et": "07:30",
+   "olay": "Challenger işten çıkarmalar (Kasım)",
    "beklenti": "—",
-   "onceki": "—",
+   "onceki": "yıllık −%71.3",
    "onem": "düşük",
-   "not": "Gerçekleşen değer bu taramada bulunamadı",
-   "kaynak": "Investing.com",
-   "url": "https://in.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5730980"
+   "not": "Saat kaynaklar arasında çelişkili (FXNX 05:30 ET); gerçekleşen değer bu taramada bulunamadı",
+   "kaynak": "Yahoo · FXNX",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
-   "tr": "00:00 (Per)",
-   "et": "16:00",
-   "olay": "Bilanço: Salesforce (CRM) — gelir 11.63 mlr $, düz. HBS 4.14 $",
-   "beklenti": "HBS 3.45 $ / gelir 11.46 mlr $",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Ç4 gelir rehberi 12.14–12.29 mlr $ (bkl. 12.34); mesai sonrası ≈−%9–10",
-   "kaynak": "StockAnalysis · TECHi",
-   "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"
-  },
-  {
-   "tr": "00:05 (Per)",
-   "et": "16:05",
-   "olay": "Bilanço: Snowflake (SNOW) — ürün geliri 1.68 mlr $",
-   "beklenti": "HBS 0.60 $ / gelir 1.65 mlr $",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Yıllık ürün geliri rehberi 6.232 mlr $'a yükseltildi; mesai sonrası ≈+%8.5",
-   "kaynak": "TECHi",
-   "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/"
-  },
-  {
-   "tr": "13:30 (Per)",
-   "et": "05:30",
-   "olay": "YARIN: Challenger işten çıkarmalar",
-   "beklenti": "—",
-   "onceki": "43.99 bin",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"
-  },
-  {
-   "tr": "16:30 (Per)",
+   "tr": "16:30",
    "et": "08:30",
-   "olay": "YARIN: Haftalık işsizlik başvuruları",
-   "beklenti": "188 bin",
+   "olay": "Haftalık işsizlik başvuruları",
+   "beklenti": "190 bin",
    "onceki": "189 bin",
    "onem": "orta",
-   "not": "NY baskısında bkl. 190 bin idi",
-   "kaynak": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"
+   "not": "Gün sonu taramasında Investing.com bkl. 188 bin",
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
   },
   {
-   "tr": "17:45 (Per)",
+   "tr": "17:45",
    "et": "09:45",
-   "olay": "YARIN: S&P Global hizmet PMI (final)",
-   "beklenti": "54.7",
+   "olay": "S&P Global hizmet PMI (Kasım, final)",
+   "beklenti": "54.8",
    "onceki": "54.7",
    "onem": "düşük",
    "not": "",
-   "kaynak": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
   },
   {
-   "tr": "18:00 (Per)",
+   "tr": "18:00",
    "et": "10:00",
-   "olay": "YARIN: ISM hizmet PMI",
-   "beklenti": "54.5",
+   "olay": "ISM hizmet PMI (Kasım)",
+   "beklenti": "54.6–54.7",
    "onceki": "54.5",
    "onem": "yüksek",
-   "not": "NY baskısında DB tahmini 55.1 anılmıştı",
-   "kaynak": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"
+   "not": "FXNX 54.6, Yahoo 54.7; önceki ödenen fiyatlar 73",
+   "kaynak": "FXNX · Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
-   "tr": "18:00 (Per)",
+   "tr": "18:00",
    "et": "10:00",
-   "olay": "YARIN: Fabrika siparişleri",
+   "olay": "Fabrika siparişleri (Ekim)",
    "beklenti": "%0.4",
    "onceki": "%1.8",
    "onem": "düşük",
    "not": "",
-   "kaynak": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
   },
   {
-   "tr": "18:00 (Per)",
+   "tr": "18:00",
    "et": "10:00",
-   "olay": "YARIN: Jensen Huang — Senato Bankacılık Komitesi açık oturumu",
+   "olay": "Jensen Huang — Senato Bankacılık Komitesi açık oturumu (ihracat kontrolleri)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "yüksek",
-   "not": "Tek tanık; çip ihracat kontrolleri. İki kaynak 10:00 ET'de uyumlu",
-   "kaynak": "Admirals",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/jensen-huang-congress-testimony-december-1-nvidia-stock"
+   "not": "Saat önceki taramadan (Admirals); bugünkü kaynaklarda saat yok. NVDA ve yarı iletkenler için olay riski",
+   "kaynak": "Senato Bankacılık Komitesi · Admirals",
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
   },
   {
-   "tr": "18:30 (Per)",
+   "tr": "18:30",
    "et": "10:30",
-   "olay": "YARIN: Doğalgaz stokları",
+   "olay": "EIA doğalgaz stokları",
    "beklenti": "—",
-   "onceki": "−24 mlr ft³",
+   "onceki": "−24 bcf",
    "onem": "düşük",
    "not": "",
-   "kaynak": "Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5062325"
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-thursday-3-december-2026-key-releases"
+  },
+  {
+   "tr": "—",
+   "et": "açılış öncesi",
+   "olay": "Bilançolar: Kroger, Dollar General, Ulta, DocuSign, Veeva, RBC, TD, Brown-Forman",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "Rakam yok; liste kaynakta",
+   "kaynak": "Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Per 3 Ara",
    "etiket": "Veri günü",
-   "olaylar": "İşsizlik başvuruları 16:30 TR (bkl. 188 bin) · S&P hizmet PMI 17:45 · ISM hizmet 18:00 TR (bkl. 54.5) · fabrika siparişleri 18:00 · Huang Senato oturumu 18:00 TR · CRM/SNOW tepkisi açılışta"
+   "olaylar": "İşsizlik başvuruları 16:30 TR · S&P hizmet PMI 17:45 · ISM hizmet + fabrika siparişleri 18:00 TR · Huang Senato oturumu 18:00 TR"
   },
   {
    "gun": "Cum 4 Ara",
    "etiket": "Veri günü",
-   "olaylar": "Kasım NFP 16:30 TR — bkl. +92 bin (30 Kas tahmini; kaynaklara göre +80–115 bin), önc. +165 bin; işsizlik bkl. %4.1; saatlik kazanç bkl. +%0.3 · UMich öncü 18:00 TR (bkl. 53.1)"
+   "olaylar": "Kasım NFP 16:30 TR — bkl. ≈+90 bin, önc. +165 bin · UMich öncü 18:00 TR (bkl. 53.1)"
   },
   {
    "gun": "Sal 8 – Çar 9 Ara",
@@ -154,49 +121,49 @@
    "olaylar": "FOMC; karar 9 Ara 22:00 TR (25 bp artış fiyatlı)"
   }
  ],
- "takvim_notu": "İşsizlik başvurusu beklentisi kaynaklar arasında 188–190 bin. NFP beklentisi 30 Kas tarihli (+92 bin); NY baskısındaki kaynaklar +80–90 bin veriyordu, bir analizde fısıltı ≈115 bin. ISM hizmet bkl. Investing.com'da 54.5, DB 55.1. EIA gerçekleşen değeri bulunamadı. Endekslerin resmi kapanış rakamları okunamadı (kaynak sayfalar erişilemedi); NDX kapanışı veri dosyasından.",
+ "takvim_notu": "ISM hizmet beklentisi 54.6 (FXNX, 1 Ara önizleme) / 54.7 (Yahoo). İşsizlik başvurusu bkl. 188–190 bin. Challenger saati çelişkili ve gerçekleşen bulunamadı. Huang oturum saati bugünkü kaynaklarda yok. Dow vadeli yönü TradingKey'de (+%0.7) diğerleriyle (−%0.6/−0.7) çelişiyor.",
  "basliklar": [
   {
-   "baslik": "Salesforce zayıf rehberle mesai sonrası sert düştü",
-   "ozet": "Ç3 gelir ve kâr beklentiyi aştı ancak Ç4 gelir ve kâr rehberi konsensüsün altında kaldı; hisse kapanış sonrası yaklaşık %9–10 geriledi.",
+   "baslik": "Salesforce zayıf rehberle mesai öncesi ≈%10 düşüşte",
+   "ozet": "Ç3 beklentiyi aştı ama Ç4 gelir ve kâr rehberi konsensüsün altında kaldı; hisse açılış öncesi yaklaşık %10.6 geride.",
    "etki": "US100",
-   "kaynak": "StockAnalysis · TECHi",
-   "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"
+   "kaynak": "TradingKey · Yahoo",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey"
   },
   {
-   "baslik": "Snowflake rehberi yükseltti, hisse mesai sonrası yükseldi",
-   "ozet": "Ürün geliri yıllık %45 arttı, yıllık ürün geliri ve marj rehberi yukarı çekildi; hisse kapanış sonrası %8.5 civarı yukarıda.",
+   "baslik": "Huang bugün Senato'da; Nvidia baskı altında",
+   "ozet": "Çin'e çip sızdırılması iddiaları ve ihracat kontrolleri üzerine açık oturum. Hazırlanmış metninde çiplerin Çin'e saptırıldığına inanmadığını söylediği aktarılıyor; Temsilciler Meclisi tarafındaki bir okuma bunun tersini ileri sürüyor.",
    "etki": "US100",
-   "kaynak": "TECHi",
-   "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/"
+   "kaynak": "Yahoo · Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
   },
   {
-   "baslik": "Nvidia %3 düştü, gözler Perşembe'deki Senato oturumunda",
-   "ozet": "Çin'e çip ihracatı konusundaki inceleme ve celp haberi hisseyi gün boyu baskıladı. Huang yarın 10:00 ET'de Senato Bankacılık Komitesi'nde açık oturumda tek tanık.",
-   "etki": "US100",
-   "kaynak": "Yahoo/Motley Fool · Admirals",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/jensen-huang-congress-testimony-december-1-nvidia-stock"
-  },
-  {
-   "baslik": "ADP beklentinin biraz altında, Ekim aşağı revize",
-   "ozet": "Kasım'da özel sektör 76 bin istihdam ekledi (bkl. 80 bin), Ekim 67 bine revize edildi. Altın veri sonrası gün yükseklerine yakın işlem gördü.",
+   "baslik": "Altın 3,770 civarında, Bitcoin %11 çöktü",
+   "ozet": "Altın vadeli %2.4 yukarıda, gümüş %4 yukarıda; aynı saatlerde Bitcoin 53 bin $ altına indi, MSTR açılış öncesi ≈%15 düşüşte. Kaynaklar altındaki hareket için tek bir katalizör vermiyor.",
    "etki": "İkisi",
-   "kaynak": "Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november"
+   "kaynak": "Yahoo · TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey"
   },
   {
-   "baslik": "Dow yükselişini sürdürdü, Nasdaq teknolojiyle geriledi",
-   "ozet": "Gün içinde yatırımcılar teknolojiden kamu hizmetleri ve sağlığa döndü; MongoDB bilanço sonrası %16, Macy's %13 düştü, Eli Lilly rehber artışıyla %3 yükseldi.",
+   "baslik": "Vadeliler gerilemede, VIX 20 üstünde",
+   "ozet": "Nasdaq 100 vadeli üç günlük yükseliş serisinin ardından ≈%0.5–0.6, S&P vadeli ≈%0.7 geride; VIX yaklaşık %5–11 yükselişle 19–20 bandında.",
    "etki": "US100",
-   "kaynak": "Yahoo/Motley Fool",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+   "kaynak": "Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
-   "baslik": "Getiriler %5 üstünde, dolar zirve yakınında, petrol yukarıda",
-   "ozet": "ABD 10Y gün içinde %5.06–5.07, DXY 104.8 civarı. Körfez'deki tanker olayları petrolü destekledi (Brent ≈96 $, WTI ≈87.5 $ ara değerler).",
+   "baslik": "Getiriler %5 üstünde, Fed artışı fiyatlı",
+   "ozet": "10Y ≈%5.08, DXY ≈105. Piyasalar 9 Ara toplantısında 25 bp artışı fiyatlıyor; Fed sessizlik döneminde.",
    "etki": "İkisi",
-   "kaynak": "Yahoo/Motley Fool · Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+   "kaynak": "Yahoo · ATFX",
+   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261203-daily-market-highlight"
+  },
+  {
+   "baslik": "Hürmüz'de yeni saldırılar, petrol yine de geride",
+   "ozet": "İran'ın Hürmüz Boğazı'ndaki saldırılarını sürdürdüğü bildiriliyor; buna karşın WTI ≈85.5 $ ile %1.5–2 geride, Brent 91–93 $ (kaynaklar farklı saatlerde).",
+   "etki": "Bağlam",
+   "kaynak": "Yahoo · TradingKey",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   }
  ],
  "pozisyon": [
@@ -249,5 +216,5 @@
    "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebound-continues-as-strong-us-data-leads-dollar-and-yields-higher"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer aranmadı/bulunamadı. Fed fiyatlaması 1 Ara kapanışı (Newsquawk)."
+ "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer bulunamadı. Fed fiyatlaması 1 Ara kapanışı (Newsquawk); bugünkü kaynaklar 25 bp artışın fiyatlı olduğunu teyit ediyor, olasılık vermiyor."
 }
