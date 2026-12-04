@@ -1,30 +1,30 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 4 Ara 2026 ~00:40–01:10 TR (3 Ara 16:40 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:03 UTC'de tazelendi (son M5 barı 15:50 ET). Endeks kapanışları kaynaklarda resmî değil (gün içi); fiyatlar repodaki NQ=F/GC=F + ofset.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 4 Ara 2026 ~15:45–16:00 TR (07:45 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). Kaynak sayfaların vadeli/altın rakamları 05:20–05:50 ET arası; fiyatlar repodaki NQ=F/GC=F + ofset.",
  "bugun_bayraklar": {
-  "ev_major": 0,
+  "ev_major": 1,
   "ev_fomc": 0,
   "ev_cpi": 0,
-  "ev_nfp": 0
+  "ev_nfp": 1
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 497.5 puan (H 27,751 / L 27,254; açılış 27,259 → kapanış ≈27,564). NY baskısı bandı %50 [390–653] ve %80 [315–845] içinde; gece tamamlandıktan sonraki kesin bant (%50 392–656, %80 316–849) içinde. RTH'de önceki gün high (27,513) ve gece high (27,569) kırıldı; önceki gün low (27,194) ve gece low (26,971) kırılmadı (önceki gün low'u gece kırılmıştı). Gece aralığı 599 puan (≈0.87 ATR).",
-  "KARNE XAU: gerçekleşen RTH aralığı 35.5 $ (H 3,794 / L 3,759) — NY baskısı bandının %80'i [33–92] içinde ama %50 bandının [41–70] altında; gece sonrası kesin bandın %80 alt ucunun (39.0) da altında kaldı → BANT DIŞI (dar). Gece aralığı 140.7 $ (≈2.2 ATR) genişti; RTH gece high'ını (3,800) ve low'unu (3,659) kırmadı. Önceki gün high (3,703) gece kırılmıştı, RTH tamamen onun üstünde işledi.",
-  "Gün: ISM hizmet 55.8 (bkl. 54.6–54.7, önc. 54.5) ve işsizlik başvuruları 181 bin (bkl. 188–190 bin) beklentiden güçlü geldi (TMGM · Helious başlıkları). Huang Senato oturumu ≈13:40 ET'de bitti; NVDA gün içinde −%3'ten ≈−%1.5'e toparladı. Bitcoin ≈−%12–13 (iki yılın dibi, NSA'nın kuantum sonrası şifreleme uyarısı gündemde), WTI ≈−%3.",
-  "YARIN (Cum 4 Ara) VERİ GÜNÜ: 16:30 TR Kasım NFP (bkl. ≈90 bin, önc. +165 bin; işsizlik bkl. %4.1; saatlik ücret aylık bkl. +%0.3) · 18:00 TR UMich öncü (bkl. 53.1, önc. 51.5; tek kaynak). Fed sessizlik döneminde, konuşmacı yok.",
-  "Önümüzdeki hafta: FOMC kararı Çar 9 Ara 22:00 TR (CME: 25 bp artış ≈%92, 50 bp ≈%8 — TradingKey, 3 Ara) · Kasım CPI Per 10 Ara 16:30 TR."
+  "BUGÜN VERİ GÜNÜ: 16:30 TR (08:30 ET) Kasım NFP (bkl. 86–93 bin, önc. +165 bin), işsizlik (bkl. %4.1), saatlik ücret (aylık bkl. +%0.3, yıllık +%3.0) · 18:00 TR UMich öncü (önc. 51.5). Fed sessizlik döneminde, konuşmacı yok.",
+  "Gece: WSJ'ye göre OpenAI'ın Kasım sonu yıllıklandırılmış gelir hızı ≈50 milyar $ ile iç hedefin ≈%20 altında kaldı; Nasdaq-100 vadeli 05:20–05:50 ET arası −%1.9 ile −%2.3 arasındaydı, NVDA/AMD/MU açılış öncesi −%3'ün üzerinde (Yahoo · TipRanks). VIX ≈20.9.",
+  "Altın gece sert geri verdi: ≈3,645–3,660 (−%2.6/−%2.9; kaynaklar farklı kontrat/saat); DXY 21 ayın zirvesi 105.25 (FinScans, FXStreet'e atıfla). Asya düşüşle kapandı (Nikkei −%2.7). Bitcoin ≈50.5 bin $ (−%4.3), WTI ≈82.7 $ (−%2).",
+  "Önümüzdeki hafta: FOMC kararı Çar 9 Ara 22:00 TR (CME FedWatch: 25 bp artış ≈%92 — TipRanks) · Kasım CPI Per 10 Ara 16:30 TR.",
+  "Beklenen RTH aralığı (%80, gece henüz bitmedi → ön tahmin): US100 ana [324–869] pt (medyan 514; ATR 689, rejim aşırı), XAU ana [33–92] $ (medyan 53; ATR 62.2, rejim yüksek). Gece şimdiden US100'de 806 pt (1.17 ATR), XAU'da 125 $ (2.0 ATR) ile 'geniş gece' varsayımına ulaştı; o senaryoda bant US100 [356–956], XAU [38–104]. 0.25 ATR stop: US100 172 pt → 0.01 lotta 34.4 $, 25 $'a SIĞMIYOR; XAU 15.6 $ → 0.01 lotta 15.6 $, sığıyor."
  ],
  "takvim_bugun": [
   {
    "tr": "16:30",
    "et": "08:30",
    "olay": "Tarım dışı istihdam (NFP, Kasım)",
-   "beklenti": "≈90 bin",
+   "beklenti": "86–93 bin",
    "onceki": "+165 bin",
    "onem": "yüksek",
-   "not": "Yahoo/Investing 92 bin; tahmin aralığı 75–100 bin (Natixis–Barclays). Ağustos–Eylül revizyonları kaynaklarda çelişkili",
-   "kaynak": "Admirals · TradingKey · Yahoo",
-   "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
+   "not": "Yahoo 93 bin, TradingEconomics/FinScans 90 bin, Reuters anketi (TipRanks) 86 bin. Özel sektör bkl. 86–90 bin (önc. 159 bin). Eylül +60 bine revize",
+   "kaynak": "Yahoo · TradingEconomics · TipRanks",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   },
   {
    "tr": "16:30",
@@ -33,31 +33,31 @@
    "beklenti": "%4.1",
    "onceki": "%4.1",
    "onem": "yüksek",
-   "not": "Natixis %4.2 bekliyor",
-   "kaynak": "Yahoo · Admirals · TradingKey",
-   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
+   "not": "",
+   "kaynak": "Yahoo · TipRanks",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   },
   {
    "tr": "16:30",
    "et": "08:30",
    "olay": "Ortalama saatlik kazanç (aylık / yıllık)",
-   "beklenti": "+%0.3 / —",
+   "beklenti": "+%0.3 / +%3.0",
    "onceki": "+%0.4 / +%3.1",
    "onem": "orta",
-   "not": "Yıllık için konsensüs bulunamadı",
-   "kaynak": "Yahoo · Admirals",
-   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
+   "not": "Yıllık %3.0 Mayıs 2021'den beri en düşük olur (TradingEconomics)",
+   "kaynak": "Yahoo · TradingEconomics",
+   "url": "https://tradingeconomics.com/united-states/non-farm-payrolls/news/510307"
   },
   {
    "tr": "18:00",
    "et": "10:00",
    "olay": "Michigan tüketici güveni (Aralık, öncü)",
-   "beklenti": "53.1",
+   "beklenti": "—",
    "onceki": "51.5",
    "onem": "orta",
-   "not": "Tek kaynak; enflasyon beklentisi önceki 1Y %3.7, 5Y %3.3",
-   "kaynak": "Yahoo (Investing.com)",
-   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
+   "not": "Bu taramada konsensüs bulunamadı (önceki taramada 53.1, tek kaynak). Önceki 1Y enflasyon bkl. %3.7, 5–10Y %3.3. Saat sayfada teyit edilmedi (standart 10:00 ET)",
+   "kaynak": "Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   }
  ],
  "takvim_hafta": [
@@ -92,56 +92,56 @@
    "olaylar": "ABD federal bütçe finansman son günü (Admirals)"
   }
  ],
- "takvim_notu": "NFP beklentisi 90 bin (Admirals, TradingKey) / 92 bin (Yahoo, 30 Kas). UMich yalnız tek kaynakta. Bugünün ISM ve başvuru rakamları arama sonuç başlıklarından (TMGM, Helious, Fattail); sayfa içi teyit yapılamadı. Endeks kapanışları kaynaklarda yok (gün içi değerler).",
+ "takvim_notu": "NFP beklentisi kaynaklara göre 86 bin (Reuters/TipRanks), 90 bin (TradingEconomics, FinScans), 93 bin (Yahoo). UMich için konsensüs bu taramada bulunamadı. Vadeli ve altın rakamları kaynakların 05:20–05:50 ET anlık değerleri; FinScans yapay zekâ üretimi bir özet.",
  "basliklar": [
   {
-   "baslik": "Huang Senato'da: kaçakçılığı kabul etti, 'daha dikkatli olmalıydım' dedi",
-   "ozet": "Nvidia CEO'su çiplerinin bulunduğu bilgisayarların kaçırıldığını medya aracılığıyla öğrendiğini söyledi; ayrılık döneminde Trump ve Vance ile görüştüğünü doğruladı. NVDA gün içinde −%3'ten ≈−%1.5'e toparladı, AMD ≈+%6.",
+   "baslik": "OpenAI gelir hızı iç hedefin ≈%20 altında (WSJ)",
+   "ozet": "Şirketin Kasım sonu yıllıklandırılmış gelir hızının ≈50 milyar $ ile iki ay öncesine göre yatay kaldığı bildirildi. Yapay zekâ hisselerinde açılış öncesi satış: NVDA, AMD, MU −%3'ün üzerinde.",
    "etki": "US100",
-   "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   "kaynak": "Yahoo · TipRanks (WSJ)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   },
   {
-   "baslik": "ISM hizmet 55.8, başvurular 181 bin",
-   "ozet": "Hizmet endeksi beklentinin üstünde geldi, haftalık başvurular düştü. NFP öncesi işgücü piyasasının sıkı kaldığı görüntüsü sürüyor.",
-   "etki": "İkisi",
-   "kaynak": "TMGM · Helious",
-   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/us-ism-services-pmi-rose-to-558-in-november-202612031505"
+   "baslik": "Nasdaq vadeli ≈−%2, S&P ≈−%0.9",
+   "ozet": "NFP öncesi vadeliler yapay zekâ kaygısıyla geriledi; Dow daha sınırlı düşüşte. VIX ≈%13 yükselişle ≈20.9.",
+   "etki": "US100",
+   "kaynak": "Yahoo · TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
   },
   {
-   "baslik": "Bitcoin iki yılın dibinde, kuantum-şifreleme kaygısı",
-   "ozet": "NSA'nın kuantum sonrası şifrelemeye geçişi hızlandırma tavsiyesi sonrası BTC %13'e kadar düştü, 51 bin $ altını gördü; Strategy ≈−%15, Coinbase ≈−%8, siber güvenlik hisseleri yükseldi.",
-   "etki": "Bağlam",
-   "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
-  },
-  {
-   "baslik": "Altın %2.5 yukarıda, 3,770 üzerinde",
-   "ozet": "Altın vadeli gün boyu yükseldi, gümüş de güçlü. Kaynaklar belirgin tek bir katalizör yazmıyor.",
+   "baslik": "Altın ≈−%2.7, dolar 21 ayın zirvesinde",
+   "ozet": "İki günlük yükseliş sona erdi; DXY 105.25 ile altıncı haftalık kazancına gidiyor. Aralık faiz artışı fiyatlanmış durumda.",
    "etki": "XAU",
-   "kaynak": "Yahoo · Benzinga",
-   "url": "https://www.benzinga.com/markets/market-summary/26/12/63844045/gold-gains-over-2-ism-services-pmi-rises-in-november"
+   "kaynak": "FinScans (FXStreet) · Yahoo",
+   "url": "https://finscans.com/news/2026/12/04/gold-slips-to-3644-as-us-dollar-hits-21-month-high-ahead-of"
   },
   {
-   "baslik": "Tesla–SpaceX birleşme görüşmeleri haberi",
-   "ozet": "CNBC'ye göre iki şirket arasında görüşmeler var ve Noel'den önce sonuç çıkabilir.",
-   "etki": "US100",
-   "kaynak": "Yahoo (CNBC)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   "baslik": "NFP: yavaşlama bekleniyor",
+   "ozet": "Kasım istihdamının Ekim'in 165 bininden 86–93 bine inmesi, ücret artışının yıllık %3'e gerilemesi bekleniyor. Veri, sonraki haftanın FOMC ve CPI öncesi son büyük girdi.",
+   "etki": "İkisi",
+   "kaynak": "TradingEconomics · Yahoo",
+   "url": "https://tradingeconomics.com/united-states/non-farm-payrolls/news/510307"
   },
   {
-   "baslik": "Petrol Hürmüz saldırılarına rağmen düştü",
-   "ozet": "İran'ın Hürmüz'deki saldırılarını sürdürdüğü bildirilirken WTI ≈84–85 $ ile ≈%3 geride, Brent ≈90 $.",
+   "baslik": "Hürmüz ve Suudi tesislerine saldırılar, petrol yine de düşüşte",
+   "ozet": "İran'ın Hürmüz'de tankerlere, Husilerin Suudi enerji altyapısına saldırdığı bildirildi; WTI ≈82.7 $ (−%2), Brent ≈90.9 $.",
+   "etki": "Bağlam",
+   "kaynak": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+  },
+  {
+   "baslik": "Bitcoin satışı sürüyor",
+   "ozet": "BTC ≈50.5 bin $ ile günde ≈%4.3 geride; kripto piyasa değerindeki kayıp gündemde.",
    "etki": "Bağlam",
    "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   },
   {
-   "baslik": "Yarın NFP, sonraki hafta FOMC ve CPI",
-   "ozet": "Kasım istihdamında yavaşlama bekleniyor; Fed'in 9 Ara'da 25 bp artırması ≈%92 fiyatlı, Ocak artışı ≈%72.",
-   "etki": "İkisi",
-   "kaynak": "TradingKey",
-   "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
+   "baslik": "Huang ifadesi ve Tesla–SpaceX haberi gündemde",
+   "ozet": "Nvidia CEO'sunun Senato'daki çip ihracatı ifadesi ve Tesla–SpaceX birleşme görüşmeleri haberi dünden taşınan başlıklar.",
+   "etki": "US100",
+   "kaynak": "Yahoo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
   }
  ],
  "pozisyon": [
@@ -187,12 +187,12 @@
   },
   {
    "ad": "Fed fiyatlaması (9 Aralık kararı)",
-   "deger": "25 bp artış ≈%91.8; 50 bp ≈%8.2",
-   "degisim": "Ocak artışı ≈%71.5, Mart ≈%53.5",
-   "tarih": "3 Ara",
-   "kaynak": "TradingKey (CME FedWatch)",
-   "url": "https://www.tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
+   "deger": "25 bp artış ≈%92",
+   "degisim": "—",
+   "tarih": "4 Ara",
+   "kaynak": "TipRanks (CME FedWatch)",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer bulunamadı. Fed fiyatlaması TradingKey'in 3 Ara CME FedWatch aktarımı (grafik teyit edilemedi)."
+ "pozisyon_notu": "COT, Fear & Greed, AAII ve haftalık ima hareket önceki baskılardan taşındı (tarihleri satırda); bu taramada daha yeni değer bulunamadı. Fed fiyatlaması TipRanks'in 4 Ara CME FedWatch aktarımı."
 }
