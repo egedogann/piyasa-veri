@@ -1,231 +1,194 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 9 Ara 2026 ~00:40–00:55 TR (8 Ara 16:40–16:55 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:42 UTC'de tazelendi (son M5 barı NQ/GC 16:30 ET, NDX 16:00 ET). Endeks/emtia kapanışları repo verisinden (Yahoo). Karne: NY baskısındaki (07:48 ET, gece bitmeden 'ön tahmin') bant ile bugünün gerçekleşen RTH aralığı (09:30–16:00 ET, NQ=F/GC=F + güncel ofset). MarketAlleys ve Investrade kapanış sayfaları okunamadı; 10Y ihale sonucu ve kapanış sonrası bilançolar (Synopsys, Lululemon, GameStop) bulunamadı.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 9 Ara 2026 ~15:50–16:05 TR (07:50–08:05 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı NQ/GC 07:35 ET; NDX dünkü kapanış). Investrade ve MarketAlleys sayfaları okunamadı; RBNZ kararı, Çin TÜFE/ÜFE gerçekleşenleri, Salı 10Y ihale sonucu ve Synopsys/GameStop sonuçları bu taramada bulunamadı.",
  "bugun_bayraklar": {
-  "ev_major": 0,
-  "ev_fomc": 0,
+  "ev_major": 1,
+  "ev_fomc": 1,
   "ev_cpi": 0,
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 340 pt (≈26,448–26,788; 0.52 ATR) → NY baskısındaki ana bandın %80'i [306–823] İÇİNDE, %50'si [380–636] DIŞINDA (altında). Gece aralığı tamamlandığında 331 pt (0.51 ATR; medyan varsayım 0.64'ün altı) → 'dar gece' senaryosunda da %50 [347–581] sınırının hemen altında, %80 [280–752] içinde. Önceki FTM günü high (≈27,086) ve low (≈26,340) kırılmadı; RTH gece high'ını (26,709) kırdı, gece low'unu (26,378) kırmadı. RTH kapanış ≈26,682; NDX 26,691 (+%0.90).",
-  "KARNE XAU: gerçekleşen RTH aralığı 42.4 $ (≈3,780–3,823; 0.65 ATR) → ana bandın %50 [41–69] ve %80 [33–90] aralığının İÇİNDE (%50'nin alt kenarına yakın). Gece 39.4 $ ile tamamlandı (0.61 ATR, 'dar' varsayımın altı) → 'dar gece' bandı %50 [37–62] içinde. Önceki FTM günü high (≈3,844) ve low (≈3,768) kırılmadı; RTH gece high'ını (3,817) kırdı, gece low'unu (3,778) kırmadı. RTH kapanış ≈3,783 (önceki RTH kapanışa göre ≈−19 $).",
-  "Bugün olan: endeksler FOMC öncesi toparlandı — S&P 500 +%0.48, NDX +%0.90; MSFT +%4.0, NVDA −%0.8 (10-Q için Çarşamba bekleniyor), TSLA −%0.9 (repo verisi; Eurasia). VIX 21.8 (−%6.2). Ç3 verimlilik +%4.9'a revize (ilk %3.6), Ekim ticaret açığı 120.3 mlr $ (Eylül 104.5) (Eurasia). WTI 82.3 $ (+%0.9), Brent 90.8 $ (+%1.0), DXY 104.7 (+%0.1). 10Y: repo %5.00 (değişmedi), Eurasia %5.03 (+3 bp) — kaynaklar farklı; 10Y ihale sonucu bulunamadı.",
-  "YARIN (Çar 9 Ara) — VERİ GÜNÜ: 22:00 TR FOMC kararı + SEP/nokta grafiği (bkl. +25 bp → %4.00–4.25; FedWatch ≈%95), 22:30 TR Warsh basın toplantısı. Ayrıca 17:45 TR BoC kararı, 18:00 TR mevcut konut satışları, 18:30 TR EIA petrol stokları; kapanış sonrası Broadcom ve Adobe (konferanslar Per 01:00 TR). Gece: 04:00 TR RBNZ (bkl. +25 bp → %3.00), 04:30 TR Çin TÜFE/ÜFE. Nvidia 10-Q'yu Çarşamba sunmayı beklediğini söylemişti.",
-  "Hafta: Per 16:30 TR Kasım CPI (bkl. yıllık %3.7; aylık −%0.1 [Morningstar] / %0.0 [önceki tarama] — kaynaklar farklı; çekirdek +%0.2–0.3) + işsizlik başvuruları, 21:00 TR 30Y ihale · Cum ABD hükümet finansmanı son günü; Goolsbee, Cook, Waller konuşmaları."
+  "BUGÜN VERİ GÜNÜ (FOMC): 22:00 TR karar + SEP/nokta grafiği (bkl. +25 bp → %4.00–4.25; FedWatch >%95), 22:30 TR Warsh basın toplantısı. Seans içinde 17:45 TR BoC kararı, 18:00 TR mevcut konut satışları (bkl. aylık −%2, önceki −%5.5) ve toptan stoklar, 18:30 TR EIA petrol stokları. Kapanış sonrası Broadcom ve Adobe.",
+  "Gece: Nasdaq 100 vadelisi ≈−%0.9 (Avrupa kapanışı), S&P vadelisi ≈−%0.5; çipler baskıda — Nvidia geciken çeyrek raporu (son tarih) öncesi altıncı günde de düşüşte, Mag-7'nin tamamı ekside (FinancialJuice). Repo: US100 ≈26,464 (önceki RTH kapanışa göre −218 pt, −%0.82); gece aralığı şimdiye kadar 307 pt.",
+  "Tahvil ve emtia: 10Y getiri Asya'da 3 bp düşüşle %4.99'a indi, Avrupa'da düşüş ≈5 bp; dolar yatay; Brent ≈90–91 $ (Orta Doğu'daki tanker saldırıları Salı'yı destekledi). XAU ≈3,796 (önceki RTH kapanışa göre +12.8 $); gece aralığı şimdiye kadar 52 $. Para piyasaları Haziran'a kadar üç artış fiyatlıyor (FinancialJuice).",
+  "Siyaset/Fed: Trump Truth Social'da Fed'i yeniden eleştirdi; NYT'ye göre bir Trump yardımcısı Salı günü Fed yönetim kurulu üyelerine faiz indirimi çağrısı içeren e-posta gönderdi (Yahoo). Lululemon kapanış sonrası ≈−%6: gelir beklentiye paralel, yıllık rehberlik düşürüldü, ayakkabıdan çıkış.",
+  "Beklenen RTH aralığı (%80, FOMC bayrağı dahil; gece seansı 09:30 ET'ye kadar sürdüğü için bant 'ön tahmin', medyan gece varsayımı): US100 ≈364–979 pt (medyan 579; ATR14 642) · XAU ≈60–166 $ (medyan 96; ATR14 64). 0.25 ATR stop: US100 160 pt → 0.01 lotta ≈32 $, 25 $ riske SIĞMIYOR · XAU 16.1 $ → 0.01 lotta ≈16 $, sığıyor."
  ],
  "takvim_bugun": [
   {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "ABD ticaret dengesi (Ekim)",
+   "tr": "15:00",
+   "et": "07:00",
+   "olay": "MBA mortgage başvuruları (4 Ara haftası)",
    "beklenti": "—",
-   "onceki": "−104.5 mlr $ (Eylül)",
-   "onem": "orta",
-   "not": "Gerçekleşen −120.3 mlr $; revize/ilk ayrımı kaynakta yok",
-   "kaynak": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Tarım dışı verimlilik (Ç3, revize)",
-   "beklenti": "+%4.2",
-   "onceki": "+%3.6",
+   "onceki": "−%3.6",
    "onem": "düşük",
-   "not": "Gerçekleşen +%4.9 (Eurasia); beklenti NY baskısından (Yahoo)",
-   "kaynak": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+   "not": "Gerçekleşen bu taramada bulunamadı",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
-   "tr": "21:00",
-   "et": "13:00",
-   "olay": "10 yıllık tahvil ihalesi (39 mlr $)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Sonuç (getiri, kuyruk, talep oranı) bu taramada bulunamadı",
-   "kaynak": "Saxo · Admiral Markets",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
-  },
-  {
-   "tr": "—",
-   "et": "kapanış sonrası",
-   "olay": "Synopsys, Lululemon, GameStop bilançoları",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Sonuçlar ve hisse tepkileri bu taramada bulunamadı",
-   "kaynak": "Saxo",
-   "url": "https://www.home.saxo/content/articles/options/the-next-nine-days-carry-the-premium---options-brief---8-december-2026-08122026"
-  },
-  {
-   "tr": "—",
-   "et": "—",
-   "olay": "FOMC toplantısı 1. gün",
-   "beklenti": "Karar yarın: +25 bp",
-   "onceki": "%3.75–4.00",
-   "onem": "yüksek",
-   "not": "Bugün karar yok",
-   "kaynak": "FinanceCalendar",
-   "url": "https://www.financecalendar.com/event/fomc-rate-decision-december-2026/"
-  },
-  {
-   "tr": "04:00 (Çar)",
-   "et": "20:00",
-   "olay": "RBNZ faiz kararı",
-   "beklenti": "+25 bp → %3.00",
-   "onceki": "%2.75",
-   "onem": "orta",
-   "not": "Saat 01:00 UTC",
-   "kaynak": "Admiral Markets",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
-  },
-  {
-   "tr": "04:30 (Çar)",
-   "et": "20:30",
-   "olay": "Çin TÜFE / ÜFE (Kasım)",
-   "beklenti": "TÜFE yıllık %0.6 · ÜFE %5.2",
-   "onceki": "%0.7 · %5.7",
-   "onem": "orta",
-   "not": "Önceki taramadan (Trading Economics); bu taramada yeniden doğrulanmadı",
-   "kaynak": "Trading Economics",
-   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
-  },
-  {
-   "tr": "17:45 (Çar)",
+   "tr": "17:45",
    "et": "09:45",
    "olay": "BoC faiz kararı",
-   "beklenti": "+25 bp (seviye kaynakta yok)",
+   "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "",
-   "kaynak": "WhenDoMarketsOpen · Admiral Markets",
-   "url": "https://www.whendomarketsopen.com/economic-calendar/"
+   "not": "Konsensüs/önceki seviye kaynakta paywall arkasında; önceki baskı +25 bp beklentisi yazmıştı, bu taramada doğrulanmadı",
+   "kaynak": "FinanceCalendar · Newsquawk",
+   "url": "https://www.financecalendar.com/events/2026-12-09/"
   },
   {
-   "tr": "18:00 (Çar)",
+   "tr": "18:00",
    "et": "10:00",
-   "olay": "Mevcut konut satışları (Kasım)",
-   "beklenti": "3.68 mn",
-   "onceki": "—",
-   "onem": "düşük",
-   "not": "Beklenti önceki taramadan; bu taramada doğrulanmadı",
-   "kaynak": "FinanceCalendar · Admiral Markets",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
+   "olay": "Mevcut konut satışları (Kasım, aylık)",
+   "beklenti": "−%2.0",
+   "onceki": "−%5.5",
+   "onem": "orta",
+   "not": "",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
-   "tr": "18:30 (Çar)",
+   "tr": "18:00",
+   "et": "10:00",
+   "olay": "Toptan stoklar (Ekim, nihai)",
+   "beklenti": "—",
+   "onceki": "+%0.9",
+   "onem": "düşük",
+   "not": "",
+   "kaynak": "Yahoo Finance · FinanceCalendar",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "tr": "18:30",
    "et": "10:30",
    "olay": "EIA haftalık petrol stokları",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "düşük",
-   "not": "",
+   "onem": "orta",
+   "not": "Değerler kaynakta yok",
    "kaynak": "FinanceCalendar",
-   "url": "https://www.financecalendar.com/event/fomc-rate-decision-december-2026/"
+   "url": "https://www.financecalendar.com/events/2026-12-09/"
   },
   {
-   "tr": "22:00 (Çar)",
+   "tr": "22:00",
    "et": "14:00",
-   "olay": "FOMC kararı + SEP / nokta grafiği",
-   "beklenti": "+25 bp → %4.00–4.25 (FedWatch ≈%95; +50 bp ≈%4.4)",
+   "olay": "FOMC faiz kararı + SEP / nokta grafiği",
+   "beklenti": "+25 bp → %4.00–4.25",
    "onceki": "%3.75–4.00",
    "onem": "yüksek",
-   "not": "Odak 2027 medyan noktası (Eylül: %4.1)",
-   "kaynak": "Admiral Markets · FinanceCalendar",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
+   "not": "FedWatch >%95 (PremarketDaily, CME); 2026'nın ikinci artışı (ilki Eylül)",
+   "kaynak": "PremarketDaily",
+   "url": "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/"
   },
   {
-   "tr": "22:30 (Çar)",
+   "tr": "22:30",
    "et": "14:30",
-   "olay": "Warsh basın toplantısı",
+   "olay": "Fed Başkanı Warsh basın toplantısı",
    "beklenti": "—",
    "onceki": "—",
    "onem": "yüksek",
    "not": "",
-   "kaynak": "FinanceCalendar · WhenDoMarketsOpen",
-   "url": "https://www.financecalendar.com/event/fomc-rate-decision-december-2026/"
+   "kaynak": "PremarketDaily",
+   "url": "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/"
   },
   {
-   "tr": "Per 00:00 sonrası",
+   "tr": "—",
    "et": "kapanış sonrası",
-   "olay": "Broadcom (mali Ç4) ve Adobe (Ç4) bilançoları",
-   "beklenti": "AVGO gelir rehberi ≈34.8 mlr $, EPS ≈3.82 $ · ADBE gelir 6.80–6.85 mlr $, EPS 6.30–6.35 $",
+   "olay": "Broadcom, Adobe bilançoları (ayrıca Chewy)",
+   "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Konferanslar 17:00 ET (Per 01:00 TR); değerler Admiral özetinden",
-   "kaynak": "Admiral Markets",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
+   "not": "Beklentiler kaynakta yok; Broadcom hissesi 6 ayda −%21",
+   "kaynak": "Yahoo Finance · Newsquawk",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "tr": "—",
+   "et": "—",
+   "olay": "Nvidia geciken çeyrek raporu (10-Q) son tarihi",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "Saat belirtilmemiş",
+   "kaynak": "FinancialJuice",
+   "url": "https://features.financialjuice.com/2026/12/09/nasdaq-futures-fall-treasuries-gain-asia-market-wrap/"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Çar 9 Ara",
    "etiket": "Veri günü",
-   "olaylar": "22:00 TR FOMC kararı + SEP (bkl. +25 bp → %4.00–4.25) · 22:30 TR Warsh basın toplantısı · 17:45 TR BoC · 18:00 TR mevcut konut satışları · 18:30 TR EIA · gece 04:00 TR RBNZ, 04:30 TR Çin TÜFE/ÜFE · Broadcom, Adobe (kapanış sonrası) · Nvidia 10-Q bekleniyor"
+   "olaylar": "22:00 TR FOMC kararı + SEP (bkl. +25 bp → %4.00–4.25) · 22:30 TR Warsh · 17:45 TR BoC · 18:00 TR mevcut konut satışları · 18:30 TR EIA · Broadcom, Adobe (kapanış sonrası) · Nvidia 10-Q son tarihi"
   },
   {
    "gun": "Per 10 Ara",
    "etiket": "Veri günü",
-   "olaylar": "16:30 TR Kasım CPI (bkl. yıllık %3.7; aylık −%0.1 / %0.0, kaynaklar farklı; çekirdek +%0.2–0.3) + işsizlik başvuruları · 21:00 TR 30Y ihale · SNB (bkl. sabit %0) · TCMB · Costco"
+   "olaylar": "16:30 TR Kasım CPI + işsizlik başvuruları (konsensüs bu taramada doğrulanmadı; önceki tarama yıllık %3.7) · 11:30 TR SNB · TCMB · 21:00 TR 30Y ihale · Costco"
   },
   {
    "gun": "Cum 11 Ara",
    "etiket": "Olay riski",
-   "olaylar": "ABD hükümet finansmanı gün sonu bitiyor · 10:00 TR İngiltere Ekim GSYH (bkl. +%0.1) · Fed Goolsbee, Cook, Waller konuşmaları"
+   "olaylar": "ABD hükümet finansmanı son günü · 10:00 TR İngiltere Ekim GSYH · IEA aylık petrol raporu · Fed Goolsbee, Cook, Waller konuşmaları"
   }
  ],
- "takvim_notu": "CPI aylık beklentisi kaynaklarda farklı: Morningstar (4 Ara, Admiral aracılığıyla) −%0.1, önceki tarama %0.0. Son CPI okuması kaynaklarda çelişkili (WhenDoMarketsOpen Eylül %3.7 yıllık; Admiral Ekim aylık +%0.4). 10Y getiri: repo %5.00 değişmedi, Eurasia %5.03 (+3 bp). BoC için başlangıç/hedef seviye bulunamadı. Mevcut konut satışları beklentisi bu taramada doğrulanmadı.",
+ "takvim_notu": "FOMC, BoC ve CPI konsensüsleri ücretsiz takvimlerde paywall arkasında; FOMC beklentisi PremarketDaily/FedWatch'tan. Vadeli düşüşü kaynaklarda farklı anlarda ölçülmüş: Yahoo/Gokhshtein (≈12:30 UTC öncesi) NQ −%0.8, PremarketDaily NQ −%1.08, FinancialJuice (12:19 UTC) −%0.9. VIX: repo 22.63, PremarketDaily Salı kapanışı 21.83. RBNZ kararı ve Çin TÜFE/ÜFE gerçekleşenleri bulunamadı.",
  "basliklar": [
   {
-   "baslik": "Endeksler Fed öncesi toparlandı, Microsoft öne çıktı",
-   "ozet": "İki günlük satıştan sonra S&P 500 yaklaşık %0.5, Nasdaq 100 %0.9 yükseldi; Microsoft %4, CrowdStrike yaklaşık %5 arttı. Super Micro ve Micron geriledi.",
+   "baslik": "Vadeliler FOMC öncesi geriliyor, çipler önde",
+   "ozet": "Nasdaq 100 vadelisi yaklaşık %0.9, S&P vadelisi %0.5 düşüşte; yarı iletken ETF'i yaklaşık %2 geriledi. Avrupa'da ASML Stoxx 600'ü en çok aşağı çeken hisse oldu.",
    "etki": "US100",
-   "kaynak": "Eurasia Business News · repo verisi",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+   "kaynak": "FinancialJuice · Yahoo Finance",
+   "url": "https://features.financialjuice.com/2026/12/09/stocks-fall-treasuries-gain-ahead-of-fed-europe-market-wrap/"
   },
   {
-   "baslik": "Nvidia: geciken 10-Q Çarşamba bekleniyor",
-   "ozet": "Hisse günü yaklaşık %0.8 düşüşle kapattı. Şirket geciken çeyrek raporunu Çarşamba sunmayı beklediğini söylemişti; Çin'deki iş uygulamalarına ilişkin haberler izleniyor.",
+   "baslik": "Nvidia altıncı günde de düşüşte",
+   "ozet": "Geciken çeyrek raporunu sunma son tarihi öncesi yapay zekâ işlemlerinde temkin sürüyor; Mag-7'nin tamamı ekside.",
    "etki": "US100",
-   "kaynak": "Eurasia Business News · Admiral Markets",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+   "kaynak": "FinancialJuice",
+   "url": "https://features.financialjuice.com/2026/12/09/stocks-fall-treasuries-gain-ahead-of-fed-europe-market-wrap/"
   },
   {
-   "baslik": "Tesla'da SpaceX birleşmesinin iptali sonrası düşüş sürüyor",
-   "ozet": "Hisse Salı günü de geriledi (repo verisi −%0.9); WSJ'ye göre haftalık piyasa değeri kaybı yaklaşık 223 mlr $.",
-   "etki": "US100",
-   "kaynak": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
-  },
-  {
-   "baslik": "FOMC yarın: Warsh döneminde artış bekleniyor",
-   "ozet": "Piyasa 25 bp artışı neredeyse tamamen fiyatlıyor; belirsizlik 2027 nokta grafiği medyanında. Karar ve SEP 22:00 TR, basın toplantısı 22:30 TR.",
+   "baslik": "FOMC: artış fiyatlı, odak nokta grafiğinde",
+   "ozet": "25 bp artış neredeyse tamamen fiyatlanmış; para piyasaları Haziran'a kadar üç artış görüyor. Karar Kasım CPI'dan bir gün önce geliyor.",
    "etki": "İkisi",
-   "kaynak": "Admiral Markets · FinanceCalendar",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
+   "kaynak": "FinancialJuice · PremarketDaily",
+   "url": "https://features.financialjuice.com/2026/12/09/stocks-fall-treasuries-gain-ahead-of-fed-europe-market-wrap/"
   },
   {
-   "baslik": "Verimlilik güçlü revize, ticaret açığı genişledi",
-   "ozet": "Ç3 verimlilik ilk tahmindeki %3.6'dan %4.9'a revize edildi; Ekim ticaret açığı 120.3 mlr $'a çıktı.",
+   "baslik": "Trump Fed'e baskıyı artırdı",
+   "ozet": "Trump karar öncesi Fed'i açıkça eleştirdi; NYT'ye göre bir yardımcısı Fed yönetim kurulu üyelerine faiz indirimi çağrısı yapan e-posta gönderdi.",
+   "etki": "İkisi",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "baslik": "Tahviller kararda önce toparlandı",
+   "ozet": "10 yıllık getiri gece %4.99'a geriledi, Avrupa seansında düşüş yaklaşık 5 bp'ye ulaştı; dolar yatay.",
+   "etki": "İkisi",
+   "kaynak": "FinancialJuice",
+   "url": "https://features.financialjuice.com/2026/12/09/nasdaq-futures-fall-treasuries-gain-asia-market-wrap/"
+  },
+  {
+   "baslik": "Petrol 90 $ civarında, Orta Doğu riski canlı",
+   "ozet": "Brent tanker saldırılarının ardından Salı yükselişinden sonra 90–91 $ bandında; enflasyon kanalıyla Fed beklentilerine etki ediyor.",
    "etki": "Bağlam",
-   "kaynak": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+   "kaynak": "FinancialJuice",
+   "url": "https://features.financialjuice.com/2026/12/09/nasdaq-futures-fall-treasuries-gain-asia-market-wrap/"
   },
   {
-   "baslik": "Altın dar aralıkta, hafif ekside",
-   "ozet": "Spot altın gün içinde yaklaşık 3,756–3,801 $ aralığında işlem gördü ve hafif ekside kaldı; vadeli 3,782 $ (−%0.1).",
-   "etki": "XAU",
-   "kaynak": "Eurasia Business News · repo verisi",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+   "baslik": "Lululemon rehberliği düşürdü, hisse kapanış sonrası ≈−%6",
+   "ozet": "Gelir %9 düşüşle beklentiye paralel geldi; şirket ayakkabı segmentinden çıkıyor ve yıllık beklentisini kırptı.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance · Gokhshtein",
+   "url": "https://gokhshtein.com/news/2026-12-09-fed-rate-decision-approaches-as-broadcom-lululemon-earnings"
   },
   {
-   "baslik": "Petrol hafif yükseldi; hükümet kapanması riski gündemde",
-   "ozet": "WTI 82.3 $, Brent 90.8 $ ile yaklaşık %1 artıda kapattı. Cuma sona eren hükümet finansmanının volatiliteyi artırabileceği uyarısı yapılıyor.",
-   "etki": "Bağlam",
-   "kaynak": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+   "baslik": "Broadcom ve Adobe bu akşam",
+   "ozet": "Broadcom kapanış sonrası açıklıyor; hisse son altı ayda yaklaşık %21 değer kaybetti.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   }
  ],
  "pozisyon": [
@@ -263,12 +226,12 @@
   },
   {
    "ad": "Fed fiyatlaması (9 Aralık kararı)",
-   "deger": "25 bp artış ≈%95 · 50 bp ≈%4.4",
-   "degisim": "NY baskısı ≈%95",
-   "tarih": "7–8 Ara",
-   "kaynak": "Admiral Markets (CME FedWatch, Investing.com)",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026"
+   "deger": "25 bp artış >%95",
+   "degisim": "Ocak'ta ek 25 bp ≈%65 (7 Ara); Haziran'a kadar 3 artış",
+   "tarih": "7–9 Ara",
+   "kaynak": "PremarketDaily (CME FedWatch) · Khaleej Times/Reuters · FinancialJuice",
+   "url": "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Opsiyon ima hareketi için bugüne ait güncel kaynak bulunamadı; NY baskısındaki 7 Ara kapanış değeri çıkarıldı."
+ "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Opsiyon ima hareketi için bugüne ait kaynak bulunamadı; sayfadaki VXN/GVZ tabanlı günlük 1σ repo verisinden."
 }
