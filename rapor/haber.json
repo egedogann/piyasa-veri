@@ -1,178 +1,189 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 10 Ara 2026 ~00:40–00:55 TR (9 Ara 16:40–16:55 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:38 UTC'de tazelendi (son M5 barı NQ/GC 16:25 ET, NDX 16:00 ET). Endeks/emtia kapanışları repo verisinden (Yahoo). Karne: NY baskısındaki (07:48 ET, gece bitmeden 'ön tahmin') bant ile bugünün gerçekleşen RTH aralığı (09:30–16:00 ET, NQ=F/GC=F + güncel ofset). CNBC, Morningstar, Benzinga ve Investing.com sayfaları okunamadı; Adobe sonuçları, Broadcom'un kapanış sonrası fiyat tepkisi, BoC sonrası CAD hareketi, EIA stok değerleri ve işsizlik başvurusu konsensüsü bulunamadı.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 10.12.2026 15:48 TR (≈07:45–08:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı NQ/GC 07:35 ET; NDX önceki kapanış). Gece seansı RTH açılışına kadar sürdüğü için aralık bandı 'ön tahmin'. Bulunamayanlar: işsizlik başvurusu konsensüsü, Hazine bütçe dengesi saati/beklentisi, Fed konuşmacı programı, hükümet finansmanı son tarihinin güncel durumu.",
  "bugun_bayraklar": {
   "ev_major": 1,
-  "ev_fomc": 1,
-  "ev_cpi": 0,
+  "ev_fomc": 0,
+  "ev_cpi": 1,
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 581 pt (≈26,340–26,921; 0.90 ATR) → NY baskısındaki ana bandın %50'si [452–756] İÇİNDE, %80'i [364–979] İÇİNDE (medyan 579). Önceki FTM günü high (≈26,787) kırıldı, low (≈26,377) kırıldı; RTH gece high'ını (≈26,662) kırdı, gece low'unu (≈26,355) kırdı — iki yönlü gün. RTH kapanış ≈26,855.",
-  "KARNE XAU: gerçekleşen RTH aralığı 138.9 $ (≈3,736.5–3,875.4; 2.16 ATR) → NY baskısındaki ana bandın %50'si [75–127] DIŞINDA (üstünde), %80'i [60–166] İÇİNDE (medyan 96). Önceki FTM günü high (≈3,822.8) kırıldı, low (≈3,775.4) kırıldı; RTH gece high'ını (≈3,809.1) kırdı, gece low'unu (≈3,757.0) kırdı — iki yönlü gün. RTH kapanış ≈3,873.2.",
-  "Bugün olan: Fed 25 bp artırdı → %4.00–4.25, oybirliği (12-0); nokta grafiği medyanı 2027 sonu %4.6 (≈2 artış daha); çekirdek PCE 2027 tahmini %2.7'ye (önceki %2.3) yükseldi. Warsh enflasyonla mücadele vurgusu yaptı. Endeksler karara doğru düştü, son saatte toparlandı: NDX 26,852 (+%0.60), S&P 500 7,258 (≈yatay); MSFT −%4.0, TSLA −%4.3, NVDA +%2.3, AVGO +%1.4. VIX 20.7, 10Y %4.94 (−6 bp), DXY 104.6, GC 3,859 (+%1.6), gümüş +%4.9, Brent 88.2 (−%2.9) (repo). BoC +25 bp → %2.75. Mevcut konut satışları aylık −%6.2 (3.49 mn; bkl. −%2.0).",
-  "Kapanış sonrası: Broadcom Ç4 gelir 35.4 mlr $ (kendi rehberi ≈34.8), düzeltilmiş HBK 3.91 $ (bkl. 3.81), Ç1 gelir rehberi ≈38.7 mlr $, 20 mlr $ geri alım; hisse tepkisi bu taramada bulunamadı. Adobe sonuçları bulunamadı.",
-  "YARIN (Per 10 Ara) — VERİ GÜNÜ: 16:30 TR Kasım CPI (bkl. aylık −%0.1/0.0, yıllık %3.7–3.9; çekirdek aylık +%0.2–0.3, yıllık %2.9–3.0; Ekim aylık +%0.4, çekirdek +%0.3 — yıllık Ekim verisi yayımlanmadı) + haftalık işsizlik başvuruları. Ayrıca SNB kararı (saat bulunamadı), 30Y tahvil ihalesi (saat bulunamadı), Hazine bütçe dengesi; kapanış sonrası Costco. Fed sessizlik dönemi bitiyor; Cuma hükümet finansmanı son günü."
+  "BUGÜN VERİ GÜNÜ: 16:30 TR (08:30 ET) Kasım CPI + haftalık işsizlik başvuruları. Beklenti: manşet aylık −%0.1, yıllık %3.7; çekirdek aylık +%0.2, yıllık %2.9 (Ekim: manşet +%0.4, çekirdek +%0.3 aylık; Ekim yıllık yayımlanmadı). 20:00 TR 30Y tahvil ihalesi (22 mlr $). Fed'in dünkü 25 bp artışından sonraki ilk enflasyon verisi.",
+  "Gece ne değişti: Nvidia 10-Q'da ihracat kontrolü kaynaklı olası 'önemli' cezalar ve iç kontrol zaafı açıkladı (bugün Meclis istihbarat komitesinde kapalı toplantı); Adobe rehberi zayıf (≈−%5–6), Broadcom beklenti üstü (ön piyasada artıda). Şahin nokta grafiğiyle birlikte Nasdaq vadelileri ≈%1 ekside; Ocak artış olasılığı ≈%76 (tek kaynak).",
+  "US100 ≈26,619 (07:35 ET), önceki RTH kapanışına göre −236 pt (−%0.88, −0.37 ATR). Gece aralığı şimdiden 734 pt (26,296–27,031; 1.16 ATR) — modelin 'geniş gece' varsayımı düzeyinde. XAU ≈3,801, önceki RTH kapanışına göre ≈−72 $ (−1.02 ATR); gece 3,773–3,864 (90 $, 1.28 ATR). Spot altın gece %1.6–1.7 geriledi, gümüş ≈−%3.5.",
+  "Volatilite: US100 ATR14 (RTH) 634 pt, 2 yıllık persentil %94 ('aşırı'); XAU ATR14 70.7 $ ('yüksek'). VXN 28.9 → günlük 1σ ≈484 pt; GVZ 29.9 → ≈72 $. Önceki gün iki yönlü gündü (her iki enstrümanda önceki high/low kırıldı).",
+  "Beklenen RTH aralığı (%80, ön tahmin — gece RTH açılışına kadar sürüyor): US100 292–786 pt (medyan 465; gece şimdiden geniş senaryoda olduğu için geniş bant 322–864 daha yakın); XAU 43–117 $ (medyan 68). 0.25 ATR stop: US100 158 pt → 0.01 lotta 31.7 $ risk, 25 $'a SIĞMAZ (50 $'a 0.01 lot sığar); XAU 17.7 $ → 0.01 lotta ≈17.7 $ risk, 25 $'a SIĞAR."
  ],
  "takvim_bugun": [
   {
-   "tr": "17:45",
-   "et": "09:45",
-   "olay": "BoC faiz kararı",
-   "beklenti": "+25 bp",
-   "onceki": "%2.50",
-   "onem": "orta",
-   "not": "Gerçekleşen +25 bp → %2.75 (üst üste ikinci artış); önceki seviye gerçekleşenden türetildi",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "Mevcut konut satışları (Kasım, aylık)",
-   "beklenti": "−%2.0",
-   "onceki": "−%5.5",
-   "onem": "orta",
-   "not": "Gerçekleşen −%6.2 (3.49 mn yıllık hız; yıllık −%14.7)",
-   "kaynak": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "Toptan stoklar (Ekim, nihai)",
-   "beklenti": "—",
-   "onceki": "+%0.9",
+   "tr": "11:30",
+   "et": "03:30",
+   "olay": "SNB faiz kararı",
+   "beklenti": "%0'da sabit",
+   "onceki": "%0",
    "onem": "düşük",
-   "not": "Gerçekleşen bulunamadı",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   "not": "Gerçekleşmiş olmalı; sonuç bu taramada doğrulanmadı",
+   "kaynak": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
   },
   {
-   "tr": "18:30",
-   "et": "10:30",
-   "olay": "EIA haftalık petrol stokları",
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "ABD Kasım CPI (aylık / yıllık)",
+   "beklenti": "−%0.1 / %3.7",
+   "onceki": "Ekim aylık +%0.4; yıllık Ekim yayımlanmadı (Eylül %3.7)",
+   "onem": "yüksek",
+   "not": "Tahmin aralığı aylık −%0.3…+%0.2, yıllık %3.3–3.9; Continuum aylık %0.0",
+   "kaynak": "FinancialJuice · TIOmarkets · KuCoin (Reuters anketi)",
+   "url": "https://features.financialjuice.com/2026/12/09/us-cpi-prep-december-10th/"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "ABD Kasım çekirdek CPI (aylık / yıllık)",
+   "beklenti": "+%0.2 / %2.9",
+   "onceki": "Ekim aylık +%0.3; Eylül yıllık %2.6",
+   "onem": "yüksek",
+   "not": "Banka tahminleri aylık %0.16–0.26; Continuum aylık %0.3",
+   "kaynak": "FinancialJuice · TIOmarkets · Yahoo Finance",
+   "url": "https://tiomarkets.com/en/article/us-cpi-preview-november-2026"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "Haftalık işsizlik başvuruları",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Değerler bulunamadı",
-   "kaynak": "FinanceCalendar",
-   "url": "https://www.financecalendar.com/events/2026-12-09/"
+   "not": "Konsensüs ve önceki değer bulunamadı",
+   "kaynak": "DayTradingToolkit",
+   "url": "https://daytradingtoolkit.com/market-insights/cpi-report-december-2026"
   },
   {
-   "tr": "22:00",
-   "et": "14:00",
-   "olay": "FOMC faiz kararı + SEP / nokta grafiği",
-   "beklenti": "+25 bp → %4.00–4.25",
-   "onceki": "%3.75–4.00",
-   "onem": "yüksek",
-   "not": "Gerçekleşen +25 bp → %4.00–4.25, 12-0; 2027 sonu medyan %4.6; çekirdek PCE 2027 %2.7 (önceki %2.3), GSYH 2027 %2.5 (önceki %2.4)",
-   "kaynak": "Yahoo Finance · StockTitan",
-   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-  },
-  {
-   "tr": "22:30",
-   "et": "14:30",
-   "olay": "Fed Başkanı Warsh basın toplantısı",
+   "tr": "20:00",
+   "et": "12:00",
+   "olay": "30Y tahvil ihalesi (22 mlr $ reopening)",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "yüksek",
-   "not": "Enflasyonu hanehalkı için en adaletsiz yük olarak niteledi; soru-cevap ayrıntısı alınamadı",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+   "onem": "orta",
+   "not": "Saat tek kaynaktan (Saxo, 18:00 CET)",
+   "kaynak": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+  },
+  {
+   "tr": "—",
+   "et": "gün içi",
+   "olay": "Hazine bütçe dengesi (Kasım)",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "Saat ve beklenti bulunamadı",
+   "kaynak": "önceki baskı",
+   "url": ""
+  },
+  {
+   "tr": "—",
+   "et": "gün içi",
+   "olay": "Temsilciler Meclisi İstihbarat Komitesi kapalı toplantısı (Nvidia ihracat soruşturması)",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "Saat bulunamadı",
+   "kaynak": "Yahoo Finance · Saxo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-nvidia-095731878.html"
   },
   {
    "tr": "—",
    "et": "kapanış sonrası",
-   "olay": "Broadcom Ç4 bilançosu",
-   "beklenti": "HBK 3.81 $ (LSEG)",
+   "olay": "Costco bilançosu",
+   "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Gerçekleşen düz. HBK 3.91 $, gelir 35.4 mlr $; Ç1 rehberi ≈38.7 mlr $; hisse tepkisi bulunamadı.",
-   "kaynak": "StockTitan",
-   "url": "https://stocktitan.net/articles/broadcom-q4-2026-earnings-ai-revenue"
+   "onem": "düşük",
+   "not": "HBK beklentisi kaynaklarda farklı (önceki baskı: 4.90 / 5.02)",
+   "kaynak": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
   },
   {
    "tr": "—",
-   "et": "kapanış sonrası",
-   "olay": "Adobe bilançosu",
-   "beklenti": "HBK 6.32 $",
+   "et": "—",
+   "olay": "Ciena bilançosu",
+   "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "Sonuç bulunamadı",
-   "kaynak": "heygotrade",
-   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+   "not": "Saat bulunamadı",
+   "kaynak": "Saxo · TradingKey",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Per 10 Ara",
    "etiket": "Veri günü",
-   "olaylar": "16:30 TR Kasım CPI (bkl. aylık −%0.1/0.0, yıllık %3.7–3.9; çekirdek +%0.2–0.3 / %2.9–3.0) + işsizlik başvuruları · SNB · 30Y ihale · Hazine bütçe dengesi · Costco (kapanış sonrası) · Fed sessizlik dönemi biter"
+   "olaylar": "16:30 TR Kasım CPI (bkl. aylık −%0.1, yıllık %3.7; çekirdek +%0.2 / %2.9) + işsizlik başvuruları · 20:00 TR 30Y ihale · Nvidia için Meclis istihbarat komitesi toplantısı · Costco (kapanış sonrası)"
   },
   {
    "gun": "Cum 11 Ara",
    "etiket": "Olay riski",
-   "olaylar": "ABD hükümet finansmanı son günü (kapanma riski veri takvimini erteleyebilir) · Fed konuşmacıları mümkün (program bulunamadı)"
+   "olaylar": "Önceki baskıya göre ABD hükümet finansmanı son günü (bu taramada doğrulanmadı) · Fed sessizlik dönemi bitti; konuşmacı programı bulunamadı"
   }
  ],
- "takvim_notu": "CPI konsensüsü kaynaklarda aralık olarak veriliyor (Admirals: aylık −%0.1–0.0, çekirdek +%0.2–0.3; heygotrade/CMC: aylık %0.0, yıllık %3.7, çekirdek +%0.2/%2.9). Ekim yıllık CPI 2025 veri boşluğu nedeniyle yayımlanmadı. SNB ve 30Y ihale saatleri bulunamadı. Costco HBK beklentisi kaynaklarda farklı (4.90 / 5.02). NY baskısındaki Cuma Fed konuşmacıları (Goolsbee, Cook, Waller) bu taramada doğrulanmadı.",
+ "takvim_notu": "CPI aylık konsensüsü Reuters anketinde −%0.1 (39 kurumun 10'u −%0.2, 18'i −%0.1, 10'u %0.0); Continuum %0.0 bekliyor. Çekirdek yıllık için resmi konsensüs yok; %2.9 Goldman/TIOmarkets/Yahoo'dan. Ekim yıllık CPI veri boşluğu nedeniyle yayımlanmadı. Bir sonraki PPI 15 Ara Salı 16:30 TR (DayTradingToolkit). 30Y ihale saati tek kaynaktan.",
  "basliklar": [
   {
-   "baslik": "Fed 25 bp artırdı, 2027 için iki artış daha sinyali",
-   "ozet": "Politika faizi oybirliğiyle %4.00–4.25'e çıktı; medyan katılımcı 2027 sonu için %4.6 öngörüyor. Çekirdek enflasyon tahmini yukarı revize edildi.",
-   "etki": "İkisi",
-   "kaynak": "Yahoo Finance · StockTitan",
-   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-  },
-  {
-   "baslik": "Endeksler karar sonrası son saatte toparlandı",
-   "ozet": "Gün içinde S&P 500 yaklaşık %1 eksiye gitti, kapanışa doğru kayıplarını sildi; NDX %0.6 artıda kapattı.",
+   "baslik": "Nasdaq vadelileri CPI öncesi ≈%1 ekside",
+   "ozet": "Şahin Fed nokta grafiği ve Nvidia'nın açıkladığı olası cezalar vadelileri baskıladı; Nasdaq 100 vadelisi sabah saatlerinde %0.7–1.2 arası düşüşte görüldü.",
    "etki": "US100",
-   "kaynak": "StockTitan · Yahoo Finance",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+   "kaynak": "Reuters (WTBX) · Yahoo Finance · TradingKey",
+   "url": "https://wtbx.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
   },
   {
-   "baslik": "Altın ve gümüş karara rağmen güçlü",
-   "ozet": "GC vadelisi %1.6 yükselişle 3,859'da, gümüş yaklaşık %5 artıda kapattı; 10Y getiri 6 bp geriledi, dolar hafif ekside.",
+   "baslik": "Nvidia 10-Q'da ihracat kontrolü kaynaklı 'önemli' olası cezaları açıkladı",
+   "ozet": "Şirket kimliği açıklanmayan bir müşteriye ilişkin olası ihracat ihlallerini ve iç kontrollerde zaafları raporladı; SEC ve DOJ incelemesi ile bugün Meclis istihbarat komitesinde kapalı toplantı var. Hisse ön piyasada kaynaklara göre −/+ %1 bandında karışık.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance · Saxo · TradingKey",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-nvidia-095731878.html"
+  },
+  {
+   "baslik": "Broadcom beklentiyi aştı, ön piyasada artıda",
+   "ozet": "Gelir 35.4 mlr $ ve HBK 3.91 $ ile beklentilerin üstünde; 2027 AI yarı iletken gelir tahmini 125 mlr $'a yükseltildi. Hisse ön piyasada kaynağa göre +%0.9 ile +%2.4 arası.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance · Reuters (WTBX) · TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262343732-stock-cpi-fomc-avgo-mu-nvda-adbe-tradingkey"
+  },
+  {
+   "baslik": "Adobe rehberi zayıf, hisse ≈%5–6 düşüşte",
+   "ozet": "Çeyrek beklentiyi karşıladı ama 2027 gelir rehberinin orta noktası tahminlerin altında kaldı.",
+   "etki": "US100",
+   "kaynak": "Reuters (WTBX) · TradingKey",
+   "url": "https://wtbx.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
+  },
+  {
+   "baslik": "Altın Fed sonrası üç haftalık zirveden geri çekildi",
+   "ozet": "Spot altın gece %1.6–1.7 düşüşle 3,770–3,775 $ civarına indi (Çarşamba zirvesi ≈3,854 $); gümüş ≈%3.5 ekside. Gerekçe olarak şahin faiz patikası ve dolar gösteriliyor.",
    "etki": "XAU",
-   "kaynak": "Repo verisi (Yahoo) · MarketAlleys",
-   "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-09"
+   "kaynak": "Business Recorder (Reuters) · ProfileNews",
+   "url": "https://www.brecorder.com/news/40452976/gold-falls-from-3-week-high-as-markets-assess-fed-decision"
   },
   {
-   "baslik": "Broadcom beklentiyi aştı, rehber güçlü",
-   "ozet": "Yapay zekâ yarı iletken geliri 22.3 mlr $ ile şirket rehberinin üstünde; Ç1 için 38.7 mlr $ gelir ve 20 mlr $ geri alım açıklandı.",
-   "etki": "US100",
-   "kaynak": "StockTitan",
-   "url": "https://stocktitan.net/articles/broadcom-q4-2026-earnings-ai-revenue"
-  },
-  {
-   "baslik": "Trump'ın baskısı karara yansımadı",
-   "ozet": "Trump karar öncesi faizleri yine eleştirmişti; bir yardımcısının Fed üyelerine e-posta gönderdiği bildirilmişti. Fed yine de artırdı.",
+   "baslik": "Fed 2027 için en az iki artış sinyali verdi; Ocak artış olasılığı ≈%76",
+   "ozet": "18 üyenin 8'i 2027'de üç artış görüyor; Morgan Stanley, Barclays ve UBS en az iki artış bekliyor. Warsh hisse piyasasına odaklanmadığını söyledi.",
    "etki": "İkisi",
-   "kaynak": "Yahoo Finance · AP (Local10)",
-   "url": "https://www.local10.com/business/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/"
+   "kaynak": "Rolling Out · Reuters (WTBX) · Yahoo Finance",
+   "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
   },
   {
-   "baslik": "Mega-cap'lerde ayrışma: MSFT ve TSLA sert düştü",
-   "ozet": "Microsoft ve Tesla yaklaşık %4 geriledi; Nvidia ve yarı iletken ETF'i (SMH +%3) yükseldi.",
-   "etki": "US100",
-   "kaynak": "Repo verisi (Yahoo) · MarketAlleys",
-   "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-09"
-  },
-  {
-   "baslik": "BoC de artırdı; petrol geriledi",
-   "ozet": "Kanada Merkez Bankası faizi %2.75'e çıkardı. Brent %2.9 düşüşle 88 $ civarında kapattı.",
+   "baslik": "Trump Fed kararını eleştirdi",
+   "ozet": "Ayrıntı ve yeni tarife açıklaması bu taramada bulunamadı.",
    "etki": "Bağlam",
-   "kaynak": "Yahoo Finance · repo verisi",
-   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+   "kaynak": "Rolling Out",
+   "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
   },
   {
-   "baslik": "Yarın Kasım CPI; Cuma finansman son günü",
-   "ozet": "Manşet aylık enflasyonun benzin fiyatlarıyla düz/negatif, çekirdeğin +%0.2–0.3 gelmesi bekleniyor. Cuma hükümet finansmanının bitmesi veri takvimi için risk.",
-   "etki": "İkisi",
-   "kaynak": "Admirals · heygotrade",
-   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+   "baslik": "Gece: Asya yükseldi, tahvil eğrisi yassılıyor",
+   "ozet": "Kospi +%1.7 ve Nikkei +%0.8 kapattı; ABD 2Y ≈%4.79, 10Y ≈%4.94, 2–10 farkı 16 bp ile 2024 sonundan beri en düşük. Brent ≈89.5 $, Kuzey Kore kısa menzilli füze denemesi yaptı.",
+   "etki": "Bağlam",
+   "kaynak": "Saxo · TradingKey · Reuters (WTBX)",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
   }
  ],
  "pozisyon": [
@@ -210,12 +221,20 @@
   },
   {
    "ad": "Fed fiyatlaması",
-   "deger": "9 Ara: +25 bp gerçekleşti (%4.00–4.25)",
-   "degisim": "SEP medyanı 2027 sonu %4.6; sonraki FOMC 26–27 Oca (doğrulanmadı)",
-   "tarih": "9 Ara",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+   "deger": "Ocak FOMC'de artış olasılığı ≈%76",
+   "degisim": "9 Ara +25 bp sonrası; SEP medyanı 2027 sonu %4.6",
+   "tarih": "10 Ara",
+   "kaynak": "Rolling Out",
+   "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
+  },
+  {
+   "ad": "Opsiyon ima hareketi · S&P 500 (bugün)",
+   "deger": "≈78 puan (%1.07)",
+   "degisim": "—",
+   "tarih": "10 Ara",
+   "kaynak": "Saxo",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Karar sonrası FedWatch Ocak olasılığı bulunamadı. Opsiyon ima hareketi için güncel kaynak yok; sayfadaki VXN/GVZ tabanlı günlük 1σ repo verisinden."
+ "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Ocak artış olasılığı tek kaynaktan (Rolling Out). Günlük 1σ ima hareketi (VXN/GVZ) repo verisinden."
 }
