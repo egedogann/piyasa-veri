@@ -84,6 +84,17 @@ def nq_expiry(day):
     raise ValueError
 
 
+def nq_roll_yok(nq, d0):
+    """Son RTH gününden (d0) sonra NQ=F serisinde kontrat geçişi sıçraması var mı? Yoksa True.
+    Ölçüt: d0 16:00 ET sonrası ardışık barlar arası kapanış→açılış farkı hiçbir yerde 100 puanı aşmıyor."""
+    t0 = (pd.Timestamp(d0) + pd.Timedelta(hours=16)).tz_localize("America/New_York").tz_convert("UTC")
+    s = nq[nq.index >= t0]
+    if len(s) < 2:
+        return True
+    jump = (s.open.iloc[1:].values - s.close.iloc[:-1].values)
+    return bool(np.nanmax(np.abs(jump)) < 100)
+
+
 def us100_offset(nq, ndx):
     j = pd.concat([ndx.close.rename("ndx"), nq.close.rename("nq")], axis=1, join="inner").dropna()
     et = j.index.tz_convert("America/New_York")
@@ -98,10 +109,15 @@ def us100_offset(nq, ndx):
                          pd.DataFrame({"rt": ref_time.values, "d0": basis.index, "b0": basis.values}).sort_values("rt"),
                          left_on="et", right_on="rt", direction="backward")
     off, rel = [], []
+    last_fd = nq.fday.max()
     for fd, d0, b0 in zip(refs.fday, refs.d0, refs.b0):
         if pd.isna(d0):
             off.append(np.nan); rel.append(False); continue
         e_t, e_0 = nq_expiry(fd.date()), nq_expiry(d0.date())
+        if e_t != e_0 and fd == last_fd and nq_roll_yok(nq, d0):
+            # Canlı gün varsayılan geçiş gününe düştü ama Yahoo NQ=F henüz kontrat değiştirmedi
+            # (gün sınırında fiyat sıçraması yok): eski kontratın bazıyla devam et.
+            e_t = e_0
         if e_t != e_0:
             off.append(np.nan); rel.append(False); continue
         off.append(b0 * (e_t - fd.date()).days / max((e_0 - d0.date()).days, 1) + C_NDX); rel.append(True)
@@ -403,6 +419,9 @@ def main():
     pu, pg = panel("US100", U, S, flags, now), panel("XAUUSD", G, S, flags, now)
     last_rth = basis.index[-1]
     e = nq_expiry(U.fday.iloc[-1].date())
+    e_prev = nq_expiry(last_rth.date())
+    if e != e_prev and nq_roll_yok(nq, last_rth):
+        e = e_prev  # Yahoo NQ=F henüz eski kontratta
     pu["ofset"] = {"deger": float(off.dropna().iloc[-1]), "yontem": "NDX−NQ bazı (son RTH) × kalan gün oranı − 1.9",
                    "baz_son_rth": float(basis.iloc[-1]), "baz_tarihi": str(last_rth.date()), "kaynak_fiyat": float(nq.close.iloc[-1]),
                    "vade": str(e), "vadeye_gun": (e - U.fday.iloc[-1].date()).days,

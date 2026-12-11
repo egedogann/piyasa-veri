@@ -1,114 +1,92 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 11 Ara 2026 ~00:40–01:00 TR (10 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 21:41 UTC'de tazelendi (son M5 barı NQ/GC 16:30 ET, NDX 16:00 ET). Endeks/emtia kapanışları repo verisinden (Yahoo). Karne: NY baskısındaki (07:48 ET, gece bitmeden 'ön tahmin') ana bant ile bugünün gerçekleşen RTH aralığı (09:30–16:00 ET, NQ=F/GC=F + güncel ofset). CNBC, Bloomberg, Investrade ve Washington Post sayfaları okunamadı; CPI konsensüs karşılaştırması için çekirdek aylık gerçekleşen, 30Y ihale detayları (kuyruk, talep oranı), Ocak artış olasılığının güncel değeri ve yarınki verilerin konsensüsleri bulunamadı.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 11 Ara 2026 ~15:50–16:20 TR (07:50–08:20 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı NQ/GC 07:35 ET; NDX son 10 Ara 16:00 ET). Düzeltme: rapor_hesap.py, Yahoo NQ=F'nin Aralık→Mart geçişini 11 Ara'da varsayıp bugünün US100 barlarını düşürüyordu (fiyat 10 Ara kapanışında kalıyordu); gün sınırında sıçrama yoksa eski kontrat bazıyla devam edecek şekilde düzeltildi (vade 18 Ara, ofset −23.7). Aralık bandı 'ön tahmin': gece aralığı 09:30 ET'de (17:30 TR) tamamlanır; bu baskı saatinde 'kesin' olamaz. Sağlama: US100 ATR14 (m5, RTH) 681 vs NDX günlük 14g ortalama 619 → +%10.0, eşik sınırında geçti. Okunamayan: Investrade, The Company Chronicle, NewsNation, MacroBullseye (bugün). Waller/Cook saatleri dünkü taramadaki MacroBullseye takviminden, bugün ikinci kaynaktan doğrulanamadı.",
  "bugun_bayraklar": {
-  "ev_major": 1,
+  "ev_major": 0,
   "ev_fomc": 0,
-  "ev_cpi": 1,
+  "ev_cpi": 0,
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 1,062 pt (≈25,942–27,004; 1.68 ATR) → NY baskısındaki ana bandın %50'si [362–607] DIŞINDA (üstünde), %80'i [292–786] DIŞINDA (üstünde) (medyan 465; 'geniş gece' senaryosunun %80 üst ucu 864 de aşıldı). Önceki FTM günü high (≈27,019) kırılmadı, low (≈26,340) kırıldı; RTH gece high'ını (≈27,031) kırmadı, gece low'unu (≈26,296) kırdı — tek yönlü aşağı gün. RTH kapanış ≈25,977 (önceki RTH kapanışına göre ≈−%3.3).",
-  "KARNE XAU: gerçekleşen RTH aralığı 106.2 $ (≈3,708.6–3,814.8; 1.50 ATR) → NY baskısındaki ana bandın %50'si [52.9–89.5] DIŞINDA (üstünde), %80'i [42.7–117.4] İÇİNDE (medyan 67.7). Önceki FTM günü high (≈3,877.7) kırılmadı, low (≈3,736.5) kırıldı; RTH gece high'ını (≈3,863.6) kırmadı, gece low'unu (≈3,773.2) kırdı — tek yönlü aşağı gün. RTH kapanış ≈3,711.4.",
-  "Bugün olan: Kasım CPI manşet aylık −%0.1, yıllık %3.7 (beklentiyle uyumlu); çekirdek yıllık %2.9 (aylık çekirdek bu taramada bulunamadı). İşsizlik başvuruları 193 bin (bkl. 191 bin). Satışın sürücüleri: Fed'in Ocak'ta yeniden artırabileceği endişesi, Nvidia'nın veri merkezi ortaklarının finansman/arsa/enerji sıkıntısı uyarısı (NVDA −%5.5; Huang Meclis istihbarat komitesinde), Nscale'in Batı Virginia veri merkezini finansman için durdurması (CAT −%7.8), Adobe rehberi, Ciena. NDX 25,980 (−%3.25), S&P 500 7,047 (−%2.91), SMH −%5.1, VIX 26.2 (+%27), VXN 34.1, 10Y %4.93, 30Y %5.30, DXY 105.7 (+%1.0), GC 3,708 (−%2.5), gümüş −%4.2, BTC −%6.0 (repo).",
-  "Hükümet finansmanı: son tarih Cuma 11 Ara gece yarısı (≈Cmt 08:00 TR). Temsilciler Meclisi 19 Mart'a kadar geçici bütçeyi 344-74 kabul etti; Senato'nun Cuma günü oylaması bekleniyor (60 oy gerekli). Senato'nun kendi paketi Çarşamba 45-50 ile ilerleyemedi.",
-  "YARIN (Cum 11 Ara) — veri günü değil, olay riski: 22:00 TR Fed Guvernörü Waller, 22:15 TR Guvernör Cook konuşuyor; gün içinde Senato'da geçici bütçe oylaması (saat bulunamadı). Yahoo NQ=F Aralık vadesinden Mart'a geçiş dönemi (vade 18 Ara): US100 ofseti bu geçişte bir gün eski bazla hesaplanabilir. Haftaya: Salı 15 Ara 16:30 TR PPI + Empire (veri günü), Çarşamba 16 Ara 16:30 TR perakende satışlar (veri günü), Cuma 18 Ara çeyreklik OPEX."
+  "Bugün (Cum 11 Ara) VERİ GÜNÜ DEĞİL — ABD'de önemli veri ve bilanço yok (Yahoo). Olay riski: Senato'da 19 Mart'a kadar geçici bütçe için usul oylaması 'Cuma öğleden önce' bekleniyor (kaynakta saat yok); finansman ET gece yarısı (≈Cmt 08:00 TR) bitiyor, geniş iki partili destek bekleniyor (Reuters). 22:00 TR Waller, 22:15 TR Cook konuşmaları (dünkü takvimden, bugün doğrulanamadı).",
+  "Gece: Asya çip satışı — Nikkei −%3.8, KOSPI −%5.4, Hang Seng −%0.9; Avrupa çip hisseleri −%2.6–4.7, DAX −%1.7 (repo). Petrol sert düştü: WTI ≈77.7 (−%5.1), Brent ≈83.8 (−%7.1) (repo); Squawk düşüşü Temsilciler Meclisi'nin İran savaşını sınırlama oyuna bağlıyor. DXY 105.2 (−%0.45), VIX 25.4 (−%3.2). Nasdaq vadelileri sabah erken ≈−%1'den 06:30 ET civarı ≈+%0.2–0.35'e döndü; US100 şu an ≈26,063 (gece aralığı 25,615–26,175, 0.82 ATR).",
+  "Fed: 9 Ara +25 bp (4.00–4.25%); Ocak artış olasılığı CME'de ≈%76–80 (kaynaklar farklı). Trump Fed'in artışını 'çılgınca' diye eleştirdi (Yahoo başlığı). Altın gece 3,659'a kadar indi, şu an ≈3,746 (gece aralığı ≈101 $, 1.36 ATR — medyan senaryonun üstünde).",
+  "Premarket: Planet Labs ≈−%17 ve RH ≈−%13.5 zayıf rehber; Duolingo, Roblox yükseltmelerle +%3; GameStop 600 mn hisselik ATM satış başvurusu. Teksas şebekesi 18 AI veri merkezi projesini erteledi (Yahoo).",
+  "BEKLENEN RTH ARALIĞI (%80, ön tahmin — gece 17:30 TR'de tamamlanır): US100 401–1,077 puan (medyan 637; geniş gece senaryosu 441–1,184). XAU 37–102 $ (medyan 59); gece şimdiden geniş senaryoya yakın → geniş senaryo 42–116 $ (medyan 67). 0.25 ATR stop: US100 ≈170 puan → 0.01 lotta ≈34 $, 25 $ riske SIĞMAZ. XAU ≈18.5 $ → 0.01 lotta ≈18.6 $ (komisyon dahil), 25 $ riske SIĞAR."
  ],
  "takvim_bugun": [
   {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "ABD Kasım CPI (aylık / yıllık)",
-   "beklenti": "−%0.1 / %3.7",
-   "onceki": "Ekim aylık +%0.4; yıllık Ekim yayımlanmadı (Eylül %3.7)",
-   "onem": "yüksek",
-   "not": "Gerçekleşen −%0.1 / %3.7 (beklentiyle uyumlu)",
-   "kaynak": "Motley Fool · Unbiased Headlines",
-   "url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "ABD Kasım çekirdek CPI (aylık / yıllık)",
-   "beklenti": "+%0.2 / %2.9",
-   "onceki": "Ekim aylık +%0.3; Eylül yıllık %2.6",
-   "onem": "yüksek",
-   "not": "Gerçekleşen yıllık %2.9; aylık bu taramada bulunamadı",
-   "kaynak": "Unbiased Headlines",
-   "url": "https://unbiasedheadlines.com/article/dow-drops-about-1400-points-and-sp-500-sheds-15-trillion-as-nvidia-slides"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Haftalık işsizlik başvuruları (5 Ara haftası)",
-   "beklenti": "191 bin",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Gerçekleşen 193 bin",
-   "kaynak": "Reuters (GV Wire)",
-   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-  },
-  {
-   "tr": "20:00",
-   "et": "12:00",
-   "olay": "30Y tahvil ihalesi (22 mlr $)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "İhale sonrası 30Y getiri ≈%5.3; kuyruk/talep oranı bulunamadı",
-   "kaynak": "Unbiased Headlines",
-   "url": "https://unbiasedheadlines.com/article/dow-drops-about-1400-points-and-sp-500-sheds-15-trillion-as-nvidia-slides"
-  },
-  {
    "tr": "—",
-   "et": "gün içi",
-   "olay": "Nvidia CEO Huang, Meclis istihbarat komitesinde kapalı görüşme",
+   "et": "sabah (saat yok)",
+   "olay": "Senato · geçici bütçe (19 Mart'a kadar) usul oylaması",
+   "beklenti": "Geçmesi bekleniyor (iki partili destek)",
+   "onceki": "Meclis 344-74 kabul; Senato GOP paketi 45-50 ile düştü",
+   "onem": "orta",
+   "not": "Reuters: 'Cuma öğleden önce' usul oyu, nihai geçiş aynı gün olabilir; saat verilmedi",
+   "kaynak": "Reuters (Yahoo) · Al Jazeera",
+   "url": "https://www.yahoo.com/news/politics/articles/us-senate-poised-pass-spending-111213034.html"
+  },
+  {
+   "tr": "08:00 (Cmt)",
+   "et": "24:00",
+   "olay": "Federal finansman son tarihi",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Suçlama açıklanmadı",
-   "kaynak": "Reuters (GV Wire) · Unbiased Headlines",
-   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+   "not": "Geçmezse yılın üçüncü kapanması (Al Jazeera)",
+   "kaynak": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+  },
+  {
+   "tr": "21:00",
+   "et": "13:00",
+   "olay": "Baker Hughes sondaj kulesi sayısı",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "Dünkü takvimden",
+   "kaynak": "MacroBullseye",
+   "url": "https://macrobullseye.com/calendar/2026/12/11/"
   },
   {
    "tr": "22:00",
    "et": "14:00",
-   "olay": "YARIN · Fed Guvernörü Waller konuşması",
+   "olay": "Fed Guvernörü Waller konuşması",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Konu bulunamadı",
-   "kaynak": "MacroBullseye",
+   "not": "Konu bulunamadı; bugün ikinci kaynaktan doğrulanamadı",
+   "kaynak": "MacroBullseye (10 Ara taraması)",
    "url": "https://macrobullseye.com/calendar/2026/12/11/"
   },
   {
    "tr": "22:15",
    "et": "14:15",
-   "olay": "YARIN · Fed Guvernörü Cook konuşması",
+   "olay": "Fed Guvernörü Cook konuşması",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "Konu: finansal istikrar analizinde sürekli iyileştirme",
-   "kaynak": "MacroBullseye",
+   "not": "Konu: finansal istikrar analizi; bugün doğrulanamadı",
+   "kaynak": "MacroBullseye (10 Ara taraması)",
    "url": "https://macrobullseye.com/calendar/2026/12/11/"
   },
   {
-   "tr": "—",
-   "et": "gün içi",
-   "olay": "YARIN · Senato'da geçici bütçe (19 Mart'a kadar) oylaması",
-   "beklenti": "—",
+   "tr": "10:00",
+   "et": "02:00",
+   "olay": "(Gerçekleşti) İngiltere Ekim GSYH aylık",
+   "beklenti": "+%0.1",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Son tarih Cuma gece yarısı; Thune hükümetin açık kalacağını söyledi; oy saati bulunamadı",
-   "kaynak": "AP (Action News Jax) · Political.org",
-   "url": "https://www.actionnewsjax.com/news/politics/senate-poised-pass/KO7VLVGVKI6UHOTHNSFFQOTRXU/"
+   "onem": "düşük",
+   "not": "Gerçekleşen %0.0",
+   "kaynak": "SquawkNews",
+   "url": "https://squawknews.com/brief/livecast/2026-12-11"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Cum 11 Ara",
    "etiket": "Olay riski",
-   "olaylar": "22:00 TR Waller · 22:15 TR Cook · Senato geçici bütçe oylaması (son tarih gece yarısı ≈ Cmt 08:00 TR) · 21:00 TR Baker Hughes"
+   "olaylar": "Veri yok · Senato geçici bütçe oylaması (saat yok; son tarih ≈Cmt 08:00 TR) · 21:00 TR Baker Hughes · 22:00 TR Waller · 22:15 TR Cook"
   },
   {
    "gun": "Pzt 14 Ara",
@@ -136,56 +114,56 @@
    "olaylar": "Çeyreklik opsiyon/vadeli vadesi (NQ Aralık kontratı) · 18:00 TR Michigan tüketici güveni (nihai)"
   }
  ],
- "takvim_notu": "Yarın ve gelecek hafta için konsensüs/önceki değerler hiçbir kaynakta bulunamadı. Gelecek hafta tarihleri NY Fed takviminden (Ekim sonu sürümü, değişmiş olabilir); PPI 15 Ara 08:30 ET BLS'ten doğrulandı. Hükümet kapanırsa BLS/Census yayınlarının gecikip gecikmeyeceği kaynaklarda yok. BoJ/ECB/BoE toplantı tarihleri bu taramada doğrulanmadı.",
+ "takvim_notu": "Bugün için ABD veri yok (Yahoo: 'kayda değer veri ve bilanço yok'). Senato oy saati hiçbir kaynakta yok. Waller/Cook saatleri tek kaynaktan (MacroBullseye, dün okundu); bugün o sayfa okunamadı. Gelecek hafta tarihleri NY Fed takviminden (Ekim sonu sürümü, değişmiş olabilir); PPI 15 Ara 08:30 ET BLS'ten doğrulanmıştı. Gelecek hafta konsensüsleri bulunamadı. Hükümet kapanırsa BLS/Census yayınlarının (PPI, perakende) gecikme riski var; kaynaklarda net bilgi yok.",
  "basliklar": [
   {
-   "baslik": "Wall Street ≈%3 düştü: Dow −1,587 puan",
-   "ozet": "S&P 500 %2.9, Nasdaq Bileşik %3.0 geriledi; Dow yılın en büyük ikinci puan kaybını yaşadı. LPL stratejisti tabloyu 2018 sonuna benzetirken genişliğin daha iyi olduğunu not etti.",
+   "baslik": "Asya ve Avrupa'da çip satışı sürdü",
+   "ozet": "Nikkei yaklaşık %3.8, KOSPI %5.4 düştü; Avrupa'da Soitec, Siltronic, Aixtron öncülüğünde çip hisseleri %2.6–4.7 geriledi. Nasdaq vadelileri sabah erken %1 düşüşten NY öncesi hafif artıya döndü.",
    "etki": "US100",
-   "kaynak": "Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
+   "kaynak": "SquawkNews · Yahoo Finance",
+   "url": "https://squawknews.com/brief/livecast/2026-12-11"
   },
   {
-   "baslik": "Ocak artışı masada: Fed sonrası şahin fiyatlama",
-   "ozet": "Fed'in Çarşamba 25 bp artışı ve 2027 için en az iki artış sinyali sonrası yatırımcılar Ocak artışı ihtimalini artırdı; Morgan Stanley ve Barclays 2027 tahminlerini en az iki artışa çekti.",
-   "etki": "İkisi",
-   "kaynak": "Reuters (GV Wire)",
-   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-  },
-  {
-   "baslik": "Nvidia −%5.5: veri merkezi ortaklarında finansman sıkıntısı uyarısı",
-   "ozet": "Gecikmeli dosyalamalarda ortakların finansman, arsa ve enerji bulmakta zorlandığı belirtildi; Huang Meclis istihbarat komitesinde kapalı görüşmeye katıldı. Yarı iletken endeksi ≈%4–5 düştü.",
-   "etki": "US100",
-   "kaynak": "Reuters (GV Wire) · Unbiased Headlines",
-   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-  },
-  {
-   "baslik": "Nscale veri merkezi projesini durdurdu, Caterpillar −%7.8",
-   "ozet": "Batı Virginia'daki AI veri merkezi inşaatı finansman arayışı nedeniyle duraklatıldı; CoreWeave ve Nebius da geriledi. Musk, yatırım notu olmayan şirketlerin borç bulmasının zor olduğunu yazdı.",
-   "etki": "US100",
-   "kaynak": "Motley Fool · Reuters (GV Wire)",
-   "url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/"
-  },
-  {
-   "baslik": "Broadcom pozitif ayrıştı, Adobe ve Ciena düştü",
-   "ozet": "Broadcom 2027 AI yarı iletken gelir tahminini yükseltti ve günü +%2 kapattı; Adobe zayıf 2027 rehberiyle ≈%4.7, Ciena kâr kaçırmasıyla %12'den fazla düştü.",
-   "etki": "US100",
-   "kaynak": "Reuters (GV Wire) · Motley Fool",
-   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-  },
-  {
-   "baslik": "Altın %2.5, gümüş %4 düştü; dolar güçlendi",
-   "ozet": "Altın vadelisi 3,708'e geriledi, DXY ≈%1 yükseldi; 10Y getiri %4.93'te hemen hemen yatay kaldı (repo verisi).",
-   "etki": "XAU",
-   "kaynak": "Repo verisi (Yahoo)",
-   "url": "https://github.com/egedogann/piyasa-veri"
-  },
-  {
-   "baslik": "Hükümet kapanmasına bir gün: Senato Cuma oylayacak",
-   "ozet": "Meclis'in 19 Mart'a kadar uzanan geçici bütçesi Senato'da Cuma oylanacak; Senato'nun geniş paketi düşürüldü. Trump kapanma ihtimaline kapı araladı, Thune hükümetin açık kalacağını söyledi.",
+   "baslik": "Senato kapanmayı önleyecek geçici bütçeyi oylayacak",
+   "ozet": "Meclis'ten geçen ve 19 Mart'a kadar finansman sağlayan tasarı için usul oyu Cuma öğleden önce bekleniyor; geniş destek öngörülüyor. Trump Senato'ya tasarıyı desteklemesini söyledi.",
    "etki": "Bağlam",
-   "kaynak": "AP (Action News Jax) · Political.org",
-   "url": "https://www.actionnewsjax.com/news/politics/senate-poised-pass/KO7VLVGVKI6UHOTHNSFFQOTRXU/"
+   "kaynak": "Reuters (Yahoo) · Al Jazeera",
+   "url": "https://www.yahoo.com/news/politics/articles/us-senate-poised-pass-spending-111213034.html"
+  },
+  {
+   "baslik": "Petrol %5–7 düştü",
+   "ozet": "WTI ≈77.7 $'a, Brent ≈83.8 $'a geriledi; WTI Ağustos'tan beri en düşük seviyede. SquawkNews düşüşü Meclis'in İran savaşını sınırlama oyuna bağlıyor.",
+   "etki": "İkisi",
+   "kaynak": "SquawkNews · repo verisi",
+   "url": "https://squawknews.com/brief/livecast/2026-12-11"
+  },
+  {
+   "baslik": "Ocak artışı fiyatlaması ≈%76–80",
+   "ozet": "CPI sonrası CME verisi Ocak toplantısında 25 bp artış olasılığını yaklaşık %80'e taşıdı; Cuma Asya sabahı değer %76 olarak aktarıldı. Trump Fed'in artışını sert dille eleştirdi.",
+   "etki": "İkisi",
+   "kaynak": "Cryptonews (WSJ/CME) · Antigua News · Yahoo",
+   "url": "https://cryptonews.net/news/finance/33884033/"
+  },
+  {
+   "baslik": "Altın 3,659'dan toparlandı",
+   "ozet": "Altın gece 3,700 desteğinin altına inip 3,659 civarını gördü, NY öncesi ≈3,746'ya döndü; dolar endeksi %0.45 geriledi.",
+   "etki": "XAU",
+   "kaynak": "Mitrade · repo verisi",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-breaks-trendline-sticky-us-cpi"
+  },
+  {
+   "baslik": "Planet Labs ve RH zayıf rehberle sert düştü",
+   "ozet": "Planet Labs dördüncü çeyrek gelir rehberini beklentinin altında verdi (≈−%17); RH yıllık büyüme tahminini düşürdü (≈−%13.5). GameStop 600 mn hisselik ATM programı başvurusu yaptı.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance (Investing.com)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html"
+  },
+  {
+   "baslik": "Teksas şebekesi 18 AI veri merkezi projesini erteledi",
+   "ozet": "Veri merkezi finansman/enerji endişeleri dünkü Nvidia ve Nscale haberlerinin üstüne eklendi; Nvidia Ekim zirvesinden neredeyse yarıya inmiş durumda.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   }
  ],
  "pozisyon": [
@@ -223,20 +201,12 @@
   },
   {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak FOMC'de artış olasılığı ≈%76",
-   "degisim": "Sabah değeri; kapanış sonrası güncel olasılık bulunamadı. 9 Ara +25 bp; SEP medyanı 2027 sonu %4.6",
-   "tarih": "10 Ara",
-   "kaynak": "Rolling Out",
-   "url": "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/"
-  },
-  {
-   "ad": "Opsiyon ima hareketi · S&P 500 (bugün)",
-   "deger": "≈78 puan (%1.07)",
-   "degisim": "—",
-   "tarih": "10 Ara",
-   "kaynak": "Saxo",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---fomc-makes-few-waves-us-cpi-on-tap---10-december-2026-10122026"
+   "deger": "Ocak FOMC'de 25 bp artış olasılığı ≈%76–80",
+   "degisim": "Karar öncesi ≈%67–70; 9 Ara +25 bp → 4.00–4.25%",
+   "tarih": "10–11 Ara",
+   "kaynak": "Cryptonews (WSJ/CME) · Antigua News (CME)",
+   "url": "https://cryptonews.net/news/finance/33884033/"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Ocak artış olasılığı sabah değeri, tek kaynaktan (Rolling Out). Günlük 1σ ima hareketi (VXN/GVZ) repo verisinden; VXN gün sonu 34.1."
+ "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Ocak artış olasılığı iki kaynakta farklı (%80 / %76). Günlük 1σ ima hareketi repo verisinden: VXN 34.1 → US100 ≈561 puan (0.82 ATR); GVZ 30.9 → XAU ≈73 $ (0.99 ATR)."
 }
