@@ -3,7 +3,8 @@ Günlük masa notu — hesap katmanı (PC gerekmez; yalnız repodaki data/ ve st
 Çıktı: rapor/veri.json  (rapor_html.py bunu sayfaya çevirir)
 
 FTM fiyat tahmini
-- US100 ≈ NQ=F + ofset.  ofset(t) = [son tamamlanan RTH'de medyan(NDX − NQ)] × kalan_gün(t)/kalan_gün(o RTH) + C
+- US100 ≈ NQ=F + ofset.  ofset(t) = [aynı kontratın son tamamlanan RTH'sinde medyan(NDX − NQ)] × kalan_gün(t)/kalan_gün(o RTH) + C
+  Yahoo NQ=F kontrat geçişi takvimden değil veriden (NDX−NQ baz sıçraması) bulunur: Eyl 2026 ve Ara 2026'da vade haftasının Pazartesi'si gün içinde geçti.
   C = −1.9 (FTM − NDX medyanı, kalibrasyon v2). Vadeli primi vadeye doğru doğrusal erir.
 - XAUUSD ≈ GC=F + son ölçülen ofset (stats/ofset_altin.json; PC ile ölçülür, yaşı raporda yazılır).
 Zaman: tüm seanslar ET; FTM günü = 17:00 ET → 17:00 ET (etiket = bitiş günü).
@@ -96,35 +97,77 @@ def nq_roll_yok(nq, d0):
     return bool(np.nanmax(np.abs(jump)) < 100)
 
 
-def us100_offset(nq, ndx):
+def nq_rolls(nq, ndx):
+    """Yahoo NQ=F'nin kontrat geçişlerini veriden bulur: NDX−NQ bazı ardışık barlarda >120 puan sıçrıyor ve
+    sonraki/önceki 12 barın medyanları da >120 puan farklı. Döner: geçiş barlarının zaman damgaları (UTC).
+    (14 Ara 2026: Yahoo, Ara kontratından Mar'a vadeden 4 gün önce, 11:30 ET barında geçti; takvim varsayımı tutmadı.)"""
     j = pd.concat([ndx.close.rename("ndx"), nq.close.rename("nq")], axis=1, join="inner").dropna()
+    b = j.ndx - j.nq
+    out = []
+    for i in np.where(np.abs(b.diff().values) > 120)[0]:
+        pre, post = b.iloc[max(0, i - 12):i], b.iloc[i:i + 12]
+        if len(pre) >= 3 and len(post) >= 3 and abs(post.median() - pre.median()) > 120:
+            t = b.index[i]
+            # geçiş barı NQ'da bundan önce olabilir (NDX barı olmayan saatler): NQ'da sıçramanın ilk barını ara
+            prev_t = b.index[i - 1]
+            s = nq[(nq.index > prev_t) & (nq.index <= t)]
+            out.append(s.index[0] if len(s) else t)
+    # aynı geçişi iki kez sayma
+    res = []
+    for t in out:
+        if not res or (t - res[-1]) > pd.Timedelta(days=5):
+            res.append(t)
+    return res
+
+
+def us100_offset(nq, ndx):
+    rolls = nq_rolls(nq, ndx)
+    # rejim: her NQ barı için kaç geçiş gerçekleşti; geçiş barının kendisi karışık (eski açılış/yeni high) → dışlanır
+    reg = pd.Series(np.searchsorted(pd.DatetimeIndex(rolls, tz="UTC").tz_convert(None).values, nq.index.tz_convert(None).values, side="right"),
+                    index=nq.index)
+    mixed = nq.index.isin(rolls)
+    exp = []
+    e = nq_expiry(nq.fday.iloc[0].date())
+    exp.append(e)
+    for t in rolls:
+        d = pd.Timestamp(t).tz_convert("America/New_York").date()
+        e_old = nq_expiry(d - timedelta(days=1))
+        exp.append(nq_expiry(e_old + timedelta(days=1)))
+    j = pd.concat([ndx.close.rename("ndx"), nq.close.rename("nq"), reg.rename("reg")], axis=1, join="inner").dropna()
+    j = j[~j.index.isin(rolls)]
     et = j.index.tz_convert("America/New_York")
     mod = et.hour * 60 + et.minute
     j = j[(mod >= 600) & (mod < 960)]
-    basis = (j.ndx - j.nq).groupby(j.index.tz_convert("America/New_York").tz_localize(None).normalize()).median()
-    n = (j.ndx - j.nq).groupby(j.index.tz_convert("America/New_York").tz_localize(None).normalize()).size()
-    basis = basis[n >= 40]
-    # her bar için: 16:00 ET'si geçmiş son RTH günü
-    ref_time = pd.Series(basis.index + pd.Timedelta(hours=16), index=basis.index)
-    refs = pd.merge_asof(pd.DataFrame({"et": nq.et.values, "fday": nq.fday.values}, index=nq.index).sort_values("et"),
-                         pd.DataFrame({"rt": ref_time.values, "d0": basis.index, "b0": basis.values}).sort_values("rt"),
-                         left_on="et", right_on="rt", direction="backward")
-    off, rel = [], []
-    last_fd = nq.fday.max()
-    for fd, d0, b0 in zip(refs.fday, refs.d0, refs.b0):
-        if pd.isna(d0):
-            off.append(np.nan); rel.append(False); continue
-        e_t, e_0 = nq_expiry(fd.date()), nq_expiry(d0.date())
-        if e_t != e_0 and fd == last_fd and nq_roll_yok(nq, d0):
-            # Canlı gün varsayılan geçiş gününe düştü ama Yahoo NQ=F henüz kontrat değiştirmedi
-            # (gün sınırında fiyat sıçraması yok): eski kontratın bazıyla devam et.
-            e_t = e_0
-        if e_t != e_0:
-            off.append(np.nan); rel.append(False); continue
-        off.append(b0 * (e_t - fd.date()).days / max((e_0 - d0.date()).days, 1) + C_NDX); rel.append(True)
-    s = pd.Series(off, index=refs.et.values)
-    s.index = nq.sort_values("et").index
-    return s.reindex(nq.index), basis
+    key = [j.index.tz_convert("America/New_York").tz_localize(None).normalize(), j.reg.astype(int)]
+    g = (j.ndx - j.nq).groupby(key)
+    bt = pd.DataFrame({"b0": g.median(), "n": g.size()})
+    bt = bt[bt.n >= 40].reset_index()
+    bt.columns = ["d0", "reg", "b0", "n"]
+    basis = bt.groupby("d0").b0.last()  # gün içi geçişte yeni kontratın bazı
+    off = pd.Series(np.nan, index=nq.index)
+    for r in sorted(reg.unique()):
+        m = (reg == r).values & ~mixed
+        if not m.any():
+            continue
+        sub = nq[m]
+        e_r = exp[r]
+        br = bt[bt.reg == r]
+        if len(br) == 0:
+            continue
+        ref = pd.DataFrame({"rt": br.d0 + pd.Timedelta(hours=16), "d0": br.d0, "b0": br.b0}).sort_values("rt")
+        L = pd.DataFrame({"et": sub.et.values, "fday": sub.fday.values, "i": np.arange(len(sub))}).sort_values("et")
+        mm = pd.merge_asof(L, ref, left_on="et", right_on="rt", direction="backward")
+        # geçiş günü içinde, yeni kontratın tamamlanmış RTH'si henüz yoksa: aynı günün yeni-kontrat bazı (betimsel)
+        first = br.iloc[0]
+        mm.loc[mm.d0.isna(), "d0"] = first.d0
+        mm.loc[mm.b0.isna(), "b0"] = first.b0
+        v = [b0 * max((e_r - fd.date()).days, 0) / max((e_r - d0.date()).days, 1) + C_NDX
+             for fd, d0, b0 in zip(mm.fday, mm.d0, mm.b0)]
+        vals = pd.Series(v, index=mm.i.values).sort_index().values
+        off[sub.index] = vals
+    off.attrs["rolls"] = [str(t) for t in rolls]
+    off.attrs["vade"] = exp[-1]
+    return off, basis
 
 
 def gold_offset(gc):
@@ -419,11 +462,8 @@ def main():
     now = nq.index[-1]
     pu, pg = panel("US100", U, S, flags, now), panel("XAUUSD", G, S, flags, now)
     last_rth = basis.index[-1]
-    e = nq_expiry(U.fday.iloc[-1].date())
-    e_prev = nq_expiry(last_rth.date())
-    if e != e_prev and nq_roll_yok(nq, last_rth):
-        e = e_prev  # Yahoo NQ=F henüz eski kontratta
-    pu["ofset"] = {"deger": float(off.dropna().iloc[-1]), "yontem": "NDX−NQ bazı (son RTH) × kalan gün oranı − 1.9",
+    e = off.attrs["vade"]
+    pu["ofset"] = {"deger": float(off.dropna().iloc[-1]), "yontem": "NDX−NQ bazı (son RTH, aynı kontrat) × kalan gün oranı − 1.9; kontrat geçişi veriden (baz sıçraması)", "kontrat_gecisleri": off.attrs["rolls"],
                    "baz_son_rth": float(basis.iloc[-1]), "baz_tarihi": str(last_rth.date()), "kaynak_fiyat": float(nq.close.iloc[-1]),
                    "vade": str(e), "vadeye_gun": (e - U.fday.iloc[-1].date()).days,
                    "rollover_yakin": bool((e - timedelta(days=8) - U.fday.iloc[-1].date()).days <= 5),
