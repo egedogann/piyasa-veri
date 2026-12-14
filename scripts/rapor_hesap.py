@@ -71,12 +71,13 @@ def third_friday(y, m):
 
 
 def nq_expiry(day):
-    """Yahoo NQ=F'nin izlediği kontratın vadesi; vadeden 8 gün önce sonraki çeyreğe geçer."""
+    """Yahoo NQ=F'nin izlediği kontratın vadesi. d1 verisinde (Ara 2025, Mar/Haz/Eyl 2026) Yahoo vade gününden
+    SONRA sonraki çeyreğe geçiyor (NDX−NQ bazı vadeye kadar ~−20, ertesi gün ~−230/−300); 8 gün önce değil. (14 Ara 2026 düzeltmesi)"""
     y, m = day.year, day.month
     for _ in range(6):
         qm = ((m - 1) // 3 + 1) * 3
         e = third_friday(y, qm)
-        if day <= e - timedelta(days=8):
+        if day <= e:
             return e
         m = qm + 1
         if m > 12:
