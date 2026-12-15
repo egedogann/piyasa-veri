@@ -1,64 +1,119 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 14 Ara 2026 ~00:40–01:00 TR (16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Kapanış rakamları Bloomberg (swissinfo) ve Bloomingbit ön kapanışından; küçük farklar var. Yarının takvimi 10–11 Ara tarihli takvimlerden (TD/Bloomberg, Investrade, investingLive) — beklentiler o tarihten beri değişmiş olabilir. PPI yıllık beklentileri, ADP haftalık ve Hazine ihaleleri hiçbir kaynakta bulunamadı. Bowman ve Williams saatleri tek kaynak (TD). Veri: workflow 21:41 UTC'de tazelendi. DÜZELTME: Yahoo NQ=F bugün 11:30 ET barında Ara→Mar kontratına geçti (NDX−NQ bazı −18 → −288; Eylül'de de 14 Eyl'de, vade haftası Pazartesi geçmiş). rapor_hesap.py artık geçişi takvimden değil baz sıçramasından buluyor, karışık geçiş barını dışlıyor; bugünkü RTH aralığı düzeltilmiş ofsetle 758 puan (eski kodla 534 çıkıyordu — yanlış). Yeni vade 19 Mar 2027. Sağlama: US100 26,065.7 = NQ 26,356.25 + ofset −290.5 ✓; NDX 14 Ara kapanışı 25,951.6'ya göre +%0.44 (kapanış sonrası Oracle ile vadeli yükseldi) ✓. ATR14 629 vs NDX d1 son 14 gün ortalaması 558.5 (+%12.7, ±%10 dışı): önceki baskıdaki açıklama geçerli (27 Kas yarım günü dışlanıyor, 20 Kas penceresinde); bugünkü veri ATR'ye henüz girmedi. Temizlenen bar NQ 2, GC 2.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 15 Ara 2026 ~15:45–16:10 TR (07:45–08:10 ET), PPI açıklanmadan önce. Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Okunamayan: Investing.com takvimi, Investrade, Tickmill. Hazine ihaleleri bulunamadı. Haber seviyeleri farklı saatlerden. Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). Aralık bandı talimattaki gibi 'kesin' değil: gece seansı bu baskıdan sonra, 09:30 ET'de bitiyor. Sağlama: US100 26,216.0 = NQ 26,503.5 + ofset −287.5 ✓; NDX 14 Ara kapanışı 25,951.6'ya göre +%1.0 ✓; ATR14 574 vs NDX son 14 gün ortalaması 558.5 (+%2.8) ✓. Temizlenen bar NQ 2, GC 2. Altın ofseti 29 günlük ve büyük olasılıkla geçersiz: 04:04 ve 06:00 ET'deki haber spotları (3,695.95 ve 3,699.99 $) aynı saatteki GC=F'den ≈23–26 $ aşağıda; kod değiştirilmedi, FTM ile yeniden ölçülmeli.",
  "bugun_bayraklar": {
-  "ev_major": 0,
+  "ev_major": 1,
   "ev_fomc": 0,
   "ev_cpi": 0,
   "ev_nfp": 0
  },
  "ozet": [
-  "KAPANIŞ (Pzt 14 Ara): Nasdaq 100 −%1.4, S&P 500 −%1.2, Dow −%1.0, Nasdaq bileşik −%1.18 (Bloomberg/Bloomingbit). Spot altın −%1.9 ≈3,660 $ (Bloomberg), 10Y −5 bp %4.85, dolar +%0.3, WTI +%0.3 77.4 $, VIX 24.3. Musalem CNBC'de daha fazla faiz artışı gerektiğini söyledi.",
-  "Oracle kapanış sonrası beklentiyi aştı (gelir 22.09 mlr $ vs 21.32; düz. HBK 2.04 $ vs 1.89) ama RPO Ağustos sonundaki 664 mlr $'dan 638'e geriledi, serbest nakit akışı −24.4 mlr $; seans sonrası hisse +%3–4. Opsiyonlar ±%14 hareket fiyatlıyordu.",
-  "KARNE US100: gerçekleşen RTH aralığı 758 puan (26,704–25,946; NDX nakit 749) → NY baskısının %80 bandı 315–846 İÇİNDE, %50 bandı 390–654 DIŞINDA (üstünde). Önceki gün high (26,497) ve gece high (26,547) kırıldı; gece low (26,234) da kırıldı — gece aralığının iki ucu da alındı. Önceki gün low (FTM 25,615; RTH 25,937) kırılmadı (bugünkü RTH low önceki RTH low'un ≈9 puan üstünde — ofset hata payı içinde). Not: Yahoo NQ=F 11:30 ET'de Mart kontratına geçti; ofset gün içinde ayrı hesaplandı (aşağıdaki not).",
-  "KARNE XAU: gerçekleşen RTH aralığı 46.5 $ (3,718.8–3,672.3) → %80 bandı 31–86 ve %50 bandı 39–65 İÇİNDE (medyan 49'a yakın). Gece low (3,693) kırıldı, gece high (3,767) kırılmadı; önceki gün high (3,759.6) ve low (3,658.8) kırılmadı. Altın seviyeleri 28 günlük ofsetle 'yaklaşık': Bloomberg spot kapanışı ≈3,660 $, bizim XAU tahmini 3,679 $ (fark ≈19 $; zaman farkı da olabilir).",
-  "YARIN (Sal 15 Ara) VERİ GÜNÜ: 16:30 TR PPI (bkl. −%0.2 aylık, çekirdek +%0.2) ve Empire State (bkl. 10.0); 15:00 ve 18:00 TR Bowman (Senato ifadesi), 21:15 TR Williams. Trump–Xi yemeği Mar-a-Lago'da (saat yok). Çarşamba perakende satış (16:30 TR) — o da veri günü."
+  "BUGÜN (Sal 15 Ara) VERİ GÜNÜ: 16:30 TR ÜFE (PPI; beklenti −%0.2 aylık, çekirdek +%0.2; önceki ikisinde de +%0.3) ve Empire State (beklenti 10.3, önceki 7.8). Bu baskı veriden önce hazırlandı, sonuçları içermez.",
+  "Konuşmalar seansa denk geliyor: 18:00 TR Bowman (Senato ifadesi), 21:15 TR Williams. Trump–Xi ticaret görüşmesi ve yemeği de bugün; saat açıklanmadı, ticaret ateşkesi 10 Ocak'ta bitiyor.",
+  "Gece: Oracle bilançosu sonrası Nasdaq vadelileri yükseldi (kaynağa ve saate göre +%0.3 ile +%0.7; bizim veride 07:35 ET'de 17:00 ET kapanışına göre ≈+%0.5). Nvidia Çin'e bazı çip sevkiyatlarını durdurdu. 10Y ≈%4.84–4.87, dolar endeksi 105.9–106.1. Spot altın 06:00 ET'de ≈3,700 $ (+%0.98). Saxo'ya göre Ocak'ta Fed artışı olasılığı ≈%85.",
+  "DİKKAT, XAU SEVİYELERİ KAYIK: sayfadaki XAU fiyat ve seviyeleri haberlerdeki spottan ≈17–22 $ yüksek görünüyor. Altın ofseti (−3.48 $) 16 Kasım ölçümü; bugün vadeli–spot farkı ≈20–26 $. Seviyeleri MT5'teki fiyatla karşılaştırmadan kullanma. Aralık ve ATR rakamları bundan etkilenmez.",
+  "BEKLENEN RTH ARALIĞI (%80, ön tahmin; gece seansı 09:30 ET'de bitiyor): US100 401–1,078 puan (medyan 638, ATR14 574, vol rejimi aşırı); XAU 37–103 $ (medyan 59, ATR14 70.5, vol yüksek). 0.25 ATR stop: US100 ≈144 puan, 0.01 lotta risk ≈28.7 $, 25 $'a SIĞMIYOR; XAU ≈17.6 $, 0.01 lotta ≈17.7 $ (komisyon dahil), SIĞIYOR."
  ],
  "takvim_bugun": [
   {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "St. Louis Fed Musalem (CNBC röportajı) — daha fazla faiz artışı gerektiğini söyledi",
+   "tr": "15:00",
+   "et": "07:00",
+   "olay": "Fed Yönetim Kurulu Üyesi Bowman konuşması",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Saat TD takviminden; haberlerde saat yok",
-   "kaynak": "TD Economics · Bloomberg (swissinfo)",
-   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+   "not": "Saat FXNX'te; TD kayıtlı açılış konuşması diyor",
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
   },
   {
-   "tr": "00:05",
-   "et": "16:05 (kapanış sonrası)",
-   "olay": "Oracle Q2 FY27 bilançosu: gelir 22.09 mlr $ (bkl. 21.32), düz. HBK 2.04 $ (bkl. 1.89); RPO 638 mlr $ (Ağustos sonu 664)",
-   "beklenti": "Gelir 21.32 mlr $ · HBK 1.89 $",
+   "tr": "16:15",
+   "et": "08:15",
+   "olay": "ADP haftalık istihdam değişimi",
+   "beklenti": "—",
+   "onceki": "9.0K",
+   "onem": "düşük",
+   "not": "Yalnız FXNX saat veriyor",
+   "kaynak": "FXNX · Newsquawk",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "ÜFE (PPI) Kasım, aylık",
+   "beklenti": "−%0.2",
+   "onceki": "+%0.3",
+   "onem": "yüksek",
+   "not": "Newsquawk −%0.1, FXNX ve Saxo −%0.2. Yıllık için yalnız Continuum tahmini var (23 Kas): %5.9, önceki %6.5",
+   "kaynak": "FXNX · Saxo · Newsquawk · Admirals",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "Çekirdek ÜFE Kasım, aylık",
+   "beklenti": "+%0.2",
+   "onceki": "+%0.3",
+   "onem": "yüksek",
+   "not": "Continuum tahmini +%0.3 (23 Kas). Yıllık: tahmin %5.1, önceki %5.0 (yalnız Continuum)",
+   "kaynak": "FXNX · Admirals",
+   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "Empire State imalat endeksi (Aralık)",
+   "beklenti": "10.3",
+   "onceki": "7.8",
+   "onem": "orta",
+   "not": "Önceki baskıdaki takvimlerde beklenti 10.0 idi",
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
+  },
+  {
+   "tr": "18:00",
+   "et": "10:00",
+   "olay": "Bowman, Senato Bankacılık Komitesi ifadesi",
+   "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Saat yaklaşık (haber 16:19 ET). Seans sonrası hisse +%3.2 (StockAnalysis) / ≈+%4 (Yahoo); kaynaklar farklı",
-   "kaynak": "StockAnalysis · Yahoo",
-   "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+   "not": "Saat FXNX ve TD'de aynı; ifade bilgisi TD'den (önceki tarama)",
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
+  },
+  {
+   "tr": "21:15",
+   "et": "13:15",
+   "olay": "New York Fed Başkanı Williams konuşması",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "Saat FXNX ve TD'de aynı",
+   "kaynak": "FXNX",
+   "url": "https://fxnx.com/en/blog/economic-calendar-tuesday-15-december-2026-gbp-unemployment"
   },
   {
    "tr": "—",
-   "et": "gün içi",
-   "olay": "G20 zirvesi (Miami)",
+   "et": "saat yok",
+   "olay": "Trump–Xi ticaret görüşmesi ve özel akşam yemeği; G20 Miami zirvesi kapanıyor",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Trump–Xi ikili akşam yemeği Salı Mar-a-Lago'da (yalnız Yahoo)",
-   "kaynak": "Yahoo · Bloomberg",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   "onem": "yüksek",
+   "not": "Hiçbir kaynak saat vermiyor; başlık riski gün boyu",
+   "kaynak": "Reuters (JPost)",
+   "url": "https://www.jpost.com/international/article-918242"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Sal 15 Ara",
    "etiket": "Veri günü",
-   "olaylar": "15:00 TR Bowman (kayıtlı açılış) · 16:30 TR PPI (bkl. −%0.2 aylık, önceki +%0.3; çekirdek bkl. +%0.2, önceki +%0.3) · 16:30 TR Empire State (bkl. 10.0, önceki 7.8) · 18:00 TR Bowman Senato Bankacılık ifadesi · 21:15 TR Williams konuşması · Trump–Xi yemeği (Mar-a-Lago, saat yok)"
+   "olaylar": "15:00 TR Bowman · 16:15 TR ADP haftalık · 16:30 TR PPI (bkl. −%0.2 aylık, önceki +%0.3; çekirdek bkl. +%0.2, önceki +%0.3) · 16:30 TR Empire State (bkl. 10.3, önceki 7.8) · 18:00 TR Bowman Senato ifadesi · 21:15 TR Williams · Trump–Xi görüşmesi ve yemeği (saat yok)"
   },
   {
    "gun": "Çar 16 Ara",
    "etiket": "Veri günü",
-   "olaylar": "10:00 TR İngiltere TÜFE · 16:30 TR perakende satışlar (bkl. %0.0, önceki +%0.2) · 17:00 TR Bowman · 17:15 TR sanayi üretimi (bkl. +%0.1, önceki −%0.4) · 17:45 TR öncü PMI · 18:00 TR NAHB (bkl. 25)"
+   "olaylar": "10:00 TR İngiltere TÜFE · 16:30 TR perakende satışlar (bkl. %0.0, önceki +%0.2) · 17:00 TR Bowman · 17:15 TR sanayi üretimi (bkl. +%0.1, önceki −%0.4) · 17:45 TR öncü PMI · 18:00 TR NAHB (bkl. 25) · VIX Aralık vadesi"
   },
   {
    "gun": "Per 17 Ara",
@@ -68,59 +123,66 @@
   {
    "gun": "Cum 18 Ara",
    "etiket": "OPEX",
-   "olaylar": "Dörtlü vade · 18:00 TR Michigan güven (kesin) ve enflasyon beklentileri"
+   "olaylar": "Dörtlü vade · 18:00 TR Michigan güven (kesin) ve enflasyon beklentileri · Nasdaq 100 yıllık yeniden dengeleme (kapanışta)"
   }
  ],
- "takvim_notu": "Çekirdek perakende satış: TD 'oto ve benzin hariç' bkl. +%0.4 (önceki +%0.5), investingLive 'oto hariç' bkl. −%0.1 (önceki +%0.6) — farklı seriler. PPI aylık beklentisi önceki baskıda −%0.1 idi; TD ve investingLive −%0.2 veriyor. Bowman/Williams saatleri yalnız TD'de. Lagarde 16:45 TR yalnız investingLive'da. BoJ saati belirsiz.",
+ "takvim_notu": "PPI aylık beklentisi: FXNX ve Saxo −%0.2, Newsquawk −%0.1. Empire State: FXNX 10.3, önceki baskıdaki takvimler 10.0. Çarşamba çekirdek perakende satışta kaynaklar farklı seri kullanıyor (oto hariç / oto ve benzin hariç). BoE artışı: Saxo ≈%70 olasılık, Newsquawk tam fiyatlanmadığını yazıyor. Hazine ihaleleri ve BoJ saati bulunamadı. Çarşamba–Cuma satırları ağırlıkla 10–11 Ara takvimlerinden.",
  "basliklar": [
   {
-   "baslik": "Teknoloji satışı sürdü, Nasdaq 100 %1.4 düştü",
-   "ozet": "Yapay zekâ finansmanı kaygısı ve Fed'in sıkılaştırmaya devam edeceği beklentisiyle endeksler günün dibine yakın kapandı; sabah vadelilerdeki toparlanma tutmadı.",
-   "etki": "US100",
-   "kaynak": "Bloomberg (swissinfo) · Bloomingbit",
-   "url": "https://www.swissinfo.ch/eng/stocks-end-day-lower-with-oracle-report-in-focus:-markets-wrap/92535621"
-  },
-  {
-   "baslik": "Oracle beklentiyi aştı, backlog geriledi",
-   "ozet": "Gelir ve kâr tahminlerin üzerinde, bulut altyapı geliri %146 büyüdü; ancak RPO çeyrek bazında düştü ve nakit yakımı beklenenden büyük. Hisse seans sonrası %3–4 yukarıda.",
-   "etki": "US100",
-   "kaynak": "StockAnalysis · Yahoo",
-   "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
-  },
-  {
-   "baslik": "Musalem: daha fazla artış gerekli",
-   "ozet": "St. Louis Fed Başkanı CNBC'de faizlerin hâlâ düşük olduğunu, enflasyonu hedefe indirmek için ek artışların gerekeceğini söyledi.",
+   "baslik": "Trump–Xi görüşmesi bugün, ticaret ateşkesi 10 Ocak'ta bitiyor",
+   "ozet": "Gündemde ateşkesin uzatılması, tarifeler ve kritik mineraller var; Beyaz Saray ekibi büyük bir sonuç beklentisini düşük tutuyor.",
    "etki": "İkisi",
-   "kaynak": "Bloomberg (swissinfo) · Yahoo",
-   "url": "https://www.swissinfo.ch/eng/stocks-end-day-lower-with-oracle-report-in-focus:-markets-wrap/92535621"
+   "kaynak": "Reuters (JPost · Business Recorder)",
+   "url": "https://www.brecorder.com/news/40453725/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry"
   },
   {
-   "baslik": "Altın %1.9 düştü",
-   "ozet": "Güçlü dolar ve şahin Fed beklentileriyle spot altın 3,660 $ civarına geriledi; tahvil getirileri ise düştü.",
-   "etki": "XAU",
-   "kaynak": "Bloomberg (swissinfo)",
-   "url": "https://www.swissinfo.ch/eng/stocks-end-day-lower-with-oracle-report-in-focus:-markets-wrap/92535621"
-  },
-  {
-   "baslik": "Trump Xi'yi Salı Mar-a-Lago'da ağırlıyor",
-   "ozet": "G20 Miami zirvesi sürerken iki lider Salı akşam yemeğinde görüşecek; tarife/ticaret başlıkları seans içinde fiyatı oynatabilir.",
-   "etki": "İkisi",
-   "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-  },
-  {
-   "baslik": "Nvidia'nın Çin'e donanım yönlendirmesi incelemede",
-   "ozet": "Ticaret Bakanı Lutnick Perşembe Kongre'de ifade verecek; konu çip hisseleri için başlık riski.",
+   "baslik": "Nvidia Çin'e bazı çip sevkiyatlarını durdurdu",
+   "ozet": "L20 ve RTX Pro 5000/6000D sevkiyatı askıya alındı (Reuters aktarımı). Hisse Pazartesi %3.1 düşüp Mayıs 2025'ten beri en düşük seviyeye indi.",
    "etki": "US100",
-   "kaynak": "Yahoo",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   "kaynak": "Newsquawk · Saxo",
+   "url": "https://stocknow.ai/en/breaking-news/f5bzqychqpduefhv3uff16eo/newsquawk-daily-us-opening-news-15th-december-2026"
   },
   {
-   "baslik": "Orta Doğu saldırıları petrolü destekledi",
-   "ozet": "Yeni saldırı haberleriyle petrol Cuma'daki ağustostan beri en düşük seviyesinden hafif toparlandı.",
+   "baslik": "Oracle bilançosu vadelileri destekledi",
+   "ozet": "Gelir yıllık %38, bulut altyapısı %146 büyüdü; serbest nakit akışı −24.4 mlr $. Seans öncesi hisse kaynağa göre +%1.8 ile +%3 arasında.",
+   "etki": "US100",
+   "kaynak": "INDmoney · TradingKey",
+   "url": "https://www.indmoney.com/blog/us-stocks/us-stock-market-today-december-15-2026"
+  },
+  {
+   "baslik": "Anthropic'in halka arz sonrası ilk satış kısıtı bugün bitiyor",
+   "ozet": "Yaklaşık 303 milyon kısıtlı pay serbest kalmaya başlıyor; hisse seans öncesi yataya yakın.",
+   "etki": "US100",
+   "kaynak": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey"
+  },
+  {
+   "baslik": "Fed: Musalem birkaç artış daha gerektiğini söyledi",
+   "ozet": "Geçen hafta faiz %4.00–4.25'e çıkmıştı. Bugün Bowman ve Williams konuşuyor.",
+   "etki": "İkisi",
+   "kaynak": "Saxo · Newsquawk",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---risk-sentiment-brightens-on-oracle-earnings---15-december-2026-15122026"
+  },
+  {
+   "baslik": "Hormuz'da iki tanker vuruldu",
+   "ozet": "Trump İran'a karşı yeni askerî adım ihtimalini gündeme getirdi. Nedeni tartışmalı: UKMTO mermi/roket, Devrim Muhafızları deniz mayını diyor.",
+   "etki": "İkisi",
+   "kaynak": "Saxo · Newsquawk",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---risk-sentiment-brightens-on-oracle-earnings---15-december-2026-15122026"
+  },
+  {
+   "baslik": "Petrol arz fazlası beklentisiyle düşük kaldı",
+   "ozet": "Brent 83.4–85.2 $ aralığında ve dört ayın dibine yakın; Orta Doğu haberleri kalıcı yükseliş getirmedi.",
    "etki": "Bağlam",
-   "kaynak": "Yahoo · Bloomberg",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   "kaynak": "Newsquawk · Saxo",
+   "url": "https://stocknow.ai/en/breaking-news/f5bzqychqpduefhv3uff16eo/newsquawk-daily-us-opening-news-15th-december-2026"
+  },
+  {
+   "baslik": "Altın Pazartesi düşüşünün bir kısmını geri aldı",
+   "ozet": "Spot 06:00 ET'de ≈3,700 $ (+%0.98); gece dibi 3,652 $. Piyasa PPI'yı bekliyor.",
+   "etki": "XAU",
+   "kaynak": "Yahoo/USA Today · Newsquawk",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-15-110831365.html"
   }
  ],
  "pozisyon": [
@@ -128,7 +190,7 @@
    "ad": "COT · Nasdaq 100 vadeli, spekülatif net",
    "deger": "+45,216 kontrat",
    "degisim": "haftalık −1,336",
-   "tarih": "3 Kas",
+   "tarih": "3 Kas (eski)",
    "kaynak": "TitanFX (CFTC)",
    "url": "https://research.titanfx.com/cftc/cot-nasdaq"
   },
@@ -136,34 +198,50 @@
    "ad": "COT · Altın, spekülatif net",
    "deger": "≈+190 bin kontrat",
    "degisim": "haftalık ≈+11 bin",
-   "tarih": "10 Kas",
+   "tarih": "10 Kas (eski)",
    "kaynak": "XTB · GoldSeek (CFTC)",
    "url": "https://goldseek.com/article/cot-gold-silver-usdx-report-november-16-2026"
   },
   {
    "ad": "CNN Fear & Greed",
-   "deger": "39 (Korku)",
-   "degisim": "bir hafta önce 24 (Aşırı korku)",
-   "tarih": "13 Kas",
-   "kaynak": "Finhacker",
-   "url": "https://www.finhacker.cz/en/fear-and-greed-index-historical-data-and-chart/"
-  },
-  {
-   "ad": "AAII anketi",
-   "deger": "%31 boğa / %51 ayı",
-   "degisim": "—",
-   "tarih": "13 Kas itibarıyla",
-   "kaynak": "World Monitor",
+   "deger": "25",
+   "degisim": "11 Ara: 24 (Aşırı korku)",
+   "tarih": "14 Ara",
+   "kaynak": "World Monitor · Benzinga",
    "url": "https://www.worldmonitor.app/tools/fear-and-greed-index/"
   },
   {
+   "ad": "AAII anketi",
+   "deger": "%41.5 boğa / %35.8 ayı",
+   "degisim": "önceki hafta %42.7 / %34.7",
+   "tarih": "9 Ara haftası",
+   "kaynak": "AAII",
+   "url": "https://www.aaii.com/sentimentsurvey"
+  },
+  {
+   "ad": "Opsiyonların ima ettiği haftalık hareket, S&P 500",
+   "deger": "±%2.46 (≈174 puan)",
+   "degisim": "önceki hafta ±%2.17",
+   "tarih": "11 Ara kapanışı, 18 Ara vadesi",
+   "kaynak": "Saxo",
+   "url": "https://www.home.saxo/content/articles/options/correlation-cools-and-the-curve-resets---options-brief---14-december-2026-14122026"
+  },
+  {
+   "ad": "Opsiyonların ima ettiği haftalık hareket, NQ vadeli",
+   "deger": "±935 puan (≈±%3.55)",
+   "degisim": "—",
+   "tarih": "13 Ara",
+   "kaynak": "Doublewide Capital (tek kaynak)",
+   "url": "https://doublewidecapital.substack.com/p/nq-weekly-outlook-failed-27000-breakout"
+  },
+  {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak FOMC'de 25 bp artış olasılığı ≈%75 (Waller'ın aktarımı)",
-   "degisim": "Toplantı öncesi ≈%70; 10–11 Ara kaynaklarında %76–80",
-   "tarih": "11 Ara",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+   "deger": "Ocak toplantısında artış olasılığı ≈%85",
+   "degisim": "11 Ara aktarımı ≈%75 (farklı kaynak)",
+   "tarih": "15 Ara",
+   "kaynak": "Saxo",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---risk-sentiment-brightens-on-oracle-earnings---15-december-2026-15122026"
   }
  ],
- "pozisyon_notu": "COT, Fear & Greed ve AAII önceki baskılardan taşındı (tarihleri satırda; güncel değil). Fed fiyatlaması 11 Ara aktarımı. Bu taramada yeni pozisyon verisi aranmadı/bulunamadı."
+ "pozisyon_notu": "COT satırları Kasım başından taşındı, güncel değil: daha yeni rapor okunamadı. Fear & Greed 14 Ara değeri CNN'den değil, aktaran siteden. S&P haftalık hareketi Saxo'nun 15 Ara notunda ≈%2.2."
 }
