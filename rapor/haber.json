@@ -1,6 +1,6 @@
 {
- "baski": "NY öncesi baskı",
- "derleme_notu": "NY öncesi tarama 16 Ara 2026 ~15:46–15:56 TR (07:46–07:56 ET); perakende satış verisinden ÖNCE derlendi, sonuç içermez. Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: workflow 12:47 UTC'de tazelendi (son M5 barı 07:35 ET). Sağlama: US100 26,087.9 = NQ 26,374.0 + ofset −286.15 ✓; NDX 15 Ara kapanışı 25,728.5'e göre +%1.4 ✓; ATR14 564.2, NDX son 14 gün ortalaması 560.0 (+%0.7) ✓. Temizlenen bar NQ 2, GC 2. Yahoo günlük dosyasında NDX ve Nvidia'nın 15 Ara kapanışı boş; piyasa panosunda bazı satırlar (Nasdaq 100, S&P, Nvidia vb.) 14 Ara tarihlidir, satır tarihine bak. Okunamayan: CNBC, Investrade, Company Chronicle, AAII, Trading Economics takvimi.",
+ "baski": "Gün sonu baskısı",
+ "derleme_notu": "Gün sonu taraması 17 Ara 2026 ~00:40–01:00 TR (16 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri: 21:01 UTC çekiminde NQ/GC'nin 15:55 ET barı eksikti, bu yüzden workflow elle tetiklendi ve 21:49 UTC'de tazelendi (son M5 barı 16:35 ET). Karne NY baskısının ön tahmin bandına göre yapıldı; sayfadaki 'kesin' bant gece aralığı tamamlandıktan sonra hesaplanan banttır ve bugüne aittir, yarının bandı yarınki baskılarda. Nasdaq 100, S&P, Nvidia, SMH, 10Y, DXY ve VIX repodaki Yahoo günlük verisinden; Dow ve bileşik endeks Investrade ve Bloomingbit'te aynı, Invezz'de biraz farklı (erken değer olabilir). Petrol uzlaşmaları Reuters; panodaki Brent/WTI kapanış sonrası anlıktır. Okunamayan: CNBC, MarketAlleys, The Hill, ZeroHedge, Fed takvimi, CNN Fear & Greed. Sağlama: US100 26,280.0 = NQ 26,562.75 + ofset −282.74 ✓; NDX kapanışına göre +%0.1 ✓; ATR14 564.2, NDX son 14 gün ortalaması 521.6 (+%8.2, ±%10 sınırı içinde) ✓. Temizlenen bar NQ 2, GC 2.",
  "bugun_bayraklar": {
   "ev_major": 1,
   "ev_fomc": 0,
@@ -8,221 +8,221 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "BUGÜN VERİ GÜNÜ: 16:30 TR perakende satışlar (bkl. %0.0, önceki +%0.2; oto hariç bkl. −%0.1). Ardından 17:00 Bowman, 17:15 sanayi üretimi, 17:45 öncü PMI, 18:00 NAHB ve stoklar, 18:30 EIA ham petrol stokları. NY açılışı 17:30 TR.",
-  "GECE US100: 25,525–26,103 (577 puan, 1.02 ATR; tipik gecenin üstünde). Dip 20:40 ET'de görüldü, sonra yön değişti; 07:35 ET'de 26,088, önceki RTH kapanışının yaklaşık 373 puan üstünde. Xinhua, Trump'ın Çin'e daha fazla çip satmaya istekli olduğunu söylediğini aktardı (okunan haber 00:34 ET damgalı, toparlanmanın çoğu öncesindeydi); Beyaz Saray teyidi görülmedi.",
-  "GECE XAU: 3,663–3,724 (60 $, 0.87 ATR). 07:35 ET'de 3,677, önceki RTH kapanışına göre −43.5 $ (−%1.2); dolar endeksi 106.3'e çıktı. Ocak'ta Fed artışı için aktarılan olasılık yaklaşık %80–83.",
-  "TRUMP–Xİ: yemekten ateşkes uzatması veya yeni ticaret anlaşması çıkmadı; ateşkes 10 Ocak'ta bitiyor.",
-  "DİKKAT, XAU SEVİYELERİ KAYIK OLABİLİR: altın ofseti 30 günlük (16 Kasım). 06:00 ET'deki bir spot kotasyonu 3,651 $ iken sayfanın tahmini aynı saatlerde yaklaşık 3,666 $ idi. Seviyeleri MT5 ile karşılaştırmadan kullanma; aralık ve ATR etkilenmez.",
-  "BEKLENEN RTH ARALIĞI (%80), ÖN TAHMİN: US100 398–1,069 puan (medyan 633), XAU 37–102 $ (medyan 59). Bu bant tipik gece aralığı varsayar; gece açılışa kadar sürdüğü için kesinleşmedi. Aynı model 07:35 ET'ye kadarki gece aralığıyla US100 için yaklaşık 429–1,151, XAU için 35–96 verir. 0.25 ATR stop, 0.01 lot: US100 141 puan = 28.2 $ → 25 $ riske SIĞMAZ; XAU 17.4 $ = komisyonla 17.5 $ → SIĞAR."
+  "KAPANIŞ (Çar 16 Ara): Nasdaq 100 +%2.04 (26,252.7), S&P 500 +%1.17 (6,974), Dow +%0.42, Nasdaq bileşik +%1.48. Nvidia +%3.4 (123.28 $), SMH +%5.5. 10Y %4.89 (+5–6 bp), dolar endeksi 106.6 (+%0.8), VIX 23.8. Brent 86.18 $ uzlaşma (+%3.6).",
+  "VERİ SONUCU: perakende satışlar %0.0 (bkl. %0.0, önceki +%0.3'e revize), kontrol grubu +%0.7 (bkl. +%0.4). Sanayi üretimi −%0.1 (bkl. +%0.1). Öncü PMI zayıf: bileşik 51.3 (önceki 53.7), hizmet 51.7 (bkl. 54.5). NAHB 24 (bkl. 25).",
+  "KARNE US100: gerçekleşen RTH aralığı 584 puan (26,360–25,776) → NY baskısının %80 bandı 398–1,069 İÇİNDE, %50 bandı 493–826 İÇİNDE (medyan 633'ün altında). Gece high (26,138) 13:45 ET, önceki gün high (26,292) 13:50 ET barında kırıldı; gece low (25,526) ve önceki gün low (25,713) kırılmadı.",
+  "KARNE XAU: gerçekleşen RTH aralığı 46.5 $ (3,675.7–3,629.2) → %80 bandı 37–102 İÇİNDE, %50 bandı 46–78 İÇİNDE ama alt sınırda (45.9). Gece low (3,641) 10:35 ET barında kırıldı; RTH zaten önceki gün low'un (3,670) altında açıldı. Gece high (3,724) ve önceki gün high (3,745) kırılmadı.",
+  "YARIN (Per 17 Ara) OLAY RİSKİ: 15:00 TR BoE, 16:15 TR ECB (mevduat faizi bkl. %2.75), 16:30 TR işsizlik başvuruları + Philly Fed + konut başlangıçları, 16:45 TR Lagarde, 17:00 TR Lutnick Senato ifadesi (Nvidia/ihracat). Kapanış sonrası Micron ve Nike. Gece BoJ; saati bulunamadı.",
+  "DİKKAT, XAU SEVİYELERİ KAYIK OLABİLİR: altın ofseti 16 Kasım ölçümü (30 gün). Sayfanın tahmini yaklaşık 3,675 $ iken okunan spot kotasyonlar 3,658–3,661 $ (saatleri belirsiz). Seviyeleri MT5 ile karşılaştırmadan kullanma; aralık ve ATR etkilenmez."
  ],
  "takvim_bugun": [
   {
-   "tr": "10:00",
-   "et": "02:00",
-   "olay": "İngiltere TÜFE (Kasım), yıllık — AÇIKLANDI: %3.6",
-   "beklenti": "%3.7",
-   "onceki": "%3.6",
+   "tr": "15:00",
+   "et": "07:00",
+   "olay": "[17 Ara] İngiltere Merkez Bankası (BoE) faiz kararı",
+   "beklenti": "%4.25",
+   "onceki": "%4.00",
+   "onem": "yüksek",
+   "not": "Kaynaklar çelişiyor: piyasa fiyatlaması ≈%80–90 artış, ekonomist anketi 30 sabit / 26 artış",
+   "kaynak": "Tiomarkets · political.org · INVESTING MUSE",
+   "url": "https://political.org/2026/12/13/ecb-bank-of-england-and-bank-of-japan-set-to-decide-on-rate-hikes-this-week-as-nvidia-slump-and-lutnick-hearing-test-markets/"
+  },
+  {
+   "tr": "16:15",
+   "et": "08:15",
+   "olay": "[17 Ara] ECB faiz kararı (mevduat faizi)",
+   "beklenti": "%2.75",
+   "onceki": "%2.50",
+   "onem": "yüksek",
+   "not": "Ana refinansman faizi bkl. %2.90, önceki %2.65. Yeni projeksiyonlar da yayımlanıyor. political.org saati 13:15 CET yazıyor; diğer iki kaynak 14:15 CET",
+   "kaynak": "Tiomarkets",
+   "url": "https://tiomarkets.com/article/ecb-rate-decision-december-2026-preview"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "[17 Ara] Haftalık işsizlik başvuruları (12 Ara haftası)",
+   "beklenti": "190K",
+   "onceki": "193K",
+   "onem": "yüksek",
+   "not": "HeyGoTrade beklentiyi 195K veriyor",
+   "kaynak": "Kaohoon · HeyGoTrade",
+   "url": "https://kaohooninternational.com/economics/596418"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "[17 Ara] Philadelphia Fed imalat endeksi (Aralık)",
+   "beklenti": "11.8",
+   "onceki": "6.3",
+   "onem": "yüksek",
+   "not": "Beklenti tek kaynaktan",
+   "kaynak": "Kaohoon · HeyGoTrade",
+   "url": "https://kaohooninternational.com/economics/596418"
+  },
+  {
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "[17 Ara] Konut başlangıçları (Kasım)",
+   "beklenti": "1.255M",
+   "onceki": "1.309M",
    "onem": "orta",
-   "kaynak": "ONS · Saxo",
-   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
-   "not": "Çekirdek %2.8, hizmet %3.7 (ikisi de değişmedi). Beklenti Saxo; Deutsche ≈%3.55 aktarmıştı"
+   "not": "İnşaat izinleri bkl. 1.310M, önceki 1.297M. Beklentiler tek kaynaktan",
+   "kaynak": "Kaohoon · Xoomar",
+   "url": "https://kaohooninternational.com/economics/596418"
   },
   {
    "tr": "16:30",
    "et": "08:30",
-   "olay": "Perakende satışlar (Kasım), aylık",
-   "beklenti": "%0.0",
-   "onceki": "+%0.2",
-   "onem": "yüksek",
-   "not": "Goldman −%0.2, Deutsche %0.0; Invezz de değişim beklenmediğini yazıyor",
-   "kaynak": "ZeroHedge · FinanceCalendar",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
+   "olay": "[17 Ara] İthalat / ihracat fiyatları (Kasım)",
+   "beklenti": "—",
+   "onceki": "+%1.1",
+   "onem": "düşük",
+   "not": "Kaynak önceki değerin hangi seriye ait olduğunu ayırmıyor",
+   "kaynak": "Xoomar",
+   "url": "https://xoomar.com/markets/calendar"
   },
   {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Perakende satışlar, oto hariç",
-   "beklenti": "−%0.1",
-   "onceki": "+%0.6",
-   "onem": "yüksek",
-   "not": "Oto ve benzin hariç: bkl. +%0.4, önceki +%0.5",
-   "kaynak": "ZeroHedge",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Perakende satışlar, kontrol grubu",
-   "beklenti": "+%0.4",
-   "onceki": "+%0.6",
-   "onem": "yüksek",
-   "not": "Goldman +%0.2, Deutsche +%0.5",
-   "kaynak": "ZeroHedge",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
+   "tr": "16:45",
+   "et": "08:45",
+   "olay": "[17 Ara] ECB basın toplantısı, Lagarde",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "",
+   "kaynak": "Tiomarkets",
+   "url": "https://tiomarkets.com/article/ecb-rate-decision-december-2026-preview"
   },
   {
    "tr": "17:00",
    "et": "09:00",
-   "olay": "Bowman konuşması: para politikası ve denetim (Yale CEO Summit)",
+   "olay": "[17 Ara] Lutnick, Senato Bankacılık Komitesi: ihracat kontrolleri (Nvidia)",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Saat Fed takviminden",
-   "kaynak": "Fed takvimi",
-   "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
-  },
-  {
-   "tr": "17:15",
-   "et": "09:15",
-   "olay": "Sanayi üretimi (Kasım), aylık",
-   "beklenti": "+%0.1",
-   "onceki": "−%0.4",
-   "onem": "orta",
-   "not": "İmalat bkl. +%0.1, önceki +%0.3; kapasite kullanımı bkl. %76.8, önceki %76.8",
-   "kaynak": "ZeroHedge · Xoomar",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
-  },
-  {
-   "tr": "17:45",
-   "et": "09:45",
-   "olay": "S&P Global öncü imalat PMI (Aralık)",
-   "beklenti": "54.0",
-   "onceki": "53.8",
-   "onem": "orta",
-   "not": "Deutsche 54.8",
-   "kaynak": "ZeroHedge",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
-  },
-  {
-   "tr": "17:45",
-   "et": "09:45",
-   "olay": "S&P Global öncü hizmet PMI (Aralık)",
-   "beklenti": "54.5",
-   "onceki": "53.8",
-   "onem": "orta",
-   "not": "Deutsche 56.2",
-   "kaynak": "ZeroHedge",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "NAHB konut piyasası endeksi (Aralık)",
-   "beklenti": "25",
-   "onceki": "25",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "ZeroHedge",
-   "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore"
-  },
-  {
-   "tr": "18:00",
-   "et": "10:00",
-   "olay": "İşletme stokları (Ekim), aylık",
-   "beklenti": "—",
-   "onceki": "+%0.5",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "Xoomar · Kagels",
-   "url": "https://xoomar.com/markets/calendar"
-  },
-  {
-   "tr": "18:30",
-   "et": "10:30",
-   "olay": "EIA haftalık ham petrol stokları",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "düşük",
-   "kaynak": "ATFX · TipRanks",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight",
-   "not": "API verisi: −1.43 mn varil"
+   "onem": "yüksek",
+   "not": "Biçimi kaynaklara göre çelişkili (açık oturum / yeminli görüşme); saat değişebilir",
+   "kaynak": "Admiral Markets",
+   "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/lutnick-senate-testimony-preview-17-december-2026"
   },
   {
    "tr": "—",
-   "et": "açılış öncesi / kapanış sonrası",
-   "olay": "Bilanço: Jabil (önce), Lennar (sonra)",
+   "et": "saat bulunamadı",
+   "olay": "[17 Ara] Bekleyen konut satışları (Kasım), aylık",
+   "beklenti": "+%1.0",
+   "onceki": "−%4.7",
+   "onem": "düşük",
+   "not": "Tek kaynak",
+   "kaynak": "Kaohoon",
+   "url": "https://kaohooninternational.com/economics/596418"
+  },
+  {
+   "tr": "—",
+   "et": "açılış öncesi",
+   "olay": "[17 Ara] Bilanço: Accenture, General Mills, Cintas, FactSet",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "kaynak": "Invezz",
-   "url": "https://invezz.com/news/2026/12/16/nasdaq-futures-surge-250-points-5-things-to-know-before-wall-street-opens/",
-   "not": "HBK bkl.: Jabil 3.95 $, Lennar 1.44 $"
+   "not": "",
+   "kaynak": "HeyGoTrade",
+   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+  },
+  {
+   "tr": "—",
+   "et": "kapanış sonrası",
+   "olay": "[17 Ara] Bilanço: Micron, Nike",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "yüksek",
+   "not": "Micron bkl. HBK ≈38.3 $, gelir ≈62 mlr $ (gelir Yahoo ile uyumlu, HBK tek kaynak)",
+   "kaynak": "INVESTING MUSE · HeyGoTrade",
+   "url": "https://bkobog.substack.com/p/investing-muse-weekly-preview-monday"
+  },
+  {
+   "tr": "—",
+   "et": "gece, saat bulunamadı",
+   "olay": "[18 Ara Japonya] BoJ faiz kararı",
+   "beklenti": "%1.50",
+   "onceki": "%1.25",
+   "onem": "orta",
+   "not": "",
+   "kaynak": "political.org · Kaohoon",
+   "url": "https://political.org/2026/12/13/ecb-bank-of-england-and-bank-of-japan-set-to-decide-on-rate-hikes-this-week-as-nvidia-slump-and-lutnick-hearing-test-markets/"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Çar 16 Ara",
    "etiket": "Veri günü",
-   "olaylar": "16:30 TR perakende satışlar (bkl. %0.0, önceki +%0.2) · 17:00 TR Bowman · 17:15 TR sanayi üretimi (bkl. +%0.1, önceki −%0.4) · 17:45 TR öncü PMI (imalat bkl. 54.0, hizmet bkl. 54.5) · 18:00 TR NAHB (bkl. 25), işletme stokları · 18:30 TR EIA petrol · VIX Aralık vadesi"
+   "olaylar": "TAMAMLANDI: perakende satışlar %0.0 · kontrol grubu +%0.7 · sanayi üretimi −%0.1 · öncü bileşik PMI 51.3 · NAHB 24 · EIA ham petrol −2.1 mn varil · Lennar kapanış sonrası açıkladı"
   },
   {
    "gun": "Per 17 Ara",
    "etiket": "Olay riski",
-   "olaylar": "15:00 TR BoE (bkl. %4.25, önceki %4.00) · 16:15 TR ECB (artış bekleniyor), 16:45 TR Lagarde · 16:30 TR işsizlik başvuruları (önceki 193K), konut başlangıçları (önceki 1,309K), ithalat fiyatları, Philly Fed · 17:00 TR Lutnick Senato ifadesi (Nvidia) · Micron, Nike bilançoları · gece BoJ (bkl. %1.50)"
+   "olaylar": "15:00 TR BoE (bkl. %4.25, önceki %4.00) · 16:15 TR ECB (mevduat bkl. %2.75, önceki %2.50), 16:45 TR Lagarde · 16:30 TR işsizlik başvuruları (bkl. 190–195K, önceki 193K), Philly Fed (bkl. 11.8), konut başlangıçları · 17:00 TR Lutnick Senato · Micron, Nike (kapanış sonrası) · gece BoJ (bkl. %1.50)"
   },
   {
    "gun": "Cum 18 Ara",
    "etiket": "OPEX",
-   "olaylar": "Dörtlü vade · 18:00 TR Michigan güven (kesin) ve enflasyon beklentileri · Nasdaq 100 yıllık yeniden dengeleme (kapanışta)"
+   "olaylar": "Dörtlü vade · 18:00 TR Michigan güven, kesin (bkl. 55.7, önceki 51.5; tek kaynak) · ABD cari denge (3Ç) · Nasdaq 100 yıllık yeniden dengeleme (kapanışta)"
   }
  ],
- "takvim_notu": "Bugünkü beklentiler ağırlıkla tek kaynaktan (ZeroHedge; Goldman ve Deutsche tabloları). Perşembe ECB: önceki baskılarda %2.65→%2.90 yazıyordu, Saxo %2.75'e artıştan söz ediyor; farklı faiz kalemleri olabilir, doğrulanamadı. Philly Fed, Lutnick saati ve Cuma satırı önceki baskılardan taşındı. BoJ saati bulunamadı.",
+ "takvim_notu": "Üstteki liste yarının (17 Ara) takvimidir. Fed takvim sayfası bu taramada açılamadı; 17–18 Aralık Fed konuşmaları doğrulanamadı. ECB'de önceki baskılardaki %2.65→%2.90 ana refinansman, %2.50→%2.75 mevduat faizidir; çelişki değildi. 3Ç GDP (üçüncü tahmin) ve PCE 23 Aralık 16:30 TR. Nasdaq 100 yeniden dengeleme bilgisi önceki baskıdan taşındı.",
  "basliklar": [
   {
-   "baslik": "Xinhua: Trump, Çin'e daha fazla çip satmaya istekli",
-   "ozet": "Çin tarafının aktarımına göre iki lider yarı iletkende iş birliğinde anlaştı; çip türü veya somut anlaşma verilmedi. Beyaz Saray sabah itibarıyla teyit etmemişti.",
+   "baslik": "Çip hisseleri sert toparlandı; Apple–Micron anlaşması",
+   "ozet": "Apple, ABD'de üretilecek bellek için yaklaşık 8.5 milyar dolarlık anlaşma duyurdu; Micron yaklaşık %7 yükseldi. Yarı iletken endeksi SOX için kaynaklar %6 ile %7 arası veriyor.",
    "etki": "US100",
-   "kaynak": "Investing.com (Yahoo) · HNGN",
-   "url": "https://www.yahoo.com/news/politics/articles/trump-says-u-willing-export-053456679.html"
+   "kaynak": "Invezz · Investrade",
+   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
   },
   {
-   "baslik": "Trump–Xi yemeğinden ateşkes uzatması çıkmadı",
-   "ozet": "İki hükümet de uzatma ya da yeni ticaret/yapay zekâ anlaşması duyurmadı. Ateşkes 10 Ocak'ta doluyor; Greer uzatma için hâlâ zaman olduğunu söyledi.",
+   "baslik": "Bessent: Çin'e H200'e kadar çip satılacak",
+   "ozet": "Investrade'in aktarımına göre Bessent, H200 ve altındaki çiplerin satılacağını, daha ileri çiplerin kısıtlı kalacağını söyledi. İkinci bir kaynakta doğrulanamadı.",
+   "etki": "US100",
+   "kaynak": "Investrade",
+   "url": "https://investrade.com/market-review-december-16-2026/"
+  },
+  {
+   "baslik": "Trump, Huang iddialarını Xi ile konuştuğunu söyledi",
+   "ozet": "Trump, Nvidia CEO'su etrafındaki tartışmanın ABD ekonomisine zarar verdiğini savundu. Açıklama Salı günü Florida'daki G20 sonrası basın toplantısında yapıldı.",
+   "etki": "US100",
+   "kaynak": "Reuters (Business Recorder)",
+   "url": "https://www.brecorder.com/news/40453878/trump-says-he-spoke-to-chinas-xi-about-nvidias-huang"
+  },
+  {
+   "baslik": "Tanker saldırıları petrolü yükseltti",
+   "ozet": "İran Devrim Muhafızları Hürmüz'de dört tankerin yandığını bildirdi (Reuters doğrulayamadı); Irak'ın Basra limanı yakınında da tankerler vuruldu. ABD ham petrol stokları beklenmedik şekilde 2.1 mn varil düştü; Brent 86.18 $, WTI 78.34 $.",
    "etki": "İkisi",
-   "kaynak": "US News America",
-   "url": "https://usnewsamerica.com/trump-dines-privately-with-xi-in-doral-as-g20-closes-with-no-tariff-truce-extension-or-ai-agreement-announced/"
+   "kaynak": "Reuters (AOL)",
+   "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
   },
   {
-   "baslik": "Çip ve bellek hisseleri açılış öncesi artıda",
-   "ozet": "Nvidia yaklaşık +%1, Micron +%3.5, TSMC +%2.2, Broadcom +%1.6; Nasdaq 100 vadelileri +%1.2 (anlık, saat belirtilmemiş).",
-   "etki": "US100",
-   "kaynak": "HK MoneyClub",
-   "url": "https://www.hkmoneyclub.com/en/2026/12/16/chip-and-memory-stocks-broadly-rebound-ahead-of-november-retail-sales-data/"
-  },
-  {
-   "baslik": "Nvidia dün 52 haftanın dibinde kapandı",
-   "ozet": "Hisse 119.22 $ (−%3.6). Saxo, Reuters'a dayanarak şirketin Çinli müşterilere bazı yapay zekâ çiplerinin sevkiyatını durdurduğunu bildirdiğini aktarıyor.",
-   "etki": "US100",
-   "kaynak": "Saxo Morning Brew",
-   "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
-  },
-  {
-   "baslik": "S&P 500 Nisan'dan beri en düşük kapanışta, kredi farkı açılıyor",
-   "ozet": "S&P 6,893 (−%1.3), Dow 2026 kazancını sildi. ABD yüksek getirili tahvil farkı 382 bp ile döngünün en yükseğinde.",
-   "etki": "US100",
-   "kaynak": "Saxo",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
-  },
-  {
-   "baslik": "Fed: Ocak artışı fiyatlaması %80 civarında",
-   "ozet": "Williams'ın ek sıkılaştırma mesajı sonrası Saxo yaklaşık %80, ATFX %83 aktarıyor. Bugün 17:00 TR'de Bowman konuşuyor.",
+   "baslik": "Bowman: enflasyon beklediğimden daha kalıcı",
+   "ozet": "Gelen verilere göre faiz patikasını ayarlamaya hazır olduğunu, enerji fiyatlarındaki düşüşün sürüp sürmeyeceğini izleyeceğini söyledi.",
    "etki": "İkisi",
-   "kaynak": "Saxo · ATFX",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+   "kaynak": "Investrade",
+   "url": "https://investrade.com/market-review-december-16-2026/"
   },
   {
-   "baslik": "İran: ABD savaş gemilerine ateş emri",
-   "ozet": "Güvenlik yetkilisi Rezaei, yaklaşan ABD gemilerinin vurulması için emir verildiğini söyledi; Salı itibarıyla bir saldırı bildirilmedi. Trump, gerekirse Pickaxe Dağı'nı vuracağını belirtti.",
+   "baslik": "Öncü PMI Mart'tan beri en zayıf",
+   "ozet": "Bileşik endeks 53.7'den 51.3'e indi. FedWatch'a göre Ocak'ta artış olasılığı 12:47 ET'de %82.7 idi.",
    "etki": "İkisi",
-   "kaynak": "investingLive · Gulf News",
-   "url": "https://investinglive.com/commodities/oil-hits-four-month-low-even-as-iran-orders-forces-to-target-us-warships/"
+   "kaynak": "CTOL",
+   "url": "https://www.ctol.digital/news/us-economy-december-2026-composite-pmi-51-3-growth-inflation-fed/"
   },
   {
-   "baslik": "Brent Salı günü dört ayın en düşük kapanışını yaptı",
-   "ozet": "Uzlaşma 83.17 $ (−%1.9). Gün sonu baskısındaki 81.8 $ (−%3.5) kapanış sonrası anlık değerdi. Yahoo'da bugün 83.2 $ civarı.",
+   "baslik": "Dolar 21 ayın zirvesinde, altın geriledi",
+   "ozet": "Beklentiyi aşan kontrol grubu satışları sonrası dolar güçlendi. Altının Şubat vadelisi 3,638.8 $ uzlaştı (−%2.7).",
+   "etki": "XAU",
+   "kaynak": "Trading Economics · Investrade",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "baslik": "Lennar kârı sert düştü",
+   "ozet": "Kapanış sonrası 4. çeyrek HBK 0.06 $ (düzeltilmiş 0.79 $), geçen yıl 1.93 $ idi; yeni siparişler %20 azaldı.",
    "etki": "Bağlam",
-   "kaynak": "investingLive",
-   "url": "https://investinglive.com/commodities/oil-hits-four-month-low-even-as-iran-orders-forces-to-target-us-warships/"
+   "kaynak": "MLQ · PR Newswire",
+   "url": "https://mlq.ai/news/lennars-q4-profit-falls-to-6-cents-a-share-as-new-orders-drop-20/"
   }
  ],
  "pozisyon": [
@@ -260,9 +260,9 @@
   },
   {
    "ad": "Opsiyonların ima ettiği hareket, S&P 500",
-   "deger": "bugün ≈±%1.15, Cumaya kadar ≈±%2",
+   "deger": "Cumaya kadar ≈±%2",
    "degisim": "—",
-   "tarih": "16 Ara sabahı",
+   "tarih": "16 Ara sabahı (kapanış öncesi)",
    "kaynak": "Saxo",
    "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
   },
@@ -276,12 +276,12 @@
   },
   {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak toplantısında artış olasılığı ≈%80",
-   "degisim": "ATFX: %83",
-   "tarih": "16 Ara",
-   "kaynak": "Saxo · ATFX",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+   "deger": "Ocak toplantısında artış olasılığı %82.7",
+   "degisim": "sabah ≈%80–83",
+   "tarih": "16 Ara 12:47 ET",
+   "kaynak": "CTOL (CME FedWatch)",
+   "url": "https://www.ctol.digital/news/us-economy-december-2026-composite-pmi-51-3-growth-inflation-fed/"
   }
  ],
- "pozisyon_notu": "COT artık 8 Aralık tarihli (önceki baskılardaki Kasım başı değerleri kaldırıldı). Nasdaq satırı farklı bir gruptur (kaldıraçlı fonlar); eski 'spekülatif net' ile karşılaştırılamaz. Yeni COT 18 Ara 23:30 TR. AAII ve NQ haftalık hareket satırları önceki baskıdan taşındı."
+ "pozisyon_notu": "Yalnız Fed fiyatlaması bu baskıda yenilendi. Fear & Greed 15 Aralık değeridir (16 Aralık okunamadı); COT, AAII ve opsiyon satırları önceki baskılardan taşındı. Nasdaq COT satırı kaldıraçlı fonlardır. Yeni COT 18 Ara 23:30 TR."
 }
