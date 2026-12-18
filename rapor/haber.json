@@ -1,6 +1,6 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 18 Ara 2026 ~00:40–01:00 TR (17 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri 3 saat 46 dakika eskiydi; workflow elle tetiklendi ve 21:42 UTC'de tazelendi (son M5 barı 16:30 ET). Karne, NY baskısının ön tahmin bandına göre yapıldı; sayfadaki 'kesin' bant gece aralığı tamamlandıktan sonra hesaplanan banttır ve bugüne aittir, yarının bandı yarınki baskılarda. Endeks, hisse, 10Y, DXY, VIX ve petrol kapanışları repodaki Yahoo günlük verisinden; ikinci bir kaynakla teyit edilemedi (okunabilen haber sayfaları seans içiydi). Petrol değerleri kapanış sonrası anlıktır, resmi uzlaşma değildir. Okunamayan: CNBC, Washington Post, NPR, NBC, AP kapanış tablosu, Nasdaq basın bülteni. Sağlama: US100 27,277.3 = NQ 27,570.0 + ofset −292.70 ✓; NDX kapanışına göre −%0.5 ✓; ATR14 569.4, NDX son 14 gün ortalaması 529.1 (+%7.6) ✓. Temizlenen bar NQ 2, GC 2.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 18 Ara 2026 15:46–16:15 TR (07:46–08:15 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri 92 dakika eskiydi; workflow elle tetiklendi, 12:48 UTC'de tazelendi (son M5 barı NQ 07:38 ET, GC 07:35 ET). Aralık bandı ÖN TAHMİN: gece seansı 09:30 ET'de (17:30 TR) tamamlanıyor, sayfa 07:49 ET'de üretildi. Sağlama: US100 27,261.7 = NQ 27,551.25 + ofset −289.54 ✓; NDX son kapanışına (27,406.3) göre −%0.53 ✓; ATR14 541.4, NDX son 14 gün ortalaması 529.1 (+%2.3) ✓. Temizlenen bar NQ 2, GC 2. Okunamayan: The Company Chronicle, SquawkNews, Investrade, Kotak Neo; Tickmill sayfası boş. Fed takvim sayfasının okunan kopyası eski görünüyor, Bowman satırı önceki baskıdan taşındı.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,24 +8,33 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "KAPANIŞ (Per 17 Ara): Nasdaq 100 +%4.39 (27,406.3), S&P 500 +%3.19 (7,196.6). Nvidia +%11.8 (137.77 $), SMH +%8.3. VIX 20.4 (dün 23.8), 10Y %4.97 (+8 bp), dolar endeksi 106.06 (−%0.5), altın vadeli 3,719 $ (+%2.2).",
-  "KAPANIŞ SONRASI: Micron beklentiyi aştı (HBK 39.93 $, bkl. 38.44 $; gelir 63.61 mlr $, bkl. 62.16) ama hisse 16:15 ET'de −%4.3 idi. US100 16:30 ET'de ≈27,277, RTH kapanışının yaklaşık 140 puan altında. Nike hem HBK'de hem gelirde beklentinin altında kaldı.",
-  "KARNE US100: gerçekleşen RTH aralığı 727 puan (27,432–26,705; 1.28 ATR) → NY baskısının %80 bandı 374–1,004 İÇİNDE, %50 bandı 463–775 İÇİNDE (medyan 594'ün üstünde). Gece high (26,785) ilk RTH barında (09:30 ET) kırıldı; önceki gün high (26,360) zaten gece 18:10 ET'de aşılmıştı. Gece low (26,221) ve önceki gün low (25,525) kırılmadı.",
-  "KARNE XAU: gerçekleşen RTH aralığı 59.6 $ (3,735.6–3,676.0; 0.89 ATR) → %80 bandı 32–89 İÇİNDE, %50 bandı 40–68 İÇİNDE (medyan 52'nin üstünde). Gece high (3,715) 12:30 ET, önceki gün high (3,724) 12:45 ET barında kırıldı. Gece low (3,668) ve önceki gün low (3,629) kırılmadı.",
-  "YARIN (Cum 18 Ara) OPEX, VERİ GÜNÜ DEĞİL: ≈05:30–06:00 TR BoJ (bkl. %1.50), 16:30 TR cari denge, 18:00 TR Michigan güven (kesin) ve öncü göstergeler, 19:00 TR Fed'den Bowman (panel). Dörtlü vade; Nasdaq 100 değişiklikleri Pazartesi açılıştan önce geçerli, uyum işlemleri Cuma kapanışına yığılabilir.",
-  "DİKKAT, XAU SEVİYELERİ YAKLAŞIK 16 $ YÜKSEK OLABİLİR: altın ofseti 16 Kasım ölçümü (31 gün). 09:15 ET'de Reuters spotu 3,671.1 $ iken sayfanın tahmini 3,686.7 $ idi. Seviyeleri MT5 ile karşılaştırmadan kullanma; aralık ve ATR etkilenmez."
+  "BUGÜN VERİ GÜNÜ DEĞİL, OPEX: dörtlü vade; SpotGamma'ya göre 9 trilyon $'ı aşan nominalin vadesi doluyor, Morgan Stanley S&P bayi gamasını %1 hareket başına ≈ −8 mlr $ (2010'dan beri en negatif) hesaplıyor. Kapanışta Nasdaq 100 dengelemesi (Pzt: Anthropic giriyor, CoreWeave çıkıyor). Saatler: 16:30 TR cari denge, 17:30 TR RTH açılışı, 18:00 TR Michigan kesin + öncü göstergeler, 19:00 TR Bowman (panel), 23:30 TR COT, 24:00 TR kapanış.",
+  "GECE: BoJ faizi 25 bp artırıp %1.50'ye çıkardı (beklentiyle uyumlu; Invezz'e göre oy 7–2). Micron beklentiyi aşmasına rağmen hisse premarket −%5–6, Nvidia ≈ −%2. US100 sayfada 27,262: önceki RTH kapanışına göre −156 puan (−%0.57), 17:00 ET'ye göre +9. Gece aralığı şimdiye kadar 27,081–27,319 (238 puan, 0.44 ATR).",
+  "ALTIN: sayfada 3,673 $, önceki RTH kapanışına göre −47.9 $ (−%1.29); gece aralığı 3,657.5–3,728.3 (70.8 $, 1.19 ATR, şimdiden geniş). 10Y %4.97 (Per +7.6 bp), VIX 20.7, Brent ≈89 $ (Hürmüz tanker saldırılarıyla iki günde ≈+%7.6). DİKKAT: altın ofseti 32 günlük (16 Kas); dün ≈16 $ sapma görülmüştü, seviyeleri MT5 ile karşılaştır. Aralık ve ATR etkilenmez.",
+  "BEKLENEN RTH ARALIĞI (%80, ön tahmin): US100 317–852 puan (medyan 504; ATR14 541, vol rejimi yüksek). XAU 29–80 $ (medyan 46; ATR14 59.5, yüksek). 0.25 ATR stop: US100 135 puan → 0.01 lotta 27.1 $, 25 $ riske SIĞMAZ. XAU 14.9 $ → 0.01 lotta ≈15.0 $ (komisyon dahil), SIĞAR."
  ],
  "takvim_bugun": [
   {
-   "tr": "≈05:30–06:00",
-   "et": "≈21:30–22:00 (Per)",
+   "tr": "Gün boyu",
+   "et": "gün boyu",
+   "olay": "[18 Ara] Dörtlü vade (opsiyon ve vadeli)",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "yüksek",
+   "not": ">9 trilyon $ nominal (SpotGamma tahmini, Invezz)",
+   "kaynak": "Market Catalysts · Newsquawk",
+   "url": "https://www.marketcatalysts.net/"
+  },
+  {
+   "tr": "06:00 (tamamlandı)",
+   "et": "22:00 (Per)",
    "olay": "[18 Ara] BoJ faiz kararı",
    "beklenti": "%1.50",
    "onceki": "%1.25",
    "onem": "yüksek",
-   "not": "Sabit saati yok. Newsquawk 21:30 ET'den sonra, Kalkine ≈22:00 ET diyor. Ardından Ueda konuşuyor; saati bulunamadı",
-   "kaynak": "Kalkine · Newsquawk",
-   "url": "https://kalkine.com/news/economic-news/top-5-economic-data-releases-and-central-bank-decisions-today-which-is-the-closest-call"
+   "not": "Gerçekleşen %1.50 (+25 bp). Oy 7–2 yalnız Invezz'de; ForexFundamentals oy dağılımı vermiyor. Yen tepkisi rakamı bulunamadı",
+   "kaynak": "ForexFundamentals · Invezz",
+   "url": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
   },
   {
    "tr": "16:30",
@@ -45,7 +54,7 @@
    "beklenti": "55.7",
    "onceki": "51.5",
    "onem": "orta",
-   "not": "Önceki sütunu Kasım değeri; Aralık öncü okuması 55.7 idi",
+   "not": "Beklenti 55.7 = Aralık öncü okuması (Investing.com). Yahoo öncü bileşenleri: mevcut koşullar 50.8, beklentiler 58.8. Önceki sütunu Kasım değeri",
    "kaynak": "Investing.com",
    "url": "https://www.investing.com/news/stock-market-news/consumer-sentiment-and-current-account-data-headline-fridays-us-economic-slate-93CH-5093306"
   },
@@ -78,7 +87,7 @@
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Konu denetim ve düzenleme. Bölgesel Fed başkanlarının takvimi taranamadı",
+   "not": "Konu denetim ve düzenleme. Bu taramada okunan Fed takvim kopyası eski görünüyor; satır önceki baskıdan, yeniden teyit edilemedi",
    "kaynak": "Federal Reserve",
    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
   },
@@ -105,38 +114,22 @@
    "url": "https://www.investing.com/news/stock-market-news/consumer-sentiment-and-current-account-data-headline-fridays-us-economic-slate-93CH-5093306"
   },
   {
-   "tr": "Gün boyu",
-   "et": "gün boyu",
-   "olay": "[18 Ara] Dörtlü vade (opsiyon ve vadeli)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "yüksek",
-   "not": "",
-   "kaynak": "Market Catalysts · Newsquawk",
-   "url": "https://www.marketcatalysts.net/"
-  },
-  {
    "tr": "00:00 (Cmt)",
    "et": "16:00",
    "olay": "[18 Ara] S&P çeyreklik dengeleme; Nasdaq 100 yıllık değişikliklerden önceki son kapanış",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Nasdaq 100 değişiklikleri 21 Aralık Pazartesi açılıştan önce geçerli",
+   "not": "Nasdaq 100 değişiklikleri 21 Aralık Pazartesi açılıştan önce geçerli: Anthropic giriyor, CoreWeave çıkıyor (Invezz). S&P 500'e Cheniere ve Roivant",
    "kaynak": "StockTitan · Market Catalysts",
    "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
   }
  ],
  "takvim_hafta": [
   {
-   "gun": "Per 17 Ara",
-   "etiket": "Olay riski",
-   "olaylar": "TAMAMLANDI: BoE %4.00 sabit (5'e 4) · ECB mevduat faizi %2.75'e çıktı · işsizlik başvuruları 181K (bkl. 195K) · Philly Fed 2.3 (önceki 6.3, bkl. 12) · konut başlangıçları −%7.1, inşaat izinleri 1.191M · Lutnick Senato · Micron ve Nike açıkladı"
-  },
-  {
    "gun": "Cum 18 Ara",
    "etiket": "OPEX",
-   "olaylar": "≈05:30–06:00 TR BoJ (bkl. %1.50, önceki %1.25) · dörtlü vade · 16:30 TR cari denge · 18:00 TR Michigan kesin (bkl. 55.7), öncü göstergeler · 19:00 TR Bowman · 23:30 TR COT · kapanışta endeks dengelemeleri"
+   "olaylar": "BoJ %1.50 (tamamlandı) · dörtlü vade · 16:30 TR cari denge · 18:00 TR Michigan kesin (bkl. 55.7), öncü göstergeler · 19:00 TR Bowman · 23:30 TR COT · kapanışta endeks dengelemeleri"
   },
   {
    "gun": "Pzt 21 Ara",
@@ -159,63 +152,56 @@
    "olaylar": "NYSE erken kapanış 21:00 TR (13:00 ET) · Cum 25 Ara kapalı"
   }
  ],
- "takvim_notu": "Üstteki liste yarının (18 Ara) takvimidir. Yarın CPI, NFP, PCE, PPI, perakende satış, GDP veya FOMC yok. Fed takvim sayfası yalnız Kurul üyelerini kapsar. 21–24 Aralık satırları tek kaynaktan (Market Catalysts); 23 Aralık verileri önceki baskıyla aynı.",
+ "takvim_notu": "Bugün CPI, NFP, PCE, PPI, perakende satış, GDP veya FOMC yok. Fed takvim sayfasının okunan kopyası eski görünüyor (Bowman satırı önceki baskıdan). 21–24 Aralık satırları tek kaynaktan (Market Catalysts), önceki baskıyla aynı; Invezz PCE'nin gelecek Çarşamba olduğunu teyit ediyor.",
  "basliklar": [
   {
-   "baslik": "Nvidia öncülüğünde çip rallisi",
-   "ozet": "Nvidia günü +%11.8 ile kapattı (Yahoo verisi). Kaynaklar yükselişi Apple–Micron anlaşmasına ve Anthropic'in yaklaşık 17 milyar dolarlık Nvidia çipi için görüştüğü haberine bağlıyor.",
+   "baslik": "Micron rakamlara rağmen premarket düşüşte",
+   "ozet": "Gelir 63.61 mlr $ ve HBK 39.93 $ beklentinin üzerinde, gelecek çeyrek gelir öngörüsü ≈68 mlr $ (LSEG beklentisi 67.64). Hisse premarket %5–6 ekside; yüksek beklentiler ve bellek arzı endişesi gösteriliyor.",
    "etki": "US100",
-   "kaynak": "TheStreet Pro",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+   "kaynak": "Yahoo Finance · Invezz",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
   },
   {
-   "baslik": "Micron beklentiyi aştı, hisse kapanış sonrası geriledi",
-   "ozet": "Gelecek çeyrek gelir öngörüsü 68.0 mlr $ ± 1.5 (beklenti 67.38), düzeltilmiş HBK öngörüsü 43.50 $ ± 1.00 (beklenti 42.25). Hisse seansta yaklaşık %7.6 yükselmişti, 16:15 ET'de %4.3 aşağıdaydı.",
+   "baslik": "Rekor büyüklükte dörtlü vade",
+   "ozet": "SpotGamma 9 trilyon $'ı aşan nominalin vadesinin dolduğunu tahmin ediyor. Morgan Stanley bayi gamasının 2010'dan beri en negatif düzeyde olduğunu hesaplıyor.",
    "etki": "US100",
-   "kaynak": "StockAnalysis · Micron (SEC)",
-   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+   "kaynak": "Invezz",
+   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/"
   },
   {
-   "baslik": "Lutnick Senato'da sorumluluğu üstlenmedi",
-   "ozet": "Çip kaçakçılığının kesin olduğunu kabul etti; eleştirileri Bessent ve Greer'e yöneltti. Megaspeed yöneticisi Alice Huang hakkında yakında iddianame beklediğini söyledi. Okunan sayfalarda yeni bir ihracat kuralı yok; oturumun tamamı okunamadı.",
-   "etki": "US100",
-   "kaynak": "Yahoo Finance · CBS",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-  },
-  {
-   "baslik": "ECB yılın üçüncü artışını yaptı",
-   "ozet": "Mevduat faizi %2.75 oldu. Personel enflasyonu 2026 ve 2027 için %3.1 öngörüyor; Lagarde belirsizliğin yüksek olduğunu ve kararların toplantı toplantı alınacağını söyledi.",
+   "baslik": "BoJ faizi 30 yılın zirvesine taşıdı",
+   "ozet": "Politika faizi %1.25'ten %1.50'ye çıktı, karar beklentiyle uyumlu. Yılın üçüncü artışı; yen ilk kazançlarının bir kısmını geri verdi.",
    "etki": "İkisi",
-   "kaynak": "Irish Times · Euronews",
-   "url": "https://irishtimes.com/business/2026/12/17/ecb-raises-rates-for-third-time-this-year-leaving-key-deposit-rate-at-275"
+   "kaynak": "ForexFundamentals · Invezz",
+   "url": "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
   },
   {
-   "baslik": "ABD verileri karışık",
-   "ozet": "Başvurular 181 bine indi ama en az 17 eyalette siber saldırılar veriyi bozmuş olabilir. İnşaat izinleri %8.2 düşüşle Nisan 2020'den beri en düşük düzeyde; Atlanta Fed GDPNow %1.47'ye indi.",
+   "baslik": "Altın ve teknoloji gece geri verdi",
+   "ozet": "Perşembe günkü sert yükselişin ardından altın vadeli 04:20 ET'de %1.65 ekside, Nasdaq vadelisi %0.6 düşüşteydi. 10 yıllık getiri %4.97 civarında.",
    "etki": "İkisi",
-   "kaynak": "TheStreet Pro · Crypto World Headline",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
   },
   {
-   "baslik": "Hammack 2027'de birkaç faiz artışı daha bekliyor",
-   "ozet": "Cleveland Fed başkanı 14:05 ET'de konuştu. TheStreet'e göre son konuşan sekiz Fed yetkilisinden yedisi şahin; istisna yarın konuşacak olan Bowman.",
-   "etki": "İkisi",
-   "kaynak": "TheStreet Pro",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
-  },
-  {
-   "baslik": "Tanker saldırıları sürüyor",
-   "ozet": "İran'ın Hürmüz çevresindeki saldırıları genişletmesi petrolü destekledi. Kapanış sonrası WTI 80.61 $, Brent 87.48 $ (Yahoo verisi).",
-   "etki": "İkisi",
-   "kaynak": "Eurasia Business News (WSJ)",
-   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
-  },
-  {
-   "baslik": "Nike beklentinin altında",
-   "ozet": "Gelir 11.02 mlr $ (beklenti 11.10), düzeltilmiş HBK 0.37 $ (beklenti 0.39). Yıllık öngörüsünü korudu.",
+   "baslik": "Hürmüz kaynaklı petrol primi sürüyor",
+   "ozet": "Brent, İran'ın tankerlere saldırdığı haberleriyle iki günde yaklaşık %7.6 yükseldi ve bugün 89 $ civarında yatay seyrediyor.",
    "etki": "Bağlam",
-   "kaynak": "Benzinga",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64278283/nike-posts-q2-double-miss-affirms-fy27-outlook"
+   "kaynak": "Upstox",
+   "url": "https://upstox.com/news/market-news/us-stocks/dow-s-and-p-500-nasdaq-futures-hint-gap-down-open-on-dec-18-micron-san-disk-sk-hynix-adr-others-fall-in-pre-market-trade/article-205304/"
+  },
+  {
+   "baslik": "Nike'ta Çin zayıflığı",
+   "ozet": "Gelir %11 düşüşle 11.02 mlr $, Büyük Çin kur hariç %32 geriledi; yıllık rehber değişmedi. Hisse kapanış sonrası yaklaşık %2 ekside.",
+   "etki": "Bağlam",
+   "kaynak": "Invezz",
+   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/"
+  },
+  {
+   "baslik": "Lutnick–Bessent ayrılığı çip ihracatı üzerinden",
+   "ozet": "Yahoo, iki bakan arasında çip ihracat kontrolleri konusundaki görüş ayrılığını öne çıkarıyor. Okunan sayfalarda yeni bir kural yok.",
+   "etki": "US100",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
   }
  ],
  "pozisyon": [
@@ -268,5 +254,5 @@
    "url": "https://finscans.com/news/2026/12/17/gold-rallies-to-3680-as-us-dollar-pulls-back-from-10665-high"
   }
  ],
- "pozisyon_notu": "Yalnız Fed fiyatlaması yenilendi ve o da kapanıştan önceki değerdir. Fear & Greed 16 Aralık okumasıdır, bugünkü ralliyi içermez; bir başka ayna site aynı gün için 22 veriyor. AAII 16 Aralık haftası, güncel. COT (8 Ara) ve NQ haftalık opsiyon satırı (13 Ara) taşındı; bugüne ait S&P opsiyon satırı süresi dolduğu için çıkarıldı. Yeni COT 18 Ara 23:30 TR."
+ "pozisyon_notu": "Bu baskıda pozisyon satırları yenilenemedi; tümü önceki baskıdan taşındı. Fear & Greed 16 Ara okuması (Perşembe rallisinden önce). Yeni COT bugün 23:30 TR. NQ haftalık opsiyon satırı 13 Ara'ya ait ve bu hafta bugün bitiyor."
 }
