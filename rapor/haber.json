@@ -1,6 +1,6 @@
 {
- "baski": "NY öncesi baskı",
- "derleme_notu": "NY öncesi tarama 21 Ara 2026 15:45–16:00 TR (07:45–08:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri 2.5 gün eskiydi (hafta sonu); workflow elle tetiklendi, 12:47 UTC'de tazelendi (son M5 barı NQ/GC 07:35 ET). Sağlama: US100 27,944.8 = NQ 28,227.25 + ofset −282.44 ✓; NDX son kapanışına (27,826.8, 18 Ara) göre +%0.42 ✓; ATR14 560.7, NDX son 14 gün (high−low) ortalaması 547.3 (+%2.4) ✓. Temizlenen bar NQ 2, GC 2. Aralık bandı 'ön tahmin' (gece seansı 09:30 ET'de bitiyor; veri 07:35 ET'ye kadar). Okunamayan: SquawkNews, moomoo, futuresspecs. Vadeli fiyatları kaynaklar arasında saat farkı nedeniyle değişiyor; gösterge niteliğinde.",
+ "baski": "Gün sonu baskısı",
+ "derleme_notu": "Gün sonu taraması 22 Ara 2026 00:40–01:00 TR (21 Ara 16:40–17:00 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri workflow'u elle tetiklendi (son M5 barı NQ/GC 16:30 ET; RTH 78/78 bar tam). Sağlama: US100 27,878.2 = NQ 28,176.5 + ofset −298.33 ✓; NDX son kapanışına (27,897.9, 21 Ara) göre −%0.07 ✓; ATR14 560.7, NDX son 14 gün (high−low) ortalaması 539.4 (+%3.9) ✓. Temizlenen bar NQ 2, GC 2. Karne, aynı günün NY baskısındaki (12:53 UTC, 'ön tahmin' durumundaki) aralık bandına göre. Endeks kapanışları için tek kaynak (aktiencheck) okunabildi; S&P/Dow kapanışları veriden. Okunamayan: TheStreet, eoption, goldsilver.com. Altın ofseti 35 günlük (yaklaşık).",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,157 +8,141 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "BUGÜN VERİ GÜNÜ DEĞİL: ABD'de büyük veri yok. Tek ABD satırı Chicago Fed aktivite endeksi (CFNAI, 16:30 TR, düşük önem; bir kaynak Pazartesi veri yok diyor). 18:00 TR Euro Bölgesi tüketici güveni öncü. Fed konuşmacısı taranan kaynaklarda yok. Temsilciler Meclisi'nin Senato'dan geçen AI çip ihracat kontrolü tasarısını oylaması bekleniyor (saat yok) — Nvidia/çipler için olay riski.",
-  "GECE: Vadeliler artıda — Nasdaq 100 vadeli ≈+%0.55–0.68, S&P ≈+%0.4 (06:00 ET civarı). Asya güçlü (Nikkei +%1.58, Hang Seng +%0.95), Avrupa artıda. Nasdaq 100 yeni bileşenlerle (Anthropic, CoreWeave yerine; GM, Hilton, Kimberly-Clark, Medline) açılıyor. Alphabet premarket ≈+%3–4 (Gemini lansmanı). US100 gece aralığı şimdiye kadar 353.5 puan (27,706–28,060).",
-  "ALTIN: Spot ≈3,644 $ (06:00 ET, −%0.8); veri 3,650 (önceki RTH kapanışına göre −11 $). Gece aralığı 55 $ (3,649.5–3,704.5), gece low'a yakın işlem görüyor. Dolar 21 ayın zirvesi civarında, 10Y ≈%4.98, Brent ≈89.5 $ (Basra Körfezi tanker saldırıları). Sıradaki katalizör Çarşamba çekirdek PCE.",
-  "HAFTA: Sal 18:00 TR Conference Board güven (önceki 103.3); Çar 16:30 TR PCE + GDP 3. tahmin + dayanıklı mallar, 18:00 TR yeni konut satışları → VERİ GÜNÜ; Per ABD hisse 21:00 TR erken kapanış; Cum Noel kapalı. FTM/MT5 tatil seans saatlerini kontrol et.",
-  "BEKLENEN RTH ARALIĞI (%80, ön tahmin): US100 291–781 puan (medyan 462; vol rejimi yüksek), XAU 25–68 $ (medyan 39). 0.25 ATR stop: US100 ≈140 puan → 0.01 lotta 28.0 $, 25 $ riske SIĞMAZ; XAU ≈14.7 $ → 0.01 lotta ≈14.8 $ (komisyon dahil), 25 $ riske sığar."
+  "KARNE US100: gerçekleşen RTH aralığı 360 puan (27,690.1–28,050.1; açılış 27,981.6, kapanış 27,902.1). NY bandı %50: 360–603 → DIŞINDA (alt sınırın 0.4 puan altında, pratikte sınırda); %80: 291–781 → İÇİNDE. Medyan tahminin (462) %78'i. Gece low 27,706.3 AŞAĞI kırıldı, gece high 28,059.8 kırılmadı. Önceki gün high 27,861.2 gece seansında zaten aşılmıştı (RTH tamamen üstünde açıldı); önceki gün low 27,081.6 kırılmadı. NY bandı ön tahmindi (gece seansı bitmeden).",
+  "KARNE XAU: gerçekleşen RTH aralığı 24.1 $ (3,625.3–3,649.4). NY bandı %50: 31–52 → DIŞINDA (altında); %80: 25–68 → DIŞINDA (alt sınırın 0.7 $ altında). Günün hareketi gece seansındaydı (tam gün aralığı 79.2 $, 3,625.3–3,704.5). Önceki gün low 3,640.7 ve kesinleşmiş gece low 3,633.3 AŞAĞI kırıldı; önceki gün high 3,728.3 ve gece high 3,704.5 kırılmadı. Altın ofseti 35 günlük, seviyeler yaklaşık.",
+  "BUGÜN: NDX kapanış 27,897.9 (+%0.26, veriden; öğleden sonra eksiden artıya döndü — aktiencheck). S&P 500 7,349.2 (+%0.66, veriden). Anthropic Nasdaq 100'deki ilk gününde ≈−%4.2 kapattı (gün içinde ≈−%12'ye kadar). Çip ekipmanı (KLA, AMAT, LRCX) ≈−%3–4; Alphabet ≈+%2.7. 10Y %5.01 (iki haftadır ilk kez %5 üstü). VIX 17.0, VXN 22.7. Altın vadeli 3,634.6 (−%1.18); DXY 106.2; Brent 88.7.",
+  "AÇIK RİSK: Meclis'in AI çip/ekipman ihracat kontrolü oylaması kapanışa doğru planlanmıştı; bu taramada sonuç bulunamadı — fiyat tepkisi Salı'ya kalabilir (çipler, US100).",
+  "YARIN (Sal 22 Ara): Normal gün, büyük veri yok. 18:00 TR Conference Board tüketici güveni ve Richmond Fed imalat (ikisi 10:00 ET; XTB saati farklı veriyor), Paychex açılış öncesi, KB Home kapanış sonrası. Fed konuşmacısı bulunamadı. FTM günü 01:00 TR'de açılıyor. Hafta: Çar 16:30 TR PCE + GDP 3. tahmin + dayanıklı mallar, 18:00 TR yeni konut satışları → VERİ GÜNÜ; Per 21:00 TR erken kapanış; Cum Noel kapalı."
  ],
  "takvim_bugun": [
   {
-   "tr": "04:00",
-   "et": "20:00 (Paz)",
-   "olay": "Çin LPR (1Y / 5Y)",
-   "beklenti": "%3.00 / %3.50",
-   "onceki": "%3.00 / %3.50",
-   "onem": "düşük",
-   "not": "Gerçekleşen bu taramada bulunamadı. LiteFinance saati 01:15 GMT diyor",
-   "kaynak": "FXBrokerTrust · LiteFinance",
-   "url": "https://www.fxbrokertrust.com/insights/economic-calendar-2127-december-us-pce-and-gdp-take-centre-stage"
-  },
-  {
-   "tr": "Açılış öncesi",
-   "et": "09:30 öncesi",
-   "olay": "Nasdaq 100 yıllık yeniden yapılanma yürürlükte",
+   "tr": "16:30 (Sal)",
+   "et": "08:30 öncesi",
+   "olay": "Paychex bilançosu",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "Anthropic, GM, Hilton, Kimberly-Clark, Medline giriyor; CoreWeave çıkıyor",
-   "kaynak": "FXBrokerTrust · Oninvest",
-   "url": "https://www.fxbrokertrust.com/insights/economic-calendar-2127-december-us-pce-and-gdp-take-centre-stage"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Chicago Fed Ulusal Aktivite Endeksi (Kasım)",
-   "beklenti": "0 / −0.2",
-   "onceki": "−0.06 / −0.1",
    "onem": "düşük",
-   "not": "Oninvest bkl. 0 (önceki −0.06); TalkMarkets −0.2 (önceki −0.1, tek analist). LiteFinance Pazartesi ABD verisi yok diyor",
-   "kaynak": "Oninvest · TalkMarkets",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+   "not": "Açılış öncesi",
+   "kaynak": "HK MoneyClub · Benzinga",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/"
   },
   {
    "tr": "18:00",
    "et": "10:00",
-   "olay": "Euro Bölgesi tüketici güveni, Aralık öncü",
-   "beklenti": "−17",
-   "onceki": "−16.9",
-   "onem": "düşük",
-   "not": "ECB Lane konuşması da listede, saat yok",
-   "kaynak": "FXStreet",
-   "url": "https://fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729"
-  },
-  {
-   "tr": "Gün içi",
-   "et": "gün içi",
-   "olay": "Temsilciler Meclisi: AI çip ihracat kontrolü tasarısı oylaması",
+   "olay": "Conference Board tüketici güveni (Aralık)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Saat yok; Nvidia/çip hisseleri için olay riski",
-   "kaynak": "TipRanks · Oninvest",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+   "not": "Taranan kaynaklarda rakam yok (önceki baskı: önceki 103.3, bkl. 101.5 tek analist). XTB 13:30 GMT (=08:30 ET) yazıyor; HK 10:00 ET — çelişki",
+   "kaynak": "HK MoneyClub · XTB",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/"
   },
   {
-   "tr": "03:30 (Sal)",
-   "et": "19:30",
-   "olay": "RBA tutanakları",
+   "tr": "18:00",
+   "et": "10:00 civarı",
+   "olay": "Richmond Fed imalat endeksi (Aralık)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "",
-   "kaynak": "LiteFinance · FXStreet",
-   "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+   "not": "Saat HK'da 'yaklaşık 10:00 ET'; XTB 08:30 ET — çelişki",
+   "kaynak": "HK MoneyClub · XTB",
+   "url": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-a-quiet-start-to-the-christmas-week-21-12-2026"
+  },
+  {
+   "tr": "01:00 (Çar)",
+   "et": "17:00 sonrası",
+   "olay": "KB Home bilançosu",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "Konferans 17:00 ET",
+   "kaynak": "HK MoneyClub",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/"
+  },
+  {
+   "tr": "—",
+   "et": "—",
+   "olay": "Meclis AI çip ihracat kontrolü oylamasının sonucu",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "21 Ara kapanışa doğru planlıydı; sonuç bulunamadı. Bu hafta geçmezse Senato'da Ocak'ta yeniden başlaması gerekebilir (CODEW)",
+   "kaynak": "aktiencheck · CODEW",
+   "url": "https://aktiencheck.de/en/artikel/nasdaq-100-aktuell-21-12-2026-abend"
   }
  ],
  "takvim_hafta": [
   {
-   "gun": "Pzt 21 Ara",
-   "etiket": "Normal",
-   "olaylar": "Büyük ABD verisi yok · 16:30 TR CFNAI · 18:00 TR EZ tüketici güveni · Nasdaq 100 yeni bileşenlerle · çip ihracat tasarısı oylaması (saat yok)"
-  },
-  {
    "gun": "Sal 22 Ara",
    "etiket": "Normal",
-   "olaylar": "18:00 TR Conference Board tüketici güveni (bkl. 101.5 tek analist; önceki 103.3) · Richmond Fed (saat yok) · 10:00 TR İngiltere 3Ç GDP kesin"
+   "olaylar": "18:00 TR Conference Board güven + Richmond Fed (saat çelişkili) · Paychex (açılış öncesi), KB Home (kapanış sonrası)"
   },
   {
    "gun": "Çar 23 Ara",
    "etiket": "Veri günü",
-   "olaylar": "16:30 TR Kasım PCE (çekirdek a/a bkl. %0.2, y/y %3.3) + kişisel gelir/harcama + 3Ç GDP 3. tahmin (bkl. %4.3) + dayanıklı mallar · 18:00 TR yeni konut satışları · işsizlik başvuruları (gün çelişkili: Çar/Per) · 23:30 TR COT"
+   "olaylar": "16:30 TR Kasım PCE (manşet a/a bkl. 0.0%, y/y %3.7; çekirdek a/a +%0.2, y/y %3.3) + kişisel gelir/harcama + 3Ç GDP 3. tahmin (bkl. %4.3) + dayanıklı mallar (bkl. −%0.5) · 18:00 TR yeni konut satışları (bkl. 655K, önceki 701K)"
   },
   {
    "gun": "Per 24 Ara",
    "etiket": "Olay riski",
-   "olaylar": "ABD hisse 21:00 TR (13:00 ET) erken kapanış, tahvil 22:00 TR · ince likidite · 02:30 TR (Cum) Tokyo TÜFE · Ueda konuşması (saat yok)"
+   "olaylar": "İşsizlik başvuruları (bkl. 190K, önceki 181K; saat/gün teyitsiz) · ABD hisse 21:00 TR (13:00 ET) erken kapanış · ince likidite"
   },
   {
    "gun": "Cum 25 Ara",
    "etiket": "Normal",
-   "olaylar": "Noel: ABD/Avrupa piyasaları kapalı · FTM işlem saatlerini MT5'te kontrol et"
+   "olaylar": "Noel: ABD piyasaları kapalı · FTM/MT5 seans saatlerini kontrol et"
   }
  ],
- "takvim_notu": "Dayanıklı mallar beklentisi çelişkili (TE −%0.5, TalkMarkets +%0.5). Başlık PCE a/a: TE %0.0, TalkMarkets +%0.1. İşsizlik başvuruları FXStreet'te Çarşamba, FXBrokerTrust'ta Perşembe 08:30 ET; FXBrokerTrust ayrıca 24 Ara federal kurumların kapalı olacağını yazıyor (teyitsiz). Yeni konut satışları: TE ≈−%6, TalkMarkets 675K (önceki 701K). CFNAI'nin bugün yayımlanıp yayımlanmayacağı kaynaklar arasında çelişkili. TalkMarkets beklentileri tek analistin tahmini.",
+ "takvim_notu": "Conference Board ve Richmond Fed saati: HK MoneyClub 10:00 ET, XTB 13:30 GMT (=08:30 ET); Conference Board normalde 10:00 ET yayımlar, 10:00 ET esas alındı. Çekirdek PCE y/y %3.3: Substack beklenti olarak, TradingNews Ekim gerçekleşeni olarak veriyor. GDP %4.3 XTB'de 'YoY' etiketli (muhtemelen yıllıklandırılmış çeyreklik). İşsizlik başvurularının günü/saati teyit edilemedi. 24–25 Ara FTM seans saatleri doğrulanmadı.",
  "basliklar": [
   {
-   "baslik": "Vadeliler tatil haftasına artıda başladı",
-   "ozet": "Nasdaq 100 vadelileri sabah saatlerinde %0.5–0.7 arası yukarıda. Cuma Nasdaq Bileşik %1.9 yükselmiş, haftayı ≈%5.5 artıda kapatmıştı.",
+   "baslik": "Anthropic Nasdaq 100'e düşüşle girdi",
+   "ozet": "Hisse ilk gününde gün içinde ≈%12'ye kadar geriledi, ≈%4.2 düşüşle 148.5 $'dan kapattı. Araştırmacı erişim kısıtı eleştirisi ve Batı Virginia veri merkezi haberi gerekçe olarak geçiyor.",
    "etki": "US100",
-   "kaynak": "Yahoo Finance (Zacks) · TipRanks",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html"
+   "kaynak": "aktiencheck · Benzinga",
+   "url": "https://aktiencheck.de/en/artikel/nasdaq-100-aktuell-21-12-2026-abend"
   },
   {
-   "baslik": "Anthropic bugün Nasdaq 100'de",
-   "ozet": "Anthropic, CoreWeave'in yerini alarak endekse giriyor; hisse Cuma %12.8 yükselmişti. GM, Hilton, Kimberly-Clark ve Medline de ekleniyor.",
+   "baslik": "NDX günü hafif artıda kapattı",
+   "ozet": "Endeks öğleden sonra eksideyken kapanışa doğru artıya döndü ve 27,898'de günü tamamladı. GM endekse girişinde ≈%7.4 yükseldi.",
    "etki": "US100",
-   "kaynak": "Oninvest · FXBrokerTrust",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+   "kaynak": "aktiencheck",
+   "url": "https://aktiencheck.de/en/artikel/nasdaq-100-aktuell-21-12-2026-abend"
   },
   {
-   "baslik": "Çip ihracat kontrolü tasarısı Meclis'te",
-   "ozet": "Senato'dan geçen, Çin'e AI çip ihracatını sıkılaştıran tasarının Temsilciler Meclisi'nde oylanması bekleniyor. Nvidia ve Micron premarket'te artıda.",
+   "baslik": "Çip ekipmanı hisseleri ihracat tasarısıyla geriledi",
+   "ozet": "KLA, Applied Materials ve Lam Research kapanışta ≈%3–4 düştü; tasarı servis için de lisans şartı getirebilir. Meclis oylamasının sonucu tarama anında belli değildi.",
    "etki": "US100",
-   "kaynak": "TipRanks · Oninvest",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+   "kaynak": "aktiencheck · Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
   },
   {
-   "baslik": "Alphabet premarket'te ≈%3–4 yukarıda",
-   "ozet": "Gemini Helium lansmanı ve ordu bulut sözleşmesi uzatması öne çıkan haberler.",
+   "baslik": "Alphabet Gemini Helium ile öne çıktı",
+   "ozet": "Alphabet, yeni modelin daha düşük maliyetle rakip performans gösterdiği değerlendirmesiyle ≈%2.7 yükseldi. İletişim hizmetleri günün en iyi sektörüydü.",
    "etki": "US100",
-   "kaynak": "Oninvest · TipRanks",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+   "kaynak": "Longbridge · Benzinga",
+   "url": "https://longbridge.com/en/news/309405866"
   },
   {
-   "baslik": "Altın haftaya düşüşle başladı",
-   "ozet": "Spot 06:00 ET'de ≈3,644 $, önceki kapanışa göre ≈%0.8 aşağıda. Güçlü dolar ve Fed'in 2027'de artırmaya devam edeceği beklentisi baskı unsuru.",
+   "baslik": "10Y getiri yeniden %5'in üstünde",
+   "ozet": "10 yıllık getiri ≈3 bp artışla %5.01'e çıktı, 2Y %4.85. Ocak'ta Fed artışı olasılığı ≈%84 olarak fiyatlanıyor.",
+   "etki": "İkisi",
+   "kaynak": "Longbridge · TradingNews",
+   "url": "https://longbridge.com/en/news/309405866"
+  },
+  {
+   "baslik": "Altın 3,640 altına indi",
+   "ozet": "Spot gün içinde ≈3,690'dan 3,620'li seviyelere geriledi; güçlü dolar, %5 üstü getiriler ve geçen haftaki ETF çıkışları baskı unsuru olarak geçiyor. Tanker saldırıları ve 90 $ civarı Brent destek olmadı.",
    "etki": "XAU",
-   "kaynak": "Yahoo Finance (USA Today) · Eastern Herald",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-21-111002601.html"
+   "kaynak": "TradingNews · FX Leaders",
+   "url": "https://www.tradingnews.com/news/gold-price-forecast-xau-usd-holds-3640-as-10-year-hits-5-3780-usd-target-hinges-on-pce"
   },
   {
-   "baslik": "Basra Körfezi'nde tanker saldırıları, Brent 90 $ civarında",
-   "ozet": "Irak hafta sonu Al-Faw limanı yakınında bir tankere drone saldırısı bildirdi. Brent sabah ≈89.5 $.",
+   "baslik": "Çarşamba PCE haftanın ana verisi",
+   "ozet": "Kasım PCE, 3Ç GDP 3. tahmin ve dayanıklı mallar aynı anda 08:30 ET'de. Tatil haftasında ince likidite bekleniyor.",
    "etki": "İkisi",
-   "kaynak": "Oninvest · TipRanks",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
-  },
-  {
-   "baslik": "10Y getiri %5'in hemen altında",
-   "ozet": "10 yıllık getiri ≈%4.98 ile yatay. Oninvest yüksek petrol ve getirilerin hisse yükselişini sınırlayabileceğini yazıyor.",
-   "etki": "İkisi",
-   "kaynak": "Oninvest · Yahoo Finance",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+   "kaynak": "HK MoneyClub · Substack",
+   "url": "https://letterstoayounginvestor.substack.com/p/weekly-economic-calendar-december-c9e"
   }
  ],
  "pozisyon": [
@@ -196,12 +180,12 @@
   },
   {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak'ta 25 bp artış olasılığı ≈%80",
-   "degisim": "önceki baskıda ≈%84–85",
-   "tarih": "tarih belirsiz (FXStreet 18 Ara)",
-   "kaynak": "FXStreet (CME FedWatch)",
-   "url": "https://fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729"
+   "deger": "Ocak'ta 25 bp artış olasılığı ≈%84",
+   "degisim": "geçen hafta ≈%85–86",
+   "tarih": "21 Ara",
+   "kaynak": "TradingNews (CME FedWatch)",
+   "url": "https://www.tradingnews.com/news/gold-price-forecast-xau-usd-holds-3640-as-10-year-hits-5-3780-usd-target-hinges-on-pce"
   }
  ],
- "pozisyon_notu": "Nasdaq 100 COT bu taramada bulunamadı (futuresspecs okunamadı). Fear & Greed son bulunan okuma 16 Ara. Fed fiyatlaması tarihi kesin değil; FXStreet 18 Ara itibarıyla ≈%80 diyor. Sonraki COT 23 Ara Çarşamba (tatil nedeniyle)."
+ "pozisyon_notu": "Nasdaq 100 COT ve opsiyon ima hareketi bu taramada bulunamadı. Fear & Greed son bulunan okuma 16 Ara. Fed fiyatlaması 21 Ara itibarıyla ≈%84 (TradingNews; FX Leaders ≈%83). Sonraki COT 23 Ara Çarşamba (tatil nedeniyle)."
 }
