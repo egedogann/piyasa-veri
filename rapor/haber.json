@@ -1,30 +1,30 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 23 Ara 2026 00:40–01:10 TR (22 Ara 16:40–17:10 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri workflow'u elle tetiklendi (son M5 barı NQ/GC 16:30 ET; RTH 78/78 bar tam). Sağlama: US100 27,561.0 = NQ 27,854.5 + ofset −293.49 ✓; NDX son kapanışına (27,528.3) göre +%0.12 ✓; ATR14 552.6, NDX son 14 gün (high−low) ortalaması 535.9 (+%3.1) ✓. Temizlenen bar NQ 2, GC 2. Karne, aynı günün NY baskısındaki (12:48 UTC, 'ön tahmin' durumundaki) bantla; kesinleşmiş bant da yanında. Bugün bayrakları 22 Ara (normal gün) için 0 bırakıldı; yarın veri günü. Okunamayan: Seattle Times, CNBC, USAGold, Investing.com (hız sınırı). Tüketici güveni gerçekleşen rakamı bulunamadı.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 23 Ara 2026 15:45–15:55 TR (07:45–07:55 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri 12:14 UTC'de güncellenmiş (son M5 barı 07:00 ET), yeniden tetiklenmedi. Gece seansı RTH açılışına (09:30 ET) kadar sürdüğü için aralık bandı 'ön tahmin' durumunda; kesin bant bu saatte hesaplanamaz. Günlük (d1) Yahoo serisinde NDX ve hisselerin 22 Ara kapanışı eksik; panodaki endeks/hisse satırları 21 Ara'yı gösteriyor. Okunamayan: CNBC (petrol), Trading Economics vadeli sayfası (izin), DOL takvimi kontrol edilmedi. Bugün ön-piyasa vadeli % hareketi 2026 kaynağında bulunamadı. Sağlama: US100 27,509.9 = NQ 27,800.0 + ofset −290.14 ✓; NDX son kapanışına (27,528.3) göre −%0.07 ✓; ATR14 550.5, NDX son 14 gün (high−low) ort. 535.9 (+%2.7) ✓. Temizlenen bar NQ 2, GC 2. Altın ofseti 37 günlük, yaklaşık.",
  "bugun_bayraklar": {
-  "ev_major": 0,
+  "ev_major": 1,
   "ev_fomc": 0,
   "ev_cpi": 0,
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 284 puan (27,282.8–27,566.5; açılış 27,563.5, kapanış 27,527.8). NY bandı %50: 369–618 → DIŞINDA (altında); %80: 298–799 → DIŞINDA (alt sınırın 14 puan altında). Kesinleşmiş bant (%80: 319–856) ile de dışında. Günün hareketi gece seansındaydı: gece aralığı 565 puan (27,418.3–27,983.0), RTH gece low'unun altında açıldı. Gece low 27,418.3 ve önceki gün low 27,689.9 AŞAĞI kırıldı (ikincisi gece zaten aşılmıştı); gece high ve önceki gün high 28,059.7 kırılmadı. Aralık 0.51 ATR.",
-  "KARNE XAU: gerçekleşen RTH aralığı 36.3 $ (3,598.6–3,634.9; kapanış 3,613.2). NY bandı %50: 33.7–57.0 → İÇİNDE; %80: 27.2–74.8 → İÇİNDE. Önceki gün low 3,625.3 aşağı kırıldı (gece seansında zaten aşılmıştı); önceki gün high 3,704.5, gece high 3,642.9 ve gece low 3,580.4 kırılmadı. Altın ofseti yaklaşık.",
-  "BUGÜN: NDX kapanış 27,528.3 (−%1.33), S&P 500 7,318.1 (−%0.42) (veriden). Çip ihracat kontrolü yasası Trump'ın imzasını bekliyor; Nvidia ≈−%4.6, SMH ≈−%4.7 (veriden), AMD ≈−%5 (Invezz). S&P Global'in Nvidia notunu AA−'ye indirdiği aktarıldı (Invezz). Meta ve Amazon artıda kapattı. 10Y %5.01, DXY 106.1, VIX 17.4, VXN 23.7. Conference Board güveni düştü (Invezz), rakam bulunamadı.",
-  "YARIN (Çar 23 Ara) → VERİ GÜNÜ: 16:30 TR Kasım PCE + kişisel gelir/harcama (çekirdek a/a bkl. +%0.2, önceki +%0.3; çekirdek y/y bkl. %3.2–3.4, kaynaklar farklı) + 3Ç GDP 3. tahmin (bkl. %4.3) + dayanıklı mallar (bkl. −%0.5); işsizlik başvuruları Çar mı Per mi, kaynaklar çelişiyor. 18:00 TR yeni konut satışları (bkl. ≈−%6). FTM günü 01:00 TR'de açılıyor.",
-  "HAFTA: Per 24 Ara ABD hisse 21:00 TR (13:00 ET) erken kapanış, ince likidite; Cum 25 Ara Noel, ABD piyasaları kapalı. Sonraki tam seans Pzt 28 Ara. FTM/MT5 tatil saatleri doğrulanmadı."
+  "BUGÜN VERİ GÜNÜ: 16:30 TR (08:30 ET) Kasım PCE (çekirdek a/a bkl. +%0.2, y/y %3.3) + 3Ç GDP 3. tahmin (bkl. %4.3) + dayanıklı mallar (bkl. −%0.5) + işsizlik başvuruları (önceki 181 bin, bkl. 190 bin); 18:00 TR yeni konut satışları (bkl. ≈655 bin). Ocak'ta 25 bp artış olasılığı ≈%83–85 fiyatlanıyor (Trading Economics, BBN Times).",
+  "GECE: US100 ≈27,510, dünkü RTH kapanışına göre yatay (−18 puan); gece aralığı 351 puan (27,295–27,646), 0.64 ATR — medyan gece aralığına yakın. Altın ≈3,614, yatay; gece aralığı 31.7 $ (3,593–3,625), üç günlük düşüşün dibinde, 15 ayın en düşüğüne yakın (Trading Economics). Dün açıklanan Conference Board güveni 92.2 (önceki 102.4, bkl. ≈101.5–102) sert bir ıska (CMEG).",
+  "PETROL: Brent bugün ≈−%3 ila −%5.5 (The Edge 09:01 GMT 91.4 $ −%2.7; veri 12:00 UTC 88.7 $). Trump'ın İran'a yönelik acil askeri plan olmadığını söylediği aktarılıyor (The Edge, CNBC aktarımı; teyit edilmedi). 10Y %5.01, DXY 106.3, VIX 17.3, VXN 23.7.",
+  "ÇİP YASASI: Kongre'den geçen ihracat kontrolü paketi (S. 6088) Trump'ın imzasını bekliyor; imza zamanı açıklanmadı. Panodaki hisse/NDX günlük satırları veri kaynağında 22 Ara kapanışı eksik olduğu için 21 Ara'yı gösteriyor.",
+  "BEKLENEN RTH ARALIĞI (%80, ön tahmin — gece seansı 09:30 ET'ye kadar sürüyor, veri günü bayrağı açık): US100 246–662 puan (medyan 392; ATR14 550); XAU 28.5–78.6 $ (medyan 45; ATR14 56.5). 0.25 ATR stop: US100 138 puan → 0.01 lotta 27.5 $, 25 $'a SIĞMIYOR (50 $ riskte 0.01 lot); XAU 14.1 $ → 0.01 lotta ≈14.2 $, 25 $'a SIĞIYOR."
  ],
  "takvim_bugun": [
   {
    "tr": "16:30",
    "et": "08:30",
    "olay": "Kasım PCE fiyat endeksi (manşet + çekirdek)",
-   "beklenti": "Çekirdek a/a +%0.2; manşet a/a %0.0",
-   "onceki": "Çekirdek a/a +%0.3; manşet a/a +%0.3",
+   "beklenti": "Çekirdek a/a +%0.2, y/y %3.3; manşet a/a ≈%0.0",
+   "onceki": "Çekirdek a/a +%0.3, y/y %3.3; manşet a/a +%0.3, y/y %3.8",
    "onem": "yüksek",
-   "not": "Çekirdek y/y: wforex %3.3, CNBC (heygotrade aktarımı) %3.2, Admiral %3.4. Manşet y/y %3.7 yalnız wforex'te",
-   "kaynak": "heygotrade (Trading Economics) · RoboForex · wforex",
-   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+   "not": "Çekirdek y/y beklentisi kaynaklarda %3.2–3.4; manşet önceki y/y CMEG %3.8, wforex %3.7",
+   "kaynak": "CMEG · heygotrade · wforex",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
   },
   {
    "tr": "16:30",
@@ -45,64 +45,75 @@
    "onceki": "%4.3 (2. tahmin)",
    "onem": "yüksek",
    "not": "",
-   "kaynak": "wforex · heygotrade · RoboForex",
-   "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
+   "kaynak": "CMEG · FedRateCalc · wforex",
+   "url": "https://fedratecalc.com/us-economic-calendar/december-2026/"
   },
   {
    "tr": "16:30",
    "et": "08:30",
-   "olay": "Dayanıklı mal siparişleri (Kasım)",
-   "beklenti": "−%0.5 (taşımacılık hariç +%0.4)",
-   "onceki": "—",
+   "olay": "Dayanıklı mal siparişleri (Kasım, öncü)",
+   "beklenti": "−%0.5",
+   "onceki": "+%0.2",
    "onem": "orta",
-   "not": "Taşımacılık hariç yalnız RoboForex'te",
-   "kaynak": "wforex · heygotrade · RoboForex",
-   "url": "https://wforex.com/news/economic-calendar-december-21-25-2026-us-gdp-core-pce-and-christmas-holiday"
+   "not": "",
+   "kaynak": "CMEG · wforex",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
   },
   {
    "tr": "16:30",
    "et": "08:30",
-   "olay": "Haftalık işsizlik başvuruları",
+   "olay": "Haftalık işsizlik başvuruları (19 Ara haftası)",
    "beklenti": "190 bin",
-   "onceki": "—",
+   "onceki": "181 bin",
    "onem": "orta",
-   "not": "Tarih çelişkili: heygotrade Çar 23 Ara (bir gün erken), wforex Per 24 Ara diyor. Beklenti yalnız wforex",
-   "kaynak": "heygotrade · wforex",
-   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+   "not": "CMEG: tatil nedeniyle Perşembe'den Çarşamba'ya alındı. Beklenti yalnız wforex'te. DOL takvimiyle doğrulanmadı",
+   "kaynak": "CMEG · StockAnalysis · wforex",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/"
   },
   {
    "tr": "18:00",
    "et": "10:00",
    "olay": "Yeni konut satışları (Kasım)",
-   "beklenti": "≈−%5.8 a/a",
-   "onceki": "+%14.2 a/a",
+   "beklenti": "≈655 bin",
+   "onceki": "701 bin",
    "onem": "orta",
-   "not": "",
-   "kaynak": "wforex · heygotrade · RoboForex",
-   "url": "https://wforex.com/news/economic-calendar-december-21-25-2026-us-gdp-core-pce-and-christmas-holiday"
+   "not": "wforex/heygotrade a/a ≈−%6 veriyor",
+   "kaynak": "CMEG",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
+  },
+  {
+   "tr": "18:30",
+   "et": "10:30",
+   "olay": "EIA haftalık ham petrol stokları",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "Saat standart takvimden; tarih The Edge'den",
+   "kaynak": "The Edge",
+   "url": "https://edgeconsultancykw.com/oil-update-23-december-2026/"
   },
   {
    "tr": "—",
    "et": "—",
-   "olay": "Çip ihracat yasası: Trump imzası",
+   "olay": "Çip ihracat yasası (S. 6088): Trump imzası",
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Beyaz Saray zaman açıklamadı",
-   "kaynak": "Invezz · Admiral Markets",
-   "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+   "not": "Senato 20 Ara, Temsilciler Meclisi 21 Ara geçirdi; imza teyit edilmedi",
+   "kaynak": "Crypto Briefing · Al Jazeera",
+   "url": "https://cryptobriefing.com/us-house-passes-ai-chip-export-bill/"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Çar 23 Ara",
    "etiket": "Veri günü",
-   "olaylar": "16:30 TR PCE + gelir/harcama + 3Ç GDP 3. tahmin + dayanıklı mallar (+ işsizlik başvuruları?) · 18:00 TR yeni konut satışları"
+   "olaylar": "16:30 TR PCE + gelir/harcama + 3Ç GDP + dayanıklı mallar + işsizlik başvuruları · 18:00 TR yeni konut satışları"
   },
   {
    "gun": "Per 24 Ara",
    "etiket": "Olay riski",
-   "olaylar": "İşsizlik başvuruları (tarih çelişkili) · ABD hisse 21:00 TR (13:00 ET) erken kapanış · ince likidite · BoJ Ueda konuşması"
+   "olaylar": "ABD hisse 21:00 TR (13:00 ET) erken kapanış · ince likidite · BoJ Ueda konuşması"
   },
   {
    "gun": "Cum 25 Ara",
@@ -110,49 +121,56 @@
    "olaylar": "Noel: ABD piyasaları kapalı · FTM/MT5 seans saatlerini kontrol et"
   }
  ],
- "takvim_notu": "İşsizlik başvuruları: heygotrade Çar 23 Ara 08:30 ET, wforex Per 24 Ara 08:30 ET. Çekirdek PCE y/y beklentisi kaynaklarda %3.2–3.4 arası. Admiral Markets yasa oylama tarihlerinde Invezz ile çelişiyor (Senato hafta sonu mu, Pazar mı). Erken kapanış saati (13:00 ET) heygotrade/RoboForex'ten; borsa takvimiyle doğrulanmadı.",
+ "takvim_notu": "İşsizlik başvuruları bugün (CMEG) — dünkü çelişki CMEG ile Çarşamba lehine çözüldü, DOL'dan teyit edilmedi. Çekirdek PCE y/y beklentisi %3.2–3.4 arası. Erken kapanış 13:00 ET BBN Times ve CMEG'de aynı.",
  "basliklar": [
   {
-   "baslik": "Nasdaq çip satışıyla düştü",
-   "ozet": "Nasdaq Composite %1.1 düşüşle 24,737.7'de, S&P 500 %0.45 düşüşle kapandı; Dow yatay. Meta ve Amazon artıda kaldı.",
-   "etki": "US100",
-   "kaynak": "Invezz",
-   "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
-  },
-  {
-   "baslik": "Çip ihracat kontrolü paketi Trump'ın masasında",
-   "ozet": "Kongre'nin iki kanadından geçen paket mevcut kısıtların bir kısmını yasaya bağlıyor ve müttefiklere ekipman satışı baskısı içeriyor. Beyaz Saray imza konusunda açıklama yapmadı.",
-   "etki": "US100",
-   "kaynak": "Invezz · Admiral Markets (Reuters aktarımı)",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"
-  },
-  {
-   "baslik": "Nvidia ≈%4–5 düştü, not indirimi haberi",
-   "ozet": "S&P Global'in Nvidia notunu ihracat kontrolü ihlali olasılığı ve gözetim sorunlarını gerekçe göstererek AA−'ye indirdiği aktarıldı. Kongre üyeleri Huang ve Lutnick'i sorgulamak istiyor.",
-   "etki": "US100",
-   "kaynak": "Invezz",
-   "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
-  },
-  {
-   "baslik": "Yarın PCE ve GDP aynı anda",
-   "ozet": "Kasım PCE, 3Ç GDP son tahmini ve dayanıklı mallar 08:30 ET'de birlikte geliyor; piyasa Ocak'ta 25 bp artışı büyük ölçüde fiyatlıyor.",
+   "baslik": "Bugün PCE, GDP ve başvurular aynı saatte",
+   "ozet": "Kasım PCE, 3Ç GDP son tahmini, dayanıklı mallar ve tatil nedeniyle öne alınan işsizlik başvuruları 08:30 ET'de birlikte geliyor. Piyasa Ocak artışını büyük ölçüde fiyatlıyor.",
    "etki": "İkisi",
-   "kaynak": "heygotrade · Invezz",
-   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+   "kaynak": "CMEG · BBN Times",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
   },
   {
-   "baslik": "Altın 3,600 civarında, üç haftanın dibine yakın",
-   "ozet": "Altın vadeli günü ≈%0.6 düşüşle 3,612.9'da kapattı (veriden). Güçlü dolar, %5 üstü 10Y ve şahin Fed beklentisi baskı unsuru olarak geçiyor.",
+   "baslik": "Altın 3,600 civarında tutunuyor",
+   "ozet": "Altın üç günlük kaybın çoğunu koruyor, 15 aylık dibe yakın; 10Y %5 üstünde, dolar 21 ayın zirvesine yakın. Yıl başından bu yana ≈%17 düşüşle 2013'ten bu yana en kötü yılına gidiyor.",
    "etki": "XAU",
-   "kaynak": "RoboForex · veri",
-   "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
+   "kaynak": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/gold/news/611941"
   },
   {
-   "baslik": "Petrol yükselişi sürüyor",
-   "ozet": "Brent ≈91.4 $ (+%0.9, veriden). Körfez'deki tanker gerginliği enflasyon ve getiri beklentileri için bağlam.",
+   "baslik": "Tüketici güveni beklentinin çok altında",
+   "ozet": "Conference Board güveni Aralık'ta 92.2'ye indi; önceki 102.4, beklenti ≈102 civarındaydı.",
    "etki": "Bağlam",
-   "kaynak": "veri · Invezz",
-   "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+   "kaynak": "CMEG",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
+  },
+  {
+   "baslik": "Petrol İran açıklamasıyla geriliyor",
+   "ozet": "Brent dünkü %3.6'lık yükselişin ardından Avrupa sabahında ≈%2.7 düştü. Trump'ın İran'a acil saldırı planı olmadığını söylediği aktarılıyor.",
+   "etki": "Bağlam",
+   "kaynak": "The Edge (CNBC aktarımı)",
+   "url": "https://edgeconsultancykw.com/oil-update-23-december-2026/"
+  },
+  {
+   "baslik": "Çip ihracat paketi Trump'ın masasında",
+   "ozet": "Senato ve Temsilciler Meclisi'nden geçen S. 6088 çip takibi, lisans ve ceza hükümleri içeriyor; müttefiklerden ekipman kontrollerine uyum istiyor. Beyaz Saray'ın imza zamanı teyit edilmedi.",
+   "etki": "US100",
+   "kaynak": "Crypto Briefing · Al Jazeera",
+   "url": "https://cryptobriefing.com/us-house-passes-ai-chip-export-bill/"
+  },
+  {
+   "baslik": "Nasdaq 100 dün %1.3 geriledi",
+   "ozet": "Çip ihracat kısıtları ve S&P Global'in Nvidia notunu AA−'ye indirmesiyle Nvidia %4.6 düştü; S&P 500 %0.4 geriledi, Dow yatay.",
+   "etki": "US100",
+   "kaynak": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/stock-market/news/611917"
+  },
+  {
+   "baslik": "Nvidia–Megaspeed soruşturması sürüyor",
+   "ozet": "Kongre, en gelişmiş Nvidia çiplerinin kısıtlara rağmen Çin'e nasıl ulaştığını araştırıyor; Huang ve Lutnick Aralık'ta sorgulandı.",
+   "etki": "US100",
+   "kaynak": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
   }
  ],
  "pozisyon": [
@@ -190,12 +208,12 @@
   },
   {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak'ta 25 bp artış olasılığı ≈%85",
-   "degisim": "21 Ara ≈%84",
-   "tarih": "22 Ara",
-   "kaynak": "FXStreet (CME FedWatch)",
-   "url": "https://www.fxstreet.com/news/gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112"
+   "deger": "Ocak'ta 25 bp artış ≈%83, Mart'ta ek artış ≈%60",
+   "degisim": "22 Ara ≈%85",
+   "tarih": "23 Ara",
+   "kaynak": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/gold/news/611941"
   }
  ],
- "pozisyon_notu": "Pozisyon verileri NY baskısından taşındı (yeni COT 23 Ara'da). Nasdaq 100 COT ve opsiyon ima hareketi bulunamadı."
+ "pozisyon_notu": "COT, AAII ve Fear & Greed önceki baskılardan taşındı (yeni COT bu hafta tatil nedeniyle kaymış olabilir, teyit edilmedi). Nasdaq 100 COT ve opsiyon ima hareketi bulunamadı."
 }
