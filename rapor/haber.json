@@ -1,30 +1,30 @@
 {
- "baski": "Gün sonu baskısı",
- "derleme_notu": "Gün sonu taraması 24 Ara 2026 00:40–00:55 TR (23 Ara 16:40–16:55 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). Veri 21:42 UTC'de yeniden çekildi (son M5 barı 16:30 ET). Sağlama: US100 27,883.1 = NQ 28,169.5 + ofset −286.4 ✓; NDX son kapanışı 27,865.0'a göre +%0.07 ✓; ATR14 550.5, NDX son 14 gün (high−low) ort. 534.5 (+%3.0) ✓. Temizlenen bar NQ 2, GC 2. Altın ofseti 37 günlük, yaklaşık. Yahoo d1 serisinde NDX ve hisselerin 22 Ara kapanışı hâlâ eksik; panodaki NDX/Nvidia günlük % değişimi 21 Ara'ya göre (NDX −%0.12 görünüyor, Nasdaq Composite bugün +%1.14 kapattı). Okunamayan: investrade, 247wallst (hız sınırı). İşsizlik başvuruları ve dayanıklı mallar gerçekleşen değerleri bulunamadı.",
+ "baski": "NY öncesi baskı",
+ "derleme_notu": "NY öncesi tarama 24 Ara 2026 15:45–16:10 TR (07:45–08:10 ET). Her satırın kaynağı yanında. Saatler ET → TR (+8, ABD kış saati). VERİ UYARISI: veri 12:47 UTC'de yeniden çekildi ama Yahoo 5 dk serisi 04:55 UTC'de (23:55 ET) kesiliyor; paneldeki fiyat, gece high/low ve seviye uzaklıkları o saate ait. Yahoo günlük NQ barı (24 Ara) daha güncel: H 28,273.5 / L 28,057.75 / son 28,217.5 → ofsetle US100 ≈27,934 (gece aralığı şimdiye kadar ≈216 puan ≈0.39 ATR, 'dar gece' senaryosuna yakın). GC günlük: H 3,677.6 / L 3,621.4 (≈56 $ ≈0.97 ATR). Sağlama: US100 27,868.8 = NQ 28,152.0 (son M5) + ofset −283.2 ✓ ama M5 bayat; NDX son kapanışı 27,865.0'a göre +%0.01 ✓; ATR14 548.1, NDX son 14 gün (high−low) ort. 534.5 (+%2.6) ✓. Temizlenen bar NQ 2, GC 2. Altın ofseti 38 günlük, yaklaşık. Aralık bandı 'ön tahmin' (gece seansı sürüyor) ve bugünün YARIM GÜN RTH'sini (09:30–13:00 ET) hesaba katmıyor — model tam gün varsayar.",
  "bugun_bayraklar": {
-  "ev_major": 1,
+  "ev_major": 0,
   "ev_fomc": 0,
   "ev_cpi": 0,
   "ev_nfp": 0
  },
  "ozet": [
-  "KARNE US100: gerçekleşen RTH aralığı 465 puan (27,411–27,876); NY baskısı bandı %50 [305–511] İÇİNDE, %80 [246–662] İÇİNDE (medyan tahmin 392). Gece high (27,646) kırıldı, gece low (27,295) kırılmadı; önceki gün high (27,983) ve low (27,283) kırılmadı. RTH kapanışı ≈27,852, günün tepesine yakın.",
-  "KARNE XAU: gerçekleşen RTH aralığı 56.5 $ (3,578–3,635); bant %50 [35.4–59.9] İÇİNDE, %80 [28.5–78.6] İÇİNDE (medyan 45.3). Gece low (3,585) ve önceki gün low (3,580) aşağı, gece high (3,625) yukarı kırıldı; önceki gün high (3,643) kırılmadı. Not: NY baskısında gece aralığı henüz tamamlanmamıştı (bant 'ön tahmin').",
-  "BUGÜN NE OLDU: Kasım çekirdek PCE a/a +%0.2 (bkl. +%0.2), y/y %3.4 (bkl. %3.3, Kasım 2023'ten beri en yüksek); manşet y/y %3.8 (bkl. %3.7). 3Ç GDP %4.3. Yeni konut satışları 562 bin (bkl. ≈650 bin, 2022'den beri en düşük; Ekim 701 binden 632 bine revize). Ocak'ta 25 bp artış olasılığı CME FedWatch'a göre %82.7 (Yahoo). Nasdaq Composite +%1.14, S&P 500 +%0.82; Nvidia +%4.4, Anthropic +%10.9.",
-  "PİYASA KAPANIŞ: 10Y %5.03, DXY 106.3, VIX 15.7 (−%9.6), VXN 21.1; Brent 88.3 $ (−%6.0), WTI 81.2 $ (−%3.7); altın vadeli 3,638.5 (+%0.9). Çip ihracat yasası (S. 6088) hâlâ Trump'ın masasında; Yahoo, Trump'ın imza konusunda tereddüt ettiğini aktarıyor.",
-  "YARIN (Per 24 Ara): önemli ABD verisi yok. ABD hisse piyasaları 21:00 TR (13:00 ET) erken kapanış, tahvil piyasası 22:00 TR (14:00 ET; SIFMA önerisi), Londra 15:30 TR (12:30 UK) kapanış; Almanya/İtalya/İsviçre kapalı. BoJ Ueda konuşması (saat bulunamadı). CME vadeli saatleri kaynaklarda bulunamadı — FTM/MT5 seans saatlerini kontrol et. Cuma 25 Ara Noel: ABD piyasaları kapalı."
+  "BUGÜN VERİ GÜNÜ DEĞİL: önemli ABD verisi ve bilanço yok (Yahoo: takvimler 'neredeyse boş'). Haftalık işsizlik başvuruları Çarşamba açıklandı (181 bin, bkl. 190 bin; Mitrade).",
+  "YARIM GÜN: NYSE/Nasdaq 21:00 TR (13:00 ET) kapanır; CME endeks vadelileri (NQ/ES) 21:15 TR (13:15 ET), metaller (GC) 21:45 TR (13:45 ET; financecalendar 21:30 TR diyor), altın settlement 20:30 TR; tahvil 22:00 TR. CME akşam seansı yok; Cuma 25 Ara tümüyle kapalı, Pazar 28 Ara 02:00 TR (18:00 ET Paz) açılış (LPF). FTM/MT5 CFD saatlerini platformdan kontrol et — likidite ince, spread genişleyebilir.",
+  "GECE: vadeliler hafif artıda — Reuters 05:11 ET'de Nasdaq-100 E-mini +%0.3; NQ günlük barı 28,217.5 (≈US100 27,934). ABD–Çin ateşkesinin 6 ay uzatıldığı bildirildi (Çin teyidi yok); Trump çip ihracat yasasını (S. 6088) henüz imzalamadı/veto etmedi, Pekin karşı önlem tartışıyor. Altın vadeli ≈3,656–3,677 bandında, spot 06:00 ET'de 3,647 (+%0.84). 10Y %5.03, VIX 15.6.",
+  "Fed: Ocak'ta 25 bp artış büyük ölçüde fiyatlı (CME FedWatch, Reuters; dün %82.7). Bugün takvimde Fed konuşması bulunamadı.",
+  "BEKLENEN RTH ARALIĞI (%80, ön tahmin, tam gün varsayımı): US100 248–665 puan (medyan 394); XAU 28.1–77.3 $ (medyan 44.5). Bugün RTH 3.5 saat olduğundan gerçekleşen aralık modelin varsaydığından dar kalabilir (betimsel not, ölçülmedi). 0.25 ATR stop: US100 137 puan → 0.01 lotta risk 27.4 $, 25 $'a SIĞMIYOR; XAU 14.5 $ → 0.01 lotta 14.6 $, SIĞIYOR."
  ],
  "takvim_bugun": [
   {
-   "tr": "15:30",
-   "et": "07:30",
-   "olay": "Londra Borsası erken kapanış (12:30 UK)",
+   "tr": "20:30",
+   "et": "12:30",
+   "olay": "COMEX altın settlement (erken)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "Almanya, İtalya, İsviçre piyasaları kapalı",
-   "kaynak": "money365 · Newsquawk",
-   "url": "https://www.money365.market/articles/week-ahead-gdp-pce-christmas-trading-hours"
+   "not": "Gold TAS 12:30 ET (11:30 CT) kapanır",
+   "kaynak": "LPF (CME'ye atıfla)",
+   "url": "https://lpfutures.com/christmas-new-year-2026-futures-trading-hours/"
   },
   {
    "tr": "21:00",
@@ -33,124 +33,132 @@
    "beklenti": "—",
    "onceki": "—",
    "onem": "orta",
-   "not": "Opsiyonlar 13:15 ET. CME vadeli saatleri bulunamadı",
-   "kaynak": "money365",
-   "url": "https://www.money365.market/articles/week-ahead-gdp-pce-christmas-trading-hours"
+   "not": "Hisse opsiyonları 13:15 ET",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+  },
+  {
+   "tr": "21:15",
+   "et": "13:15",
+   "olay": "CME endeks vadelileri (NQ/ES) erken kapanış",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "Akşam seansı yok; açılış Paz 18:00 ET (Pzt 02:00 TR)",
+   "kaynak": "LPF (CME'ye atıfla)",
+   "url": "https://lpfutures.com/christmas-new-year-2026-futures-trading-hours/"
+  },
+  {
+   "tr": "21:45",
+   "et": "13:45",
+   "olay": "CME metal/enerji vadelileri (GC) erken kapanış",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "orta",
+   "not": "financecalendar 13:30 ET diyor; çelişkili",
+   "kaynak": "LPF · financecalendar",
+   "url": "https://lpfutures.com/christmas-new-year-2026-futures-trading-hours/"
   },
   {
    "tr": "22:00",
    "et": "14:00",
-   "olay": "ABD tahvil piyasası erken kapanış (SIFMA önerisi)",
+   "olay": "ABD tahvil piyasası erken kapanış (SIFMA)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
    "not": "",
-   "kaynak": "financecalendar",
-   "url": "https://www.financecalendar.com/event/bond-market-christmas-eve-2026-early-close/"
-  },
-  {
-   "tr": "—",
-   "et": "—",
-   "olay": "BoJ Başkanı Ueda konuşması",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "Saat bulunamadı",
-   "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
-  },
-  {
-   "tr": "—",
-   "et": "—",
-   "olay": "Japonya Tokyo TÜFE (Ara) ve işsizlik (Kas)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "düşük",
-   "not": "Saat ve beklenti bulunamadı",
-   "kaynak": "Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
   }
  ],
  "takvim_hafta": [
   {
    "gun": "Per 24 Ara",
    "etiket": "Olay riski",
-   "olaylar": "Önemli ABD verisi yok · ABD hisse 21:00 TR (13:00 ET) erken kapanış · tahvil 22:00 TR (14:00 ET) · Londra 15:30 TR kapanış · BoJ Ueda konuşması (saat —) · ince likidite"
+   "olaylar": "Veri yok · yarım gün: hisse 21:00 TR, NQ 21:15 TR, GC 21:45 TR kapanış · ince likidite"
   },
   {
    "gun": "Cum 25 Ara",
    "etiket": "Normal",
-   "olaylar": "Noel: ABD ve Avrupa piyasaları kapalı · FTM/MT5 seans saatlerini kontrol et"
+   "olaylar": "Noel: ABD/Avrupa ve CME kapalı · FTM/MT5 seans saatlerini kontrol et"
   }
  ],
- "takvim_notu": "Yarın önemli ABD verisi yok (money365). Bugünkü verilerin gerçekleşenleri özette. İşsizlik başvuruları günü: money365 ve ThriveInMarkets Çarşamba, Newsquawk (18 Ara) Perşembe diyor; gerçekleşen bulunamadı. CME vadeli (NQ/GC) 24–25 Ara saatleri kaynaklarda bulunamadı.",
+ "takvim_notu": "CME metal kapanışı: LPF 12:45 CT (13:45 ET), financecalendar 12:30 CT (13:30 ET). financecalendar 'akşam yeniden açılış' da diyor, LPF ve aynı sitenin kendi Pazar açılış satırı bununla çelişiyor. ABD–Çin ateşkesi: Reuters (24 Ara) 6 ay uzatıldı diyor, StockAnalysis (22 Ara) 10 Ocak bitiş diyordu.",
  "basliklar": [
   {
-   "baslik": "Çekirdek PCE yıllıkta %3.4'e çıktı",
-   "ozet": "Kasım çekirdek PCE aylıkta beklentiyle aynı geldi ama yıllık oran beklentinin bir puan üstünde, 2023 sonundan beri en yüksek seviyede. Ocak artış fiyatlaması %80'lerde kaldı.",
+   "baslik": "Vadeliler Noel arifesinde hafif artıda",
+   "ozet": "Nasdaq-100 ve S&P vadelileri sabah %0.2–0.3 yukarıda; üç endeks ikinci haftalık kazanca gidiyor. Santa Claus rallisi penceresi 24 Ara–5 Oca.",
+   "etki": "US100",
+   "kaynak": "Reuters via Yahoo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
+  },
+  {
+   "baslik": "ABD–Çin ateşkesi uzatıldı haberi",
+   "ozet": "Reuters'a göre taraflar ateşkesi altı ay uzatmayı kabul etti; Çin hemen teyit etmedi. Pekin ise yeni çip yasasına misilleme seçeneklerini tartışıyor.",
    "etki": "İkisi",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "kaynak": "Reuters via Yahoo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
   },
   {
-   "baslik": "Teknoloji toparlandı, Nasdaq %1.1 yükseldi",
-   "ozet": "Dünkü düşüşün ardından Nvidia %4.4, Anthropic %10.9 yükseldi; Anthropic Nasdaq-100'ün en iyisi oldu. Anthropic'te ikinci lock-up dalgası 5 Ocak'ta.",
+   "baslik": "Çip ihracat yasası Trump'ın masasında",
+   "ozet": "Kongre'den oybirliğiyle geçen S. 6088 gelişmiş AI çiplerinin ve ekipmanın Çin'e satışını kısıtlıyor; Trump henüz imzalamadı ya da veto etmedi. Çin Ticaret Bakanlığı karşı önlem sözü verdi.",
    "etki": "US100",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "kaynak": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
   },
   {
-   "baslik": "Yeni konut satışları 4 yılın dibinde",
-   "ozet": "Kasım yeni konut satışları 562 bine indi, beklentinin belirgin altında; Ekim de aşağı revize edildi.",
-   "etki": "Bağlam",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-  },
-  {
-   "baslik": "Petrol sert düştü",
-   "ozet": "Brent günü yaklaşık %6, WTI %3.7 düşüşle kapattı (veri seti). Haber akışında Hürmüz kaynaklı başlıklar da var; yön kaynaklar arasında net değil.",
-   "etki": "Bağlam",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-  },
-  {
-   "baslik": "Çip ihracat yasası imzasız bekliyor",
-   "ozet": "Kongre'den geçen S. 6088 Trump'ın masasında; Yahoo Trump'ın imza konusunda isteksiz göründüğünü aktarıyor.",
+   "baslik": "Çip endeksi haftada %3'ten fazla geride",
+   "ozet": "Philadelphia yarı iletken endeksi Çarşamba kapanışına kadar haftada %3'ü aşkın düştü; Nvidia geride kaldı, S&P Global Nvidia'nın uzun vadeli notunu indirdi. Nadir toprak hisseleri sert geri çekildi.",
    "etki": "US100",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "kaynak": "Reuters via Yahoo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
   },
   {
-   "baslik": "Altın günü yukarıda kapattı",
-   "ozet": "Altın vadeli %0.9 yükselişle 3,638 civarında; 10Y %5.03'te yüksek kalmaya devam ediyor.",
+   "baslik": "Altın toparlanıyor",
+   "ozet": "Spot altın 06:00 ET'de 3,647 $ ile önceki kapanışa göre %0.8 yukarıda. Arka planda yüksek çekirdek PCE, Ocak artış fiyatlaması ve iki yılın zirvesine yakın dolar var.",
    "etki": "XAU",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "kaynak": "USA Today via Yahoo · Mitrade",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html"
   },
   {
-   "baslik": "Noel haftası: kısa seans ve tatil",
-   "ozet": "Perşembe ABD hisse piyasası 13:00 ET'de, tahvil 14:00 ET'de kapanıyor; Cuma ABD ve Avrupa kapalı.",
+   "baslik": "Petrol düşüşte kaldı",
+   "ozet": "WTI Trump'ın yakın vadede İran'a saldırı olmayacağı sinyalinin ardından Çarşamba %3.6 düştü; sabah 81 $ civarında yatay.",
+   "etki": "Bağlam",
+   "kaynak": "Mitrade",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
+  },
+  {
+   "baslik": "Kısa seans ve uzun tatil",
+   "ozet": "Hisseler 13:00 ET, tahviller 14:00 ET'de kapanıyor; Cuma tüm ABD piyasaları ve CME kapalı, işlem Pazar akşamı yeniden başlıyor.",
    "etki": "İkisi",
-   "kaynak": "money365",
-   "url": "https://www.money365.market/articles/week-ahead-gdp-pce-christmas-trading-hours"
+   "kaynak": "Yahoo Finance · LPF",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
   }
  ],
  "pozisyon": [
   {
    "ad": "COT · Altın, managed money net",
+   "deger": "+107,629 kontrat",
+   "degisim": "—",
+   "tarih": "14 Ara",
+   "kaynak": "GoldSilver (CFTC)",
+   "url": "https://goldsilver.com/industry-news/goldsilver-news/cftc-gold-silver-positioning-reports/"
+  },
+  {
+   "ad": "COT · Altın, managed money net (önceki baskıdan)",
    "deger": "+106,910 kontrat",
-   "degisim": "haftalık −719",
+   "degisim": "−719",
    "tarih": "16 Ara",
    "kaynak": "MeltValue (CFTC)",
    "url": "https://meltvalue.com/cot-report/gold"
   },
   {
-   "ad": "COT · Altın, büyük spekülatör (non-commercial) net",
-   "deger": "+168,557 kontrat",
-   "degisim": "haftalık +844",
-   "tarih": "16 Ara",
-   "kaynak": "MeltValue (CFTC)",
-   "url": "https://meltvalue.com/cot-report/gold"
+   "ad": "CNN Fear & Greed",
+   "deger": "40 (Korku)",
+   "degisim": "önceki 44",
+   "tarih": "21 Ara",
+   "kaynak": "Benzinga",
+   "url": "https://www.benzinga.com/node/64365740"
   },
   {
    "ad": "AAII anketi",
@@ -161,21 +169,13 @@
    "url": "https://www.aaii.com/sentiment-survey"
   },
   {
-   "ad": "CNN Fear & Greed",
-   "deger": "23 (Aşırı korku)",
-   "degisim": "önceki 24",
-   "tarih": "16 Ara (haftanın rallisinden önce)",
-   "kaynak": "Benzinga",
-   "url": "https://www.benzinga.com/node/64236173"
-  },
-  {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak'ta 25 bp artış %82.7 (CME FedWatch)",
-   "degisim": "sabah ≈%83",
-   "tarih": "23 Ara",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+   "deger": "Ocak'ta 25 bp artış büyük ölçüde fiyatlı",
+   "degisim": "23 Ara %82.7",
+   "tarih": "24 Ara",
+   "kaynak": "Reuters via Yahoo (CME FedWatch)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
   }
  ],
- "pozisyon_notu": "COT, AAII ve Fear & Greed önceki baskılardan taşındı (yeni COT tatil nedeniyle kaymış olabilir, teyit edilmedi). Nasdaq 100 COT ve opsiyon ima hareketi bulunamadı."
+ "pozisyon_notu": "CFTC 16 Ara'dan beri COT'u haftada iki kez yayımlıyor (Çar ve Cum 15:30 ET); 25 Ara tatil yayını teyit edilemedi. AAII önceki baskıdan taşındı. Nasdaq 100 COT ve opsiyon ima haftalık hareket bulunamadı."
 }
