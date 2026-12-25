@@ -1,6 +1,6 @@
 {
- "baski": "NY öncesi baskı",
- "derleme_notu": "NY baskısı taraması 25 Ara 2026 15:45–16:00 TR (07:45–08:00 ET). Her satırın kaynağı yanında. Bugün Noel: ABD ve CME kapalı; yeni veri yok (son bar 24 Ara 13:00 ET). Takvim, başlıklar ve pozisyon verileri 24 Ara gün sonu baskısından taşındı; 25 Ara için yeni haber bulunamadı. Sağlama: US100 27,984.1 = NQ M5 28,267.25 + ofset −283.1 ✓; NDX kapanış 28,003.5'e göre −%0.07 ✓; ATR14 548.1 (gün sonu baskısında NDX 14 gün ort. 534.5, +%2.6) ✓. Temizlenen bar NQ 2, GC 2.",
+ "baski": "Gün sonu baskısı",
+ "derleme_notu": "Gün sonu taraması 26 Ara 2026 00:40–00:50 TR (25 Ara 16:40–16:50 ET). Her satırın kaynağı yanında. Bugün Noel: ABD ve CME kapalı; veri akışı 21:42 UTC'de yeniden çalıştırıldı, yeni bar yok (son bar 24 Ara 13:00 ET). 25 Ara için yeni piyasa haberi veya önümüzdeki haftanın veri saatleri için yeni kaynak bulunamadı; takvim, başlıklar ve pozisyon önceki baskılardan taşındı.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,20 +8,20 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "BUGÜN (Cum 25 Ara) NOEL: ABD hisse, CME vadelileri (NQ, GC) ve tahvil piyasası kapalı; veri yok. Veri günü değil. FTM/MT5'te US100 ve XAUUSD sembol saatlerini platformdan kontrol et; açık olsa bile likidite çok düşük, spread geniş olabilir.",
-  "Gece değişen bir şey yok: 25 Ara için yeni piyasa haberi bulunamadı. Son kapanışlar (24 Ara yarım gün): NDX 28,003.5 (+%0.50), US100 ≈27,984; XAUUSD ≈3,643 (spot 15:31 NY'de 3,635.80 $). ABD–Çin ateşkesinin 10 Temmuz'a uzatılması Çin'ce teyit edildi.",
-  "SONRAKİ SEANS: CME açılışı Pzt 28 Ara 02:00 TR (Paz 18:00 ET), hafta sonu gap riski; 28 Ara Londra kapalı. Haftanın ana olayı Çar 30 Ara 22:00 TR FOMC tutanakları (Olay riski). Diğer veriler ikincil, saatleri teyit edilemedi. 1 Oca kapalı.",
-  "ARALIK (referans, %80): US100 231–621 puan (medyan 367), XAU 24.5–67.5 $ (medyan 38.9). Bugün seans olmadığı için bu bant hiçbir seansa uygulanmaz; Pazartesi için gece aralığı oluşunca yeniden hesaplanmalı (model Pazartesi etkisini de ayrıca alıyor). 0.25 ATR stop: US100 137 puan → 0.01 lotta risk 27.4 $, 25 $'a SIĞMIYOR; XAU 14.5 $ → 0.01 lotta 14.6 $, sığıyor."
+  "KARNE (Cum 25 Ara): Bugün Noel tatili, ABD hisse ve CME vadelileri kapalıydı; RTH seansı olmadığı için gerçekleşen RTH aralığı yok (—). %50/%80 bant karşılaştırması, önceki gün ve gece high/low kırılımı uygulanamaz. Veride 24 Ara 13:00 ET'den sonra bar yok.",
+  "Gece/gün içinde değişen bir şey yok: 25 Ara için yeni piyasa haberi bulunamadı. Son kapanışlar (24 Ara yarım gün): NDX 28,003.5, US100 ≈27,984; XAU spot 3,635.80 $ (24 Ara 15:31 NY).",
+  "YARIN (Cmt 26 Ara) ve Pazar gündüz: piyasa kapalı, takvimde olay yok. Sonraki seans: CME açılışı Pzt 28 Ara 02:00 TR (Paz 27 Ara 18:00 ET) — hafta sonu gap riski; 28 Ara Londra kapalı.",
+  "HAFTA: Ana olay Çar 30 Ara 22:00 TR (14:00 ET) FOMC tutanakları (Olay riski). Pzt mal ticaret dengesi/toptan stoklar, Sal Case-Shiller, Per haftalık başvurular — saatleri teyit edilemedi (—). 1 Oca Yılbaşı tatili."
  ],
  "takvim_bugun": [
   {
    "tr": "—",
    "et": "—",
-   "olay": "25 Ara Cuma: Noel — ABD hisse, CME vadelileri ve tahvil piyasası kapalı",
+   "olay": "Cmt 26 Ara – Paz 27 Ara gündüz: piyasa kapalı, olay yok",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "orta",
-   "not": "FTM/MT5 CFD saatleri brokera göre değişir; platformdan kontrol et",
+   "onem": "düşük",
+   "not": "FTM/MT5 CFD saatlerini platformdan kontrol et",
    "kaynak": "GSM · MQL5 blog",
    "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
   },
@@ -33,7 +33,7 @@
    "onceki": "—",
    "onem": "orta",
    "not": "Hafta sonu gap riski; 28 Ara İngiltere tatili (Londra kapalı)",
-   "kaynak": "MQL5 blog (CME'ye atıfla) · Thrive",
+   "kaynak": "MQL5 blog (CME'ye atıfla)",
    "url": "https://www.mql5.com/en/blogs/post/785308"
   },
   {
@@ -54,17 +54,12 @@
    "beklenti": "—",
    "onceki": "—",
    "onem": "yüksek",
-   "not": "Haftanın ana olayı; aynı gün Chicago PMI (saat bulunamadı)",
-   "kaynak": "Financecalendar · MQL5 blog",
+   "not": "Haftanın ana olayı",
+   "kaynak": "Financecalendar",
    "url": "https://www.financecalendar.com/fomc-minutes/"
   }
  ],
  "takvim_hafta": [
-  {
-   "gun": "Cum 25 Ara",
-   "etiket": "Normal",
-   "olaylar": "Noel: ABD ve CME kapalı · FTM/MT5 saatlerini kontrol et"
-  },
   {
    "gun": "Pzt 28 Ara",
    "etiket": "Normal",
