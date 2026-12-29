@@ -1,210 +1,43 @@
 {
  "baski": "NY öncesi baskı",
- "derleme_notu": "NY öncesi tarama 28 Ara 2026 15:45–16:10 TR (07:45–08:10 ET). Her satırın kaynağı yanında. Veri akışı 12:47 UTC'de yenilendi (son bar 07:35 ET). Aralık bandı ön tahmin: model gece aralığını RTH açılışında (09:30 ET = 17:30 TR) tamamlanmış sayıyor.",
- "bugun_bayraklar": {
-  "ev_major": 0,
-  "ev_fomc": 0,
-  "ev_cpi": 0,
-  "ev_nfp": 0
- },
+ "derleme_notu": "NY öncesi tarama 29 Ara 2026 15:45–16:05 TR (07:45–08:05 ET). Her satırın kaynağı yanında. Veri akışı 12:47 UTC'de yenilendi (son bar 07:35 ET). Aralık bandı ön tahmin: gece seansı RTH açılışında (09:30 ET = 17:30 TR) tamamlanıyor; bu baskı saatinde 'kesin' bant hesaplanamaz.",
+ "bugun_bayraklar": {"ev_major": 0, "ev_fomc": 0, "ev_cpi": 0, "ev_nfp": 0},
  "ozet": [
-  "GECE: ABD, 02:00 ET'de (10:00 TR) Havana Limanı'ndaki bir askeri tesise ve tersaneye 'sınırlı' hava saldırısı düzenledi. Beyaz Saray ek saldırı planlamadığını söylüyor, ancak Küba karşılık verirse durumun değişebileceğini ekliyor. Risk iştahı zayıf: NQ yaklaşık −%1.1, VIX 17.2 (+%16), Brent/WTI +%0.2–0.8, DXY 106.4 ile 21 ayın zirvesine yakın.",
-  "ÇİP: Trump, Pazar günü Çin'e gelişmiş çip ihracatını kısıtlayan yasayı imzalamayacağını söyledi; yasa imzasız yürürlüğe girecek. Çin 'kararlı karşı önlem' sözü verdi (nadir toprak kısıtı riski). Yarı iletken hisseleri vadelilerdeki düşüşe öncülük ediyor.",
-  "ALTIN: Spot yaklaşık 3,600 $ (−%0.8–1.1); jeopolitik habere rağmen düştü. Güçlü dolar ve Ocak'ta Fed faiz artışı beklentisi (~%85) bağlam oluşturuyor. Londra bugün kapalı, LBMA fiyatlaması yok; likidite sığ.",
-  "BUGÜN veri günü DEĞİL (major yok): 16:30 TR mal ticaret dengesi ve stoklar, 18:30 TR Dallas Fed imalat, 21:00 TR 2Y/5Y tahvil ihalesi. Haftanın ana olayı Çar 30 Ara 22:00 TR FOMC tutanakları; Per 31 Ara 16:30 TR başvurular; Cum 1 Oca piyasalar kapalı.",
-  "ARALIK (%80, ön tahmin, gece sürüyor): US100 RTH ~249–668 puan (medyan 395), ATR14 548 (yüksek rejim, 2Y %88 persentil). 0.25 ATR stop ≈137 puan → 0.01 lotta 27.4 $, 25 $'a SIĞMIYOR. XAU RTH ~24–67 $ (medyan 38), ATR14 58.0. 0.25 ATR stop ≈14.5 $ → 0.01 lotta 14.6 $, 25 $'a sığıyor."
+  "BUGÜN veri günü DEĞİL (major yok): 17:00 TR Case-Shiller ve FHFA konut fiyatları (Eki), 18:30 TR Dallas Fed hizmet endeksi, 21:00 TR 7 yıllık 44 mlr $ tahvil ihalesi, 00:30 TR API petrol stokları. Fed konuşmacısı yok. Haftanın ana olayı Çar 30 Ara 22:00 TR FOMC tutanakları; Cum 1 Oca piyasalar kapalı.",
+  "GECE: Vadeliler hafif ekside; NQ yaklaşık −%0.3, ES −%0.15 (06:30–07:45 ET kaynakları; bir kaynak 05:00 ET'de NQ +%0.2 veriyordu). Asya pozitif (Nikkei +%1.4, Kospi +%1.9). 10Y getiri %5.04–5.08 bandında; VIX ~15.9. Küba cephesinde yeni saldırı yok, Trump olası Küba karşılığına sert yanıt uyarısını yineledi.",
+  "ÇİP: İmzasız yürürlüğe giren Çin'e çip ihracat kısıtı yasası gündemde; yarı iletkenlerde (MU, AMD, INTC) premarket ~−%1. Çin'den somut karşı önlem henüz açıklanmadı.",
+  "ALTIN: Spot ~3,595–3,605 $ (dünkü >%1 düşüşün ardından yatay); DXY ~106.4 ile 21 ayın zirvesine yakın, piyasa Ocak'ta 25 bp Fed artışını ~%85 fiyatlıyor. Hürmüz yakınında iki tankere saldırı haberi petrolü destekliyor (WTI ~80.5–81 $). Londra bugün açık.",
+  "ARALIK (%80, ön tahmin, gece sürüyor): US100 RTH ~226–607 puan (medyan 359), ATR14 535 (yüksek rejim). 0.25 ATR stop ≈134 puan → 0.01 lotta 26.7 $, 25 $'a SIĞMIYOR. XAU RTH ~25–69 $ (medyan 40), ATR14 53.5. 0.25 ATR stop ≈13.4 $ → 0.01 lotta 13.4 $ (komisyon dahil), 25 $'a sığıyor."
  ],
  "takvim_bugun": [
-  {
-   "tr": "10:00",
-   "et": "02:00",
-   "olay": "ABD'nin Küba'ya 'hassas' saldırısı (Havana Limanı)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "yüksek",
-   "not": "Gerçekleşti. FAA, ABD operatörlerinin Küba hava sahasına girişini 14:00 ET'ye kadar yasakladı",
-   "kaynak": "Company Chronicle (CBS'e atıfla)",
-   "url": "https://thecompanychronicle.com/story/us-strikes-cuba-havana-oil-gold-futures-december-28-2026"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Öncü mal ticaret dengesi (Kas)",
-   "beklenti": "−145.7 mlr $",
-   "onceki": "−149.5 mlr $",
-   "onem": "orta",
-   "not": "Yahoo beklenti −145.6, önceki −149.7; Substack/TE beklenti −145.8",
-   "kaynak": "Investing.com",
-   "url": "https://ph.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-2768695"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Toptan stoklar (Kas, öncü)",
-   "beklenti": "%0.5",
-   "onceki": "%1.0",
-   "onem": "düşük",
-   "not": "Yahoo beklenti %0.6",
-   "kaynak": "Investing.com · Substack",
-   "url": "https://ph.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-2768695"
-  },
-  {
-   "tr": "16:30",
-   "et": "08:30",
-   "olay": "Perakende stoklar (Kas)",
-   "beklenti": "%0.5",
-   "onceki": "%0.8",
-   "onem": "düşük",
-   "not": "Yahoo'dan; Investing ex-auto önceki %0.6",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-  },
-  {
-   "tr": "18:30",
-   "et": "10:30",
-   "olay": "Dallas Fed imalat endeksi (Ara)",
-   "beklenti": "4.5",
-   "onceki": "6.8",
-   "onem": "düşük",
-   "not": "Beklenti yalnız Yahoo'da",
-   "kaynak": "Yahoo · Investing.com",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-  },
-  {
-   "tr": "21:00",
-   "et": "13:00",
-   "olay": "2 yıllık (69 mlr $) ve 5 yıllık (70 mlr $) tahvil ihaleleri",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "orta",
-   "not": "10Y ~%5.0 civarında",
-   "kaynak": "eOption",
-   "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/"
-  },
-  {
-   "tr": "23:30",
-   "et": "15:30",
-   "olay": "CFTC COT (tatil nedeniyle gecikmeli)",
-   "beklenti": "—",
-   "onceki": "—",
-   "onem": "düşük",
-   "not": "",
-   "kaynak": "Investing.com",
-   "url": "https://ph.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-2768695"
-  }
+  {"tr": "16:55", "et": "08:55", "olay": "Redbook perakende satışlar (haftalık, YoY)", "beklenti": "—", "onceki": "%11.6", "onem": "düşük", "not": "", "kaynak": "TipRanks", "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"},
+  {"tr": "17:00", "et": "09:00", "olay": "S&P/Case-Shiller 20 şehir konut fiyatları (Eki, YoY)", "beklenti": "%2.4", "onceki": "%2.6", "onem": "orta", "not": "MoM beklenti −%0.2, önceki −%0.5", "kaynak": "TipRanks · Macro Bullseye", "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"},
+  {"tr": "17:00", "et": "09:00", "olay": "FHFA konut fiyat endeksi (Eki, YoY)", "beklenti": "%1.7", "onceki": "%2.5", "onem": "düşük", "not": "MoM beklenti −%0.1", "kaynak": "TipRanks", "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"},
+  {"tr": "18:30", "et": "10:30", "olay": "Dallas Fed hizmet sektörü endeksi (Ara)", "beklenti": "−1", "onceki": "−2.1", "onem": "düşük", "not": "Hizmet gelirleri beklenti 5, önceki 4.5", "kaynak": "TipRanks", "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"},
+  {"tr": "21:00", "et": "13:00", "olay": "7 yıllık tahvil ihalesi (44 mlr $)", "beklenti": "—", "onceki": "%4.708", "onem": "orta", "not": "İkincil piyasada 7Y ~%4.97", "kaynak": "TipRanks · Macro Bullseye", "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"},
+  {"tr": "00:30", "et": "16:30", "olay": "API ham petrol stokları (25 Ara haftası)", "beklenti": "—", "onceki": "+2.484 mn varil", "onem": "düşük", "not": "TR saatiyle 30 Ara", "kaynak": "TipRanks", "url": "https://www.tipranks.com/news/sp-case-shiller-home-prices-treasury-auction-and-api-oil-data-lead-tuesdays-u-s-economic-calendar"}
  ],
  "takvim_hafta": [
-  {
-   "gun": "Pzt 28 Ara",
-   "etiket": "Olay riski",
-   "olaylar": "Veri günü değil · Küba saldırısı (jeopolitik) · Londra kapalı · 16:30 TR mal ticaret dengesi · 18:30 Dallas Fed · 21:00 2Y/5Y ihale"
-  },
-  {
-   "gun": "Sal 29 Ara",
-   "etiket": "Normal",
-   "olaylar": "17:00 TR FHFA ve Case-Shiller (Eki) · 21:00 7Y ihale"
-  },
-  {
-   "gun": "Çar 30 Ara",
-   "etiket": "Olay riski",
-   "olaylar": "17:45 TR Chicago PMI (önceki 57.4) · 18:30 EIA petrol stokları · 22:00 FOMC tutanakları (8–9 Ara)"
-  },
-  {
-   "gun": "Per 31 Ara",
-   "etiket": "Normal",
-   "olaylar": "16:30 TR haftalık başvurular (beklenti 185 bin, önceki 181 bin) · tahvil 22:00 TR erken kapanış (SIFMA) · hisse saatleri teyit edilmedi"
-  },
-  {
-   "gun": "Cum 1 Oca",
-   "etiket": "Normal",
-   "olaylar": "Yılbaşı: ABD hisse ve tahvil kapalı, LBMA yok"
-  }
+  {"gun": "Sal 29 Ara", "etiket": "Normal", "olaylar": "17:00 TR Case-Shiller/FHFA · 18:30 Dallas Fed hizmet · 21:00 7Y ihale · 00:30 API"},
+  {"gun": "Çar 30 Ara", "etiket": "Olay riski", "olaylar": "17:45 TR Chicago PMI (önceki 57.4) · 18:30 EIA petrol stokları · 22:00 FOMC tutanakları (8–9 Ara)"},
+  {"gun": "Per 31 Ara", "etiket": "Normal", "olaylar": "16:30 TR haftalık başvurular (beklenti 185 bin, önceki 181 bin) · tahvil 22:00 TR erken kapanış (SIFMA) · hisse saatleri teyit edilmedi"},
+  {"gun": "Cum 1 Oca", "etiket": "Normal", "olaylar": "Yılbaşı: ABD hisse ve tahvil kapalı, LBMA yok"}
  ],
- "takvim_notu": "Mal ticaret dengesi beklentisi kaynaklara göre −145.6/−145.7/−145.8 mlr $; önceki −149.5 (Investing) ve −149.7 (Yahoo). Spot altın referansları çelişiyor: 24 Ara kapanışı 3,637 $ (VuFine) ve 3,623.8 $ (USA TODAY/Yahoo). Pending home sales tarihi bulunamadı. FOMC tutanak saati (14:00 ET) iki kaynakta aynı.",
+ "takvim_notu": "Macro Bullseye bugün 10:00 ET Conference Board tüketici güveni listeliyor; ancak Aralık verisi 22 Ara'da açıklandı (92.2), bu yüzden takvime eklenmedi. Bir kaynak (Premarket Daily) 'major ABD verisi yok' diyor, TipRanks yukarıdaki düşük önemli verileri listeliyor. Spot altın kaynaklara göre 3,595–3,619 $; NQ yönü kaynaklar arasında farklı saatlerde çelişiyor.",
  "basliklar": [
-  {
-   "baslik": "ABD, Küba'da Havana Limanı'nı vurdu",
-   "ozet": "F-35'lerle yapılan saldırı, Beyaz Saray'a göre Küba'nın İHA ve füze programını hedef aldı; Küba 1 yaralı bildirdi ve saldırıyı hukuka aykırı buldu. Trump, Küba karşılık verirse çok daha sert yanıt verileceği uyarısında bulundu.",
-   "etki": "İkisi",
-   "kaynak": "Company Chronicle · Yahoo Finance",
-   "url": "https://thecompanychronicle.com/story/us-strikes-cuba-havana-oil-gold-futures-december-28-2026"
-  },
-  {
-   "baslik": "Trump çip ihracat yasasını imzalamayacak, yasa yine de yürürlüğe giriyor",
-   "ozet": "10 günlük süre Kongre dağılmadan dolduğu için yasa imzasız yürürlüğe giriyor. Çin karşı önlem sözü verdi; nadir toprak kısıtının çip hisselerini vurabileceği yorumu yapılıyor.",
-   "etki": "US100",
-   "kaynak": "Yahoo Finance · GoodReturns",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-  },
-  {
-   "baslik": "Vadeliler ekside, VIX sıçradı",
-   "ozet": "07:35 ET'de NQ −%1.1, ES −%0.6, YM −%0.4. VIX 17.2 ile %16 yükseldi.",
-   "etki": "US100",
-   "kaynak": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-  },
-  {
-   "baslik": "Dolar 21 ayın zirvesine yakın, altın %1 düşüşte",
-   "ozet": "DXY yaklaşık %0.2 artışla 106.37'ye çıktı. Spot altın yaklaşık 3,600 $'a geriledi, Bitcoin %3.7 düştü.",
-   "etki": "XAU",
-   "kaynak": "The National (Reuters'a atıfla)",
-   "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
-  },
-  {
-   "baslik": "Petrol sınırlı yükselişte",
-   "ozet": "Brent yaklaşık 91 $ (+%0.2–0.8), WTI yaklaşık 81 $. Kaynaklar arasında Brent seviyesi vade farkı nedeniyle 88.7–91.5 $ aralığında değişiyor.",
-   "etki": "Bağlam",
-   "kaynak": "The National · Company Chronicle",
-   "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
-  },
-  {
-   "baslik": "Londra kapalı, altında sığ likidite",
-   "ozet": "Bugün İngiltere'de tatil, LBMA fiyatlaması yok; ilk tam Londra günü 29 Ara.",
-   "etki": "XAU",
-   "kaynak": "VuFine",
-   "url": "https://vufine.com/gold-price-today-december-28-2026/"
-  },
-  {
-   "baslik": "Haftanın ana olayı FOMC tutanakları",
-   "ozet": "8–9 Aralık'ta faizi 25 bp artıran toplantının tutanakları Çarşamba 14:00 ET'de açıklanacak. Piyasa Ocak'ta yeni bir artışı yaklaşık %85 olasılıkla fiyatlıyor.",
-   "etki": "İkisi",
-   "kaynak": "Global Macro Week Ahead (Substack)",
-   "url": "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan"
-  }
+  {"baslik": "Vadeliler yılın son haftasında hafif ekside", "ozet": "NQ yaklaşık −%0.3, ES −%0.15, Dow −%0.2 civarında. Pazartesi Nasdaq 100 −%0.28 ile 27,924'te kapandı.", "etki": "US100", "kaynak": "Upstox · HK MoneyClub", "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-hint-at-a-weak-open-on-dec-29-amid-cautious-wall-st-sentiment-key-things-to-know/article-205774/"},
+  {"baslik": "Küba: yeni saldırı yok, söylem sert", "ozet": "Trump, Küba'nın herhangi bir saldırgan hamlesine çok daha güçlü yanıt verileceğini söyledi. Küba lideri ABD'ye saldırmayacaklarını ama kendilerini savunacaklarını belirtti.", "etki": "İkisi", "kaynak": "Upstox · Premarket Daily", "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"},
+  {"baslik": "Çip ihracat yasası yarı iletkenlere baskı yapıyor", "ozet": "Yasa Trump'ın imzası olmadan yürürlüğe girdi; Çin haklarını koruyacağını söyledi ama somut önlem açıklamadı. MU, AMD, INTC premarket ~%1 ekside.", "etki": "US100", "kaynak": "HK MoneyClub · Mitrade", "url": "https://www.hkmoneyclub.com/en/2026/12/29/us-stock-futures-edge-lower-as-quantum-computing-stocks-buck-trend-to-rise-pre-market/"},
+  {"baslik": "Getiriler %5'in üzerinde", "ozet": "10 yıllık getiri erken saatlerde %5.07–5.08'e çıktı (önceki kapanış %5.04). Bugün 7 yıllık ihale izleniyor.", "etki": "İkisi", "kaynak": "Premarket Daily · TipRanks", "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"},
+  {"baslik": "Altın 3,600 $ civarında yatay", "ozet": "Pazartesi %1'in üzerinde düşen spot altın 3,595–3,605 $ bandında. Güçlü dolar ve Fed artış beklentisi bağlamı oluşturuyor.", "etki": "XAU", "kaynak": "Yahoo Finance (USA Today) · Mitrade", "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"},
+  {"baslik": "Hürmüz yakınında tanker saldırısı", "ozet": "UKMTO'ya göre Umman açıklarında iki tanker mermi isabeti aldı. WTI 80.5–81 $, Brent 88–91 $ arasında (kaynağa göre vade farkı).", "etki": "Bağlam", "kaynak": "Mitrade · TipRanks", "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-3600-cuba-strikes-fomc"},
+  {"baslik": "Haftanın ana olayı FOMC tutanakları", "ozet": "Faizi 25 bp artıran 8–9 Ara toplantısının tutanakları Çarşamba 14:00 ET'de. Para piyasaları 2027'de en az iki artış daha fiyatlıyor.", "etki": "İkisi", "kaynak": "Premarket Daily · Mitrade", "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"}
  ],
  "pozisyon": [
-  {
-   "ad": "COT · Altın, managed money net",
-   "deger": "+107,629 kontrat",
-   "degisim": "—",
-   "tarih": "14 Ara",
-   "kaynak": "GoldSilver (CFTC)",
-   "url": "https://goldsilver.com/industry-news/goldsilver-news/cftc-gold-silver-positioning-reports/"
-  },
-  {
-   "ad": "CNN Fear & Greed",
-   "deger": "54 (Nötr)",
-   "degisim": "önceki 52 (yeniden hesaplanmış; Benzinga 49 diyor)",
-   "tarih": "24 Ara",
-   "kaynak": "AktienCheck",
-   "url": "https://aktiencheck.de/en/artikel/angst-und-gier-index-heute-25-12-2026"
-  },
-  {
-   "ad": "AAII anketi",
-   "deger": "%39.2 boğa / %40.2 ayı",
-   "degisim": "önceki hafta %41.5 / %35.8",
-   "tarih": "16 Ara haftası",
-   "kaynak": "AAII",
-   "url": "https://www.aaii.com/sentiment-survey"
-  },
-  {
-   "ad": "Fed fiyatlaması",
-   "deger": "Ocak'ta 25 bp artış ~%85",
-   "degisim": "—",
-   "tarih": "27 Ara",
-   "kaynak": "Global Macro Week Ahead (TE/CME)",
-   "url": "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan"
-  }
+  {"ad": "COT · Altın, managed money net", "deger": "+107,629 kontrat", "degisim": "—", "tarih": "14 Ara", "kaynak": "GoldSilver (CFTC)", "url": "https://goldsilver.com/industry-news/goldsilver-news/cftc-gold-silver-positioning-reports/"},
+  {"ad": "CNN Fear & Greed", "deger": "54 (Nötr)", "degisim": "önceki 52", "tarih": "24 Ara", "kaynak": "AktienCheck", "url": "https://aktiencheck.de/en/artikel/angst-und-gier-index-heute-25-12-2026"},
+  {"ad": "AAII anketi", "deger": "%39.2 boğa / %40.2 ayı", "degisim": "önceki hafta %41.5 / %35.8", "tarih": "16 Ara haftası", "kaynak": "AAII", "url": "https://www.aaii.com/sentiment-survey"},
+  {"ad": "Fed fiyatlaması", "deger": "Ocak'ta 25 bp artış ~%85", "degisim": "—", "tarih": "29 Ara", "kaynak": "Mitrade", "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-3600-cuba-strikes-fomc"}
  ],
- "pozisyon_notu": "COT altın (14 Ara) ve AAII (16 Ara haftası) önceki baskılardan taşındı; yeni değer bulunamadı. Investing'e göre son COT altın net 168.6 bin, NQ 22.3 bin (kategori belirtilmemiş, bu yüzden tabloya eklenmedi). Yeni COT bugün 23:30 TR'de. Fear & Greed'de kaynaklar çelişiyor. Opsiyon ima haftalık hareket bulunamadı."
+ "pozisyon_notu": "COT altın (14 Ara), Fear & Greed (24 Ara) ve AAII (16 Ara haftası) önceki baskılardan taşındı; bu taramada yeni değer bulunamadı. Fed fiyatlaması tek kaynaklı. Opsiyon ima haftalık hareket bulunamadı."
 }
