@@ -1,6 +1,6 @@
 {
  "baski": "NY öncesi baskı",
- "derleme_notu": "NY öncesi tarama 30 Ara 2026 15:45–16:00 TR (07:45–08:00 ET). Her satırın kaynağı yanında. Veri akışı 12:47 UTC'de yenilendi (son bar 07:35 ET). Aralık bandı ön tahmin: gece seansı RTH açılışında (09:30 ET = 17:30 TR) tamamlanıyor; bu baskı saatinde 'kesin' bant hesaplanamaz.",
+ "derleme_notu": "NY öncesi tarama 31 Ara 2026 15:45–16:15 TR (07:45–08:15 ET). Her satırın kaynağı yanında. Veri akışı 12:49 UTC'de yenilendi ama 5 dk vadeli barlar 30 Ara 15:20 UTC'de kalmış.",
  "bugun_bayraklar": {
   "ev_major": 0,
   "ev_fomc": 0,
@@ -8,124 +8,139 @@
   "ev_nfp": 0
  },
  "ozet": [
-  "BUGÜN veri günü DEĞİL ama OLAY RİSKİ: 22:00 TR (14:00 ET) FOMC tutanakları (8–9 Ara, 25 bp artış). Öncesinde 17:45 TR Chicago PMI (beklenti 56.1, önceki 57.4), 18:30 TR EIA petrol stokları. Fed konuşmacısı yok. Tatil likiditesi ince; kaynaklar tutanak sonrası ilk hareketin abartılı olabileceğini ve spread genişlemesini not ediyor.",
-  "GECE: US100 dünkü RTH kapanışına göre +140 puan (+%0.5), gece aralığı 200 puan (0.38 ATR). Bloomberg 07:10 ET'de NQ +%0.5 veriyor. 10Y getiri ~%5.07; VIX ~15.6. Nikkei ~+%0.5, Hang Seng ~+%1, Kospi ~−%1.3; Stoxx 600 +%0.2. Google, Gemini test ortamında kod çalındığını açıkladı.",
-  "ALTIN: Spot ~3,537–3,554 $ ile 25 Kas'tan beri en düşük bölgede; son iki seansta −%2.6, yıl başından −%17'den fazla (2013'ten beri en kötü yıl). DXY 22 ayın zirvesine yakın (106.5–106.9). CME FedWatch'a göre Ocak'ta 25 bp artış olasılığı ~%84 (Bloomberg ~%90). Petrol gerilemiş (WTI 76.8–78.4 $, kaynağa göre).",
-  "TAKVİM: Per 31 Ara hisse seansı normal (DailyForex), tahvil piyasası 22:00 TR erken kapanış (SIFMA, önceki baskı); 16:30 TR haftalık başvurular. Cum 1 Oca ABD piyasaları kapalı.",
-  "ARALIK (%80, ön tahmin, gece sürüyor): US100 RTH ~237–636 puan (medyan 377), ATR14 531 (yüksek rejim). 0.25 ATR stop ≈133 puan → 0.01 lotta 26.5 $, 25 $'a SIĞMIYOR. XAU RTH ~27–73 $ (medyan 42), ATR14 54.4. 0.25 ATR stop ≈13.6 $ → 0.01 lotta 13.7 $ (komisyon dahil), 25 $'a sığıyor."
+  "⚠ VERİ UYARISI: Yahoo 5 dk vadeli verisi (NQ=F, GC=F, ES=F) 30 Ara 10:20 ET'den (18:20 TR) beri gelmiyor; iki kez yenilendi, 0 yeni bar. Sayfadaki fiyat, seviye uzaklıkları ve aralık bandı 30 Ara verisidir, bugün için GEÇERLİ DEĞİL. Günlük kotasyona göre NQ ~27,662 (US100 ≈ 27,400, ofset −264 ile yaklaşık).",
+  "BUGÜN veri günü DEĞİL, ama JEOPOLİTİK OLAY RİSKİ: NYT/Axios'a göre Trump İran'a yeni saldırıları değerlendiriyor (nihai karar yok). Brent sabah +%4.5'in üzerinde, 88 $ üstü; Yahoo petrol vadelilerini ~+%5 veriyor. İran ordusu gece 7 tankerin mayına çarptığını açıkladı. Gün içinde başlıkla ani hareket riski.",
+  "TAKVİM: 16:30 TR haftalık işsizlik başvuruları (beklenti 190 bin, önceki 181 bin; Yahoo), 18:30 TR EIA doğalgaz stokları, 22:00 TR tahvil piyasası erken kapanış (hisse seansı tam gün), 00:30 TR Fed bilançosu. Yılın son seansı; Cum 1 Oca ABD piyasaları kapalı. Tatil likiditesi ince.",
+  "GECE: Dünkü FOMC tutanakları şahin okundu (neredeyse tüm üyeler yeni artıştan yana; 2027 için daha agresif adımlar tartışılmış). Dün NDX −%0.72 (27,555), üçüncü düşüş günü. Sabah NQ vadelisi −%0.4/−%0.6 (Upstox 07:31 ET, Yahoo 07:36 ET). 10Y ~%5.15 (+7 bp), VIX ~18.0 (+%6.8). FedWatch: Ocak artışı ~%85, Mart >%60.",
+  "ALTIN: Spot ~3,550–3,558 $, günlük +%0.7–0.8 (Yahoo 06:00 ET 3,549.95; finscans 11:55 UTC 3,557.78); gün içi dip 3,509 $. DXY 107.0–107.2 ile 22 ayın zirvesinde. Altın yılı ~−%18 ile kapatıyor; jeopolitik risk ile şahin Fed/güçlü dolar ters yönde çekiyor.",
+  "ARALIK (%80): US100 — , XAU — (bugünün gece aralığı yok, kesin bant hesaplanamadı). Stop sığması dünkü ATR14 ile: US100 ATR 531 → 0.25 ATR ≈133 puan → 0.01 lotta 26.5 $, 25 $'a SIĞMIYOR. XAU ATR 54.4 → 0.25 ATR ≈13.6 $ → 0.01 lotta 13.7 $ (komisyon dahil), 25 $'a sığıyor."
  ],
  "takvim_bugun": [
   {
-   "tr": "17:45",
-   "et": "09:45",
-   "olay": "Chicago PMI (Ara)",
-   "beklenti": "56.1",
-   "onceki": "57.4",
+   "tr": "16:30",
+   "et": "08:30",
+   "olay": "Haftalık işsizlik başvuruları (26 Ara haftası)",
+   "beklenti": "190 bin",
+   "onceki": "181 bin",
    "onem": "orta",
-   "not": "Beklenti tek kaynaklı (FXNX/MT5 tahmini); Premarket Daily konsensüs teyit edemedi",
-   "kaynak": "FXNX",
-   "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
+   "not": "Devam eden başvurular önceki 1.652 mn; beklenti tek kaynaklı (Yahoo); önceki baskı 185 bin beklenti vermişti",
+   "kaynak": "Yahoo Finance · Investrade",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   },
   {
    "tr": "18:30",
    "et": "10:30",
-   "olay": "EIA ham petrol stokları (haftalık)",
+   "olay": "EIA doğalgaz stokları (haftalık)",
    "beklenti": "—",
    "onceki": "—",
    "onem": "düşük",
-   "not": "Önceki değerin işareti/birimi kaynakta net değil",
-   "kaynak": "FXNX · Premarket Daily",
-   "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
+   "not": "",
+   "kaynak": "Investrade · Macro Bullseye",
+   "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
   },
   {
    "tr": "22:00",
    "et": "14:00",
-   "olay": "FOMC tutanakları (8–9 Ara toplantısı)",
+   "olay": "ABD tahvil piyasası erken kapanış",
    "beklenti": "—",
    "onceki": "—",
-   "onem": "yüksek",
-   "not": "Metin yayını; Aralık'ta faiz oybirliğiyle 25 bp artırılıp %4.00–4.25'e çıkarılmıştı",
-   "kaynak": "FXNX · Premarket Daily · DailyForex",
-   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+   "onem": "orta",
+   "not": "Hisse seansı tam gün; likidite incelir",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  },
+  {
+   "tr": "00:30",
+   "et": "16:30",
+   "olay": "Fed bilançosu (H.4.1)",
+   "beklenti": "—",
+   "onceki": "—",
+   "onem": "düşük",
+   "not": "",
+   "kaynak": "Macro Bullseye",
+   "url": "https://macrobullseye.com/calendar/2026/12/31/"
   }
  ],
  "takvim_hafta": [
   {
-   "gun": "Çar 30 Ara",
-   "etiket": "Olay riski",
-   "olaylar": "17:45 TR Chicago PMI (beklenti 56.1, önceki 57.4) · 18:30 EIA petrol stokları · 22:00 FOMC tutanakları (8–9 Ara)"
-  },
-  {
    "gun": "Per 31 Ara",
-   "etiket": "Normal",
-   "olaylar": "16:30 TR haftalık başvurular (beklenti 185 bin, önceki 181 bin; önceki baskı) · tahvil 22:00 TR erken kapanış (SIFMA) · hisse seansı normal (DailyForex)"
+   "etiket": "Olay riski",
+   "olaylar": "16:30 TR işsizlik başvuruları (beklenti 190 bin, önceki 181 bin) · 22:00 TR tahvil erken kapanış · İran saldırı başlık riski"
   },
   {
    "gun": "Cum 1 Oca",
    "etiket": "Normal",
-   "olaylar": "Yılbaşı: ABD hisse ve tahvil kapalı, LBMA yok"
+   "olaylar": "Yılbaşı: ABD hisse ve tahvil kapalı"
   }
  ],
- "takvim_notu": "IC Markets saati belirtilmemiş bir 'HPI m/m' (beklenti %0.1, önceki %0.6) listeliyor; başka kaynakta yok, takvime eklenmedi. Chicago PMI beklentisi tek kaynaklı. Ocak 1 haftası takvimi bu baskıda taranmadı.",
+ "takvim_notu": "İşsizlik başvurusu beklentisi kaynaklar arasında farklı (Yahoo 190 bin; önceki baskıda 185 bin). Bugün 'Olay riski' etiketi takvimden değil, İran başlığından geliyor. 4–8 Oca haftası bu baskıda taranmadı.",
  "basliklar": [
   {
-   "baslik": "Gözler 22:00 TR'deki FOMC tutanaklarında",
-   "ozet": "Aralık'ta oybirliğiyle yapılan 25 bp artışın tutanakları, Ocak'ta yeni artış olasılığına dair ipucu için izleniyor. Para piyasaları Ocak için ~%84–90 artış fiyatlıyor.",
+   "baslik": "Trump İran'a yeni saldırıları değerlendiriyor",
+   "ozet": "NYT ve Axios'un isimsiz ABD ve İsrailli yetkililere dayandırdığı habere göre Trump Çarşamba günü İran'a karşı yeniden harekât seçeneklerini görüştü; nihai karar verilmedi. İran ordusu gece yedi tankerin deniz mayınına çarptığını açıkladı.",
    "etki": "İkisi",
-   "kaynak": "Premarket Daily · Bloomberg (swissinfo) · DailyForex",
-   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+   "kaynak": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
   },
   {
-   "baslik": "10 yıllık getiri %5'in üzerinde kalıyor",
-   "ozet": "10Y Salı'yı %5.07'de kapattı ve sabah da aynı bölgede. DailyForex bu haftaki tahvil ihalelerinde talebin zayıf kaldığını yazıyor.",
-   "etki": "İkisi",
-   "kaynak": "Premarket Daily · DailyForex",
-   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
-  },
-  {
-   "baslik": "Altın bir ayın dibinde, yıllık kayıp %17'yi aştı",
-   "ozet": "Spot altın 3,540–3,554 $ bandında, 25 Kasım'dan beri en düşük seviyeye yakın. Güçlü dolar ve Fed artış beklentisi baskının ana nedeni olarak gösteriliyor.",
-   "etki": "XAU",
-   "kaynak": "Business Recorder (Reuters) · Panthere (RTTNews)",
-   "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
-  },
-  {
-   "baslik": "Dolar 22 ayın zirvesine yakın",
-   "ozet": "DXY 106.5 civarında, Mart 2025'ten beri en yüksek bölgede ve on yılı aşkın sürenin en iyi yılına gidiyor. EUR/USD 1.061, USD/JPY 162.5.",
-   "etki": "XAU",
-   "kaynak": "DailyForex · Bloomberg (swissinfo)",
-   "url": "https://dailyforex.com/forex-news/2026/12/forex-today-30-december-2026/253310"
-  },
-  {
-   "baslik": "Google: Gemini test ortamına sızıldı",
-   "ozet": "Alphabet, bir saldırganın Gemini modellerini barındıran bulut test ortamına girip kod çaldığını açıkladı. Siber güvenlik hisseleri Salı günü yükseldi.",
-   "etki": "US100",
-   "kaynak": "Bloomberg (swissinfo) · Premarket Daily",
-   "url": "https://www.swissinfo.ch/eng/stocks-drift-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489"
-  },
-  {
-   "baslik": "Çin'e çip ihracat kısıtı yarı iletkenleri baskılıyor",
-   "ozet": "Çin'e çip ihracatını kısıtlayan yasa gündemde kalmaya devam ediyor; Micron ve Qualcomm daha sıkı kısıt endişesiyle geriledi.",
-   "etki": "US100",
-   "kaynak": "Premarket Daily · Bloomberg (swissinfo)",
-   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
-  },
-  {
-   "baslik": "Petrol sert geriledi",
-   "ozet": "WTI 76.8–78.4 $, Brent 86.5–87.2 $ arasında; kaynaklar düşüşün büyüklüğünde ayrışıyor (−%0.7 ile −%2.7). Küba gerilimi arka planda sürüyor.",
+   "baslik": "Petrol sert yükseldi",
+   "ozet": "Brent sabah %4.5'in üzerinde artışla 88 $'ı aştı; Yahoo ham petrol vadelilerinde ~%5 artış veriyor. Petrol 5 yılın en iyi yılına gidiyor.",
    "etki": "Bağlam",
-   "kaynak": "Bloomberg (swissinfo) · IC Markets",
-   "url": "https://www.swissinfo.ch/eng/stocks-drift-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489"
+   "kaynak": "Al Jazeera · Yahoo Finance",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+  },
+  {
+   "baslik": "FOMC tutanakları: neredeyse tüm üyeler yeni artıştan yana",
+   "ozet": "Aralık toplantısı tutanaklarında üyelerin 2027 için enflasyon riskini yukarı yönlü gördüğü ve daha agresif artışları tartıştığı aktarılıyor. FedWatch Ocak artışını ~%85 fiyatlıyor.",
+   "etki": "İkisi",
+   "kaynak": "finscans (FXStreet) · Yahoo Finance",
+   "url": "https://finscans.com/news/2026/12/31/gold-trades-near-3553-as-hawkish-fed-minutes-signal-further"
+  },
+  {
+   "baslik": "10 yıllık getiri %5.1'in üzerinde",
+   "ozet": "10Y sabah ~7 bp artışla %5.15 civarında; getiriler 2001'den beri ilk kez yılı %5'in üzerinde kapatmaya hazırlanıyor.",
+   "etki": "İkisi",
+   "kaynak": "finscans · Upstox",
+   "url": "https://finscans.com/news/2026/12/31/gold-trades-near-3553-as-hawkish-fed-minutes-signal-further"
+  },
+  {
+   "baslik": "Dolar 22 ayın zirvesinde",
+   "ozet": "DXY 107.2'nin üzerinde, yılı ~%9 artışla kapatmaya gidiyor. EUR/USD 1.059.",
+   "etki": "XAU",
+   "kaynak": "finscans · IC Markets",
+   "url": "https://finscans.com/news/2026/12/31/us-dollar-index-hits-22-month-high-above-10720-to-close-out"
+  },
+  {
+   "baslik": "Wall Street üç gündür düşüyor; S&P'de 'death cross'",
+   "ozet": "S&P 500 ve Nasdaq dün ~%0.8 geriledi, Nvidia ve Meta %2'den fazla düştü. S&P 500'de 50 günlük ortalama 200 günlüğün altına indi.",
+   "etki": "US100",
+   "kaynak": "Dimsum Daily · Upstox",
+   "url": "https://www.dimsumdaily.hk/us-stock-futures-flat-as-traders-enter-final-trading-day-of-2026/"
+  },
+  {
+   "baslik": "Trump rafine bakıra %15 tarife, Çin otomobillerine yasak",
+   "ozet": "Rafine bakır tarifesi 1 Ocak 2027'de %15 ile başlıyor, 2028'de %30'a çıkıyor; Londra bakırı sert yükseldi. Trump ayrıca Çin otomobillerini yasaklayan düzenlemeyi imzaladı.",
+   "etki": "Bağlam",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   }
  ],
  "pozisyon": [
   {
    "ad": "Fed fiyatlaması",
-   "deger": "Ocak'ta 25 bp artış ~%84",
-   "degisim": "DailyForex %83.8, Bloomberg 'yaklaşık %90'",
-   "tarih": "30 Ara",
-   "kaynak": "Business Recorder (Reuters, CME FedWatch)",
-   "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
+   "deger": "Ocak'ta artış ~%85",
+   "degisim": "Mart için >%60",
+   "tarih": "31 Ara",
+   "kaynak": "finscans (CME FedWatch)",
+   "url": "https://finscans.com/news/2026/12/31/gold-trades-near-3553-as-hawkish-fed-minutes-signal-further"
+  },
+  {
+   "ad": "VIX",
+   "deger": "17.97",
+   "degisim": "+%6.8",
+   "tarih": "31 Ara sabah",
+   "kaynak": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   },
   {
    "ad": "COT · Altın, managed money net",
@@ -152,5 +167,5 @@
    "url": "https://www.aaii.com/sentiment-survey"
   }
  ],
- "pozisyon_notu": "COT altın (14 Ara), Fear & Greed (24 Ara) ve AAII (16 Ara haftası) önceki baskılardan taşındı; bu taramada yeni değer bulunamadı. Opsiyon ima haftalık hareket bulunamadı."
+ "pozisyon_notu": "COT altın (14 Ara), Fear & Greed (24 Ara) ve AAII (16 Ara haftası) önceki baskılardan taşındı; bu taramada yeni değer aranmadı/bulunamadı. Opsiyon ima haftalık hareket bulunamadı."
 }
