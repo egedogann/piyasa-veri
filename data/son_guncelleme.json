@@ -1,5 +1,5 @@
 {
- "calisma_utc": "2027-01-01T15:20:37+00:00",
+ "calisma_utc": "2027-01-01T16:00:48+00:00",
  "mod": "tam",
  "son_bar_m5": {
   "GC_F.csv": "2026-12-30 15:20:00+00:00",
@@ -60,7 +60,7 @@
   "xau_spot_denemeleri": [
    [
     "stooq_5m",
-    "hata ConnectTimeout"
+    "bos"
    ],
    [
     "yahoo_XAUUSD=X",
